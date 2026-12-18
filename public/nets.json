@@ -5,6 +5,7 @@
  "nets": [
   {
    "id": 0,
+   "service": "repeater",
    "name": "The Nightcrawler Net",
    "sponsor": "220 Guys RC",
    "location": "Chicago, IL",
@@ -38,6 +39,7 @@
   },
   {
    "id": 1,
+   "service": "repeater",
    "name": "Our 7 @ 7 Net",
    "sponsor": "IRL",
    "location": "New Lenox, IL",
@@ -71,6 +73,7 @@
   },
   {
    "id": 2,
+   "service": "repeater",
    "name": "Mid-Cars",
    "sponsor": "MWARS",
    "location": "Midwest",
@@ -104,6 +107,7 @@
   },
   {
    "id": 3,
+   "service": "repeater",
    "name": "The 'Happy Hour' net",
    "sponsor": "LRA club",
    "location": "Kenosha/Racine",
@@ -144,6 +148,7 @@
   },
   {
    "id": 4,
+   "service": "repeater",
    "name": "Anti-Viral Net",
    "sponsor": "BARS",
    "location": "Bolingbrook, IL",
@@ -184,6 +189,7 @@
   },
   {
    "id": 5,
+   "service": "repeater",
    "name": "2 Meter AM gatherings",
    "sponsor": "TCARC",
    "location": "SE WI",
@@ -216,6 +222,7 @@
   },
   {
    "id": 6,
+   "service": "repeater",
    "name": "Night Watch",
    "sponsor": "CFMC",
    "location": "Chicago, IL",
@@ -249,6 +256,7 @@
   },
   {
    "id": 7,
+   "service": "repeater",
    "name": "Nite Patrol",
    "sponsor": "Argonne ARC",
    "location": "Argonne, IL",
@@ -282,6 +290,7 @@
   },
   {
    "id": 8,
+   "service": "repeater",
    "name": "The Suburban Radio Mobileers",
    "sponsor": "Mobileers",
    "location": "North East, IL",
@@ -314,6 +323,7 @@
   },
   {
    "id": 9,
+   "service": "repeater",
    "name": "The Wet Net",
    "sponsor": "LPARC",
    "location": "LaPorte, IN",
@@ -352,6 +362,7 @@
   },
   {
    "id": 10,
+   "service": "repeater",
    "name": "General Chatting Net",
    "sponsor": "",
    "location": "Plymouth, In",
@@ -383,6 +394,7 @@
   },
   {
    "id": 11,
+   "service": "repeater",
    "name": "The Senile Net",
    "sponsor": "RCRA",
    "location": "Rock Co, WI",
@@ -414,6 +426,7 @@
   },
   {
    "id": 12,
+   "service": "repeater",
    "name": "Grumpy Net",
    "sponsor": "SMCC",
    "location": "DuPage Co, IL",
@@ -452,6 +465,7 @@
   },
   {
    "id": 13,
+   "service": "repeater",
    "name": "10-10 International Net",
    "sponsor": "Ten ten",
    "location": "Mix",
@@ -490,6 +504,7 @@
   },
   {
    "id": 14,
+   "service": "repeater",
    "name": "Lunch Bunch",
    "sponsor": "DARC",
    "location": "Downers Grove, IL",
@@ -528,6 +543,7 @@
   },
   {
    "id": 15,
+   "service": "repeater",
    "name": "91 After Dark",
    "sponsor": "MRC",
    "location": "Milwaukee, WI",
@@ -555,6 +571,7 @@
   },
   {
    "id": 16,
+   "service": "repeater",
    "name": "IRL Fishnet",
    "sponsor": "IRL Simplex",
    "location": "New Lenox, IL",
@@ -582,6 +599,7 @@
   },
   {
    "id": 17,
+   "service": "repeater",
    "name": "40 Meter Net",
    "sponsor": "ECR",
    "location": "Mix",
@@ -609,6 +627,7 @@
   },
   {
    "id": 18,
+   "service": "repeater",
    "name": "NORA net",
    "sponsor": "NORA",
    "location": "Hawthorne Woods, IL",
@@ -636,6 +655,7 @@
   },
   {
    "id": 19,
+   "service": "repeater",
    "name": "40 Meter Net",
    "sponsor": "",
    "location": "Mix",
@@ -663,6 +683,7 @@
   },
   {
    "id": 20,
+   "service": "repeater",
    "name": "75 Meter SSB Net",
    "sponsor": "Tri-town",
    "location": "Monee, IL",
@@ -690,6 +711,7 @@
   },
   {
    "id": 21,
+   "service": "repeater",
    "name": "PSK-31 net on 144 MHz",
    "sponsor": "W8IO",
    "location": "Spring Lake, MI",
@@ -717,6 +739,7 @@
   },
   {
    "id": 22,
+   "service": "repeater",
    "name": "10M Roundtable at 10:30am",
    "sponsor": "NSRC",
    "location": "",
@@ -744,6 +767,7 @@
   },
   {
    "id": 23,
+   "service": "repeater",
    "name": "Porter Co. ARC General Chatting Net",
    "sponsor": "PCARC",
    "location": "Valparaiso, IN",
@@ -771,6 +795,7 @@
   },
   {
    "id": 24,
+   "service": "repeater",
    "name": "Yaesu Fusion Digital Net",
    "sponsor": "MRAC",
    "location": "Milwaukee, WI",
@@ -798,6 +823,7 @@
   },
   {
    "id": 25,
+   "service": "repeater",
    "name": "Saturday VHF Net",
    "sponsor": "LPCARC",
    "location": "LaPorte, IN",
@@ -825,6 +851,7 @@
   },
   {
    "id": 26,
+   "service": "repeater",
    "name": "AREA Saturday Net",
    "sponsor": "AREA",
    "location": "Markham, IL",
@@ -852,6 +879,7 @@
   },
   {
    "id": 27,
+   "service": "repeater",
    "name": "Kendall County Amateur Radio Club Net",
    "sponsor": "WX9KRC",
    "location": "Yorkville, IL",
@@ -879,6 +907,7 @@
   },
   {
    "id": 28,
+   "service": "repeater",
    "name": "The Elgin Simplex Net",
    "sponsor": "KB9SVR",
    "location": "Elgin, IL",
@@ -906,6 +935,7 @@
   },
   {
    "id": 29,
+   "service": "repeater",
    "name": "RARA Ragchew Net",
    "sponsor": "RARA",
    "location": "Rockford, IL",
@@ -933,6 +963,7 @@
   },
   {
    "id": 30,
+   "service": "repeater",
    "name": "What's Up Wisconsin",
    "sponsor": "MRC",
    "location": "Milwaukee, WI",
@@ -960,6 +991,7 @@
   },
   {
    "id": 31,
+   "service": "repeater",
    "name": "Blistered Pinky Net",
    "sponsor": "",
    "location": "Lake Co. IN",
@@ -992,6 +1024,7 @@
   },
   {
    "id": 32,
+   "service": "repeater",
    "name": "ILYH Youth Net",
    "sponsor": "ILYH",
    "location": "Schaumburg, IL",
@@ -1040,6 +1073,7 @@
   },
   {
    "id": 33,
+   "service": "repeater",
    "name": "The 220 Mhz. Guys, PRESERVATION NET",
    "sponsor": "220 Guys RC",
    "location": "Chicago, IL",
@@ -1067,6 +1101,7 @@
   },
   {
    "id": 34,
+   "service": "repeater",
    "name": "Porter Co. ARC Lunch Time Net",
    "sponsor": "PCARC",
    "location": "Valparaiso, IN",
@@ -1094,6 +1129,7 @@
   },
   {
    "id": 35,
+   "service": "repeater",
    "name": "The 220 MHz Guys \"On 220 at 220\" net",
    "sponsor": "220 Guys RC",
    "location": "Chicago, IL",
@@ -1121,6 +1157,7 @@
   },
   {
    "id": 36,
+   "service": "repeater",
    "name": "ILLINOIS ARES NET (Primary)",
    "sponsor": "",
    "location": "",
@@ -1148,6 +1185,7 @@
   },
   {
    "id": 37,
+   "service": "repeater",
    "name": "ILLINOIS ARES NET (Alternate)",
    "sponsor": "",
    "location": "",
@@ -1175,6 +1213,7 @@
   },
   {
    "id": 38,
+   "service": "repeater",
    "name": "Will County ARES Net",
    "sponsor": "WC ARES",
    "location": "New Lenox, IL",
@@ -1202,6 +1241,7 @@
   },
   {
    "id": 39,
+   "service": "repeater",
    "name": "CFMC YL and Young Hams Net",
    "sponsor": "CFMC",
    "location": "Chicago, IL",
@@ -1229,6 +1269,7 @@
   },
   {
    "id": 40,
+   "service": "repeater",
    "name": "INARES District 1 Digital Training and Information Net",
    "sponsor": "ARES",
    "location": "Mix",
@@ -1256,6 +1297,7 @@
   },
   {
    "id": 41,
+   "service": "repeater",
    "name": "American Foreign Service Net",
    "sponsor": "DoSRC",
    "location": "Mix",
@@ -1283,6 +1325,7 @@
   },
   {
    "id": 42,
+   "service": "repeater",
    "name": "Monroe, WI Net",
    "sponsor": "",
    "location": "Monroe, WI",
@@ -1310,6 +1353,7 @@
   },
   {
    "id": 43,
+   "service": "repeater",
    "name": "Green County ARES net",
    "sponsor": "",
    "location": "Green County, IL",
@@ -1337,6 +1381,7 @@
   },
   {
    "id": 44,
+   "service": "repeater",
    "name": "STARS General Check In Net",
    "sponsor": "STARS",
    "location": "Blue Island, IL",
@@ -1364,6 +1409,7 @@
   },
   {
    "id": 45,
+   "service": "repeater",
    "name": "All Operators Net",
    "sponsor": "FRRL",
    "location": "Mix",
@@ -1391,6 +1437,7 @@
   },
   {
    "id": 46,
+   "service": "repeater",
    "name": "Boone County Big Thunder net",
    "sponsor": "",
    "location": "Boone County, IL",
@@ -1418,6 +1465,7 @@
   },
   {
    "id": 47,
+   "service": "repeater",
    "name": "Chicago Sunday Night Net",
    "sponsor": "",
    "location": "Chicago, IL",
@@ -1445,6 +1493,7 @@
   },
   {
    "id": 48,
+   "service": "repeater",
    "name": "K9NBC Tech and Info net",
    "sponsor": "PARC",
    "location": "Chicago, IL",
@@ -1472,6 +1521,7 @@
   },
   {
    "id": 49,
+   "service": "repeater",
    "name": "Green County ARES RACES Ragchew Net",
    "sponsor": "",
    "location": "Monroe, WI",
@@ -1499,6 +1549,7 @@
   },
   {
    "id": 50,
+   "service": "repeater",
    "name": "Hamfesters 10 Meter Net",
    "sponsor": "Hamfesters",
    "location": "Crestwood, IL",
@@ -1526,6 +1577,7 @@
   },
   {
    "id": 51,
+   "service": "repeater",
    "name": "WCRA Radio Nets",
    "sponsor": "WCRA",
    "location": "Wheaton, IL",
@@ -1553,6 +1605,7 @@
   },
   {
    "id": 52,
+   "service": "repeater",
    "name": "Informal Net",
    "sponsor": "KK9DX",
    "location": "McHenry, IL",
@@ -1580,6 +1633,7 @@
   },
   {
    "id": 53,
+   "service": "repeater",
    "name": "Tri-Town Weather Net",
    "sponsor": "Tri-town RAC",
    "location": "Homewood, IL",
@@ -1607,6 +1661,7 @@
   },
   {
    "id": 54,
+   "service": "repeater",
    "name": "Whiteside County ARES net",
    "sponsor": "",
    "location": "Whiteside Co, IL",
@@ -1634,6 +1689,7 @@
   },
   {
    "id": 55,
+   "service": "repeater",
    "name": "The Public Service Net",
    "sponsor": "MRC",
    "location": "Milwaukee, WI",
@@ -1661,6 +1717,7 @@
   },
   {
    "id": 56,
+   "service": "repeater",
    "name": "Northern Cook County Skywarn Info Net",
    "sponsor": "Cook Co. Skywarn",
    "location": "Cook Co. IL",
@@ -1688,6 +1745,7 @@
   },
   {
    "id": 57,
+   "service": "repeater",
    "name": "Dupage Slowscan net",
    "sponsor": "DARC",
    "location": "Downers Grove, IL",
@@ -1715,6 +1773,7 @@
   },
   {
    "id": 58,
+   "service": "repeater",
    "name": "The Swap Net",
    "sponsor": "MRC",
    "location": "Milwaukee, WI",
@@ -1742,6 +1801,7 @@
   },
   {
    "id": 59,
+   "service": "repeater",
    "name": "DARC Sunday Night Net",
    "sponsor": "DARC",
    "location": "Downers Grove, IL",
@@ -1776,6 +1836,7 @@
   },
   {
    "id": 60,
+   "service": "repeater",
    "name": "Metro Amateur Radio Club Net",
    "sponsor": "Metro ARC",
    "location": "Lincolnwood, IL",
@@ -1803,6 +1864,7 @@
   },
   {
    "id": 61,
+   "service": "repeater",
    "name": "SUHFARS Nothing Net",
    "sponsor": "SUHFARS",
    "location": "Lake Zurich, IL",
@@ -1830,6 +1892,7 @@
   },
   {
    "id": 62,
+   "service": "repeater",
    "name": "Sidewinders Around Michigan",
    "sponsor": "SWOT",
    "location": "Michigan",
@@ -1857,6 +1920,7 @@
   },
   {
    "id": 63,
+   "service": "repeater",
    "name": "Drive at Five",
    "sponsor": "CFMC",
    "location": "Chicago, IL",
@@ -1884,6 +1948,7 @@
   },
   {
    "id": 64,
+   "service": "repeater",
    "name": "WAFAR Checkin Net",
    "sponsor": "WAFAR",
    "location": "Melrose Park, IL",
@@ -1911,6 +1976,7 @@
   },
   {
    "id": 65,
+   "service": "repeater",
    "name": "GCARC 2 Meter Net",
    "sponsor": "GCARC",
    "location": "Grundy Co.",
@@ -1938,6 +2004,7 @@
   },
   {
    "id": 66,
+   "service": "repeater",
    "name": "Chicago Area SATERN Net",
    "sponsor": "SATERN",
    "location": "Schaumburg, IL",
@@ -1965,6 +2032,7 @@
   },
   {
    "id": 67,
+   "service": "repeater",
    "name": "CSRA Weekly Info Net",
    "sponsor": "Chi Sbrbn RA",
    "location": "Chicago, IL",
@@ -1992,6 +2060,7 @@
   },
   {
    "id": 68,
+   "service": "repeater",
    "name": "RARA Info Net & CW Lesson",
    "sponsor": "RARA",
    "location": "Rockford, IL",
@@ -2019,6 +2088,7 @@
   },
   {
    "id": 69,
+   "service": "repeater",
    "name": "FRRL 10 Meter Net",
    "sponsor": "FRRL",
    "location": "Aurora, IL",
@@ -2046,6 +2116,7 @@
   },
   {
    "id": 70,
+   "service": "repeater",
    "name": "MNWIS Fusion Tech Net",
    "sponsor": "MRAC",
    "location": "Milwaukee, WI",
@@ -2073,6 +2144,7 @@
   },
   {
    "id": 71,
+   "service": "repeater",
    "name": "Juneau Repeater Group",
    "sponsor": "",
    "location": "Juneau, WI",
@@ -2100,6 +2172,7 @@
   },
   {
    "id": 72,
+   "service": "repeater",
    "name": "ESDA NET",
    "sponsor": "AREA",
    "location": "Markham, IL",
@@ -2127,6 +2200,7 @@
   },
   {
    "id": 73,
+   "service": "repeater",
    "name": "Bellwood ECOMM Net",
    "sponsor": "K9VOB",
    "location": "Wheaton, IL",
@@ -2161,6 +2235,7 @@
   },
   {
    "id": 74,
+   "service": "repeater",
    "name": "York Radio Club 2m Net",
    "sponsor": "YRC Simplex",
    "location": "Elmhurst, IL",
@@ -2191,6 +2266,7 @@
   },
   {
    "id": 75,
+   "service": "repeater",
    "name": "Ten-Ten City of Lights CW Net",
    "sponsor": "",
    "location": "",
@@ -2218,6 +2294,7 @@
   },
   {
    "id": 76,
+   "service": "repeater",
    "name": "Skywarn",
    "sponsor": "IRL",
    "location": "New Lenox, IL",
@@ -2245,6 +2322,7 @@
   },
   {
    "id": 77,
+   "service": "repeater",
    "name": "Technical Net",
    "sponsor": "DARC",
    "location": "Downers Grove, IL",
@@ -2272,6 +2350,7 @@
   },
   {
    "id": 78,
+   "service": "repeater",
    "name": "VARA 2m net",
    "sponsor": "WR9ABQ",
    "location": "Elgin, IL",
@@ -2299,6 +2378,7 @@
   },
   {
    "id": 79,
+   "service": "repeater",
    "name": "McHenry County RACES Net",
    "sponsor": "MCRA",
    "location": "Woodstock, IL",
@@ -2326,6 +2406,7 @@
   },
   {
    "id": 80,
+   "service": "repeater",
    "name": "Walworth County ARES Net",
    "sponsor": "",
    "location": "Elkhorn, WI",
@@ -2353,6 +2434,7 @@
   },
   {
    "id": 81,
+   "service": "repeater",
    "name": "Planes, Trains and Automobiles",
    "sponsor": "MRC",
    "location": "Milwaukee, WI",
@@ -2380,6 +2462,7 @@
   },
   {
    "id": 82,
+   "service": "repeater",
    "name": "KARS Monday Night Net",
    "sponsor": "KARS",
    "location": "Kankakee, IL",
@@ -2407,6 +2490,7 @@
   },
   {
    "id": 83,
+   "service": "repeater",
    "name": "Lee County ARES net",
    "sponsor": "WX9WL",
    "location": "Dixon, IL",
@@ -2434,6 +2518,7 @@
   },
   {
    "id": 84,
+   "service": "repeater",
    "name": "The Lake Co. IL RACES Net",
    "sponsor": "LCRA",
    "location": "Libertyville, IL",
@@ -2461,6 +2546,7 @@
   },
   {
    "id": 85,
+   "service": "repeater",
    "name": "Will County Skywarn",
    "sponsor": "",
    "location": "Frankfort, IL",
@@ -2495,6 +2581,7 @@
   },
   {
    "id": 86,
+   "service": "repeater",
    "name": "Ten-Ten City of Lights USB Net",
    "sponsor": "",
    "location": "",
@@ -2522,6 +2609,7 @@
   },
   {
    "id": 87,
+   "service": "repeater",
    "name": "KARC Net",
    "sponsor": "WA9CJN",
    "location": "DeKalb, IL",
@@ -2549,6 +2637,7 @@
   },
   {
    "id": 88,
+   "service": "repeater",
    "name": "Windy City Chaverim Net",
    "sponsor": "Metro ARC",
    "location": "Lincolnwood, IL",
@@ -2576,6 +2665,7 @@
   },
   {
    "id": 89,
+   "service": "repeater",
    "name": "Hamfesters 2 Meter Net",
    "sponsor": "Hamfesters",
    "location": "Blue Island, IL",
@@ -2603,6 +2693,7 @@
   },
   {
    "id": 90,
+   "service": "repeater",
    "name": "NIDXA 2 Meter Net",
    "sponsor": "NIDXA",
    "location": "Wheaton, IL",
@@ -2630,6 +2721,7 @@
   },
   {
    "id": 91,
+   "service": "repeater",
    "name": "WALA Net",
    "sponsor": "WA6TMJ",
    "location": "Hannoverpark, IL",
@@ -2657,6 +2749,7 @@
   },
   {
    "id": 92,
+   "service": "repeater",
    "name": "Westmont EMA Net",
    "sponsor": "WB9UGX",
    "location": "Westmont, IL",
@@ -2684,6 +2777,7 @@
   },
   {
    "id": 93,
+   "service": "repeater",
    "name": "Kid’s Corner Net",
    "sponsor": "MRC",
    "location": "Milwaukee, WI",
@@ -2711,6 +2805,7 @@
   },
   {
    "id": 94,
+   "service": "repeater",
    "name": "STARS Fusion Net",
    "sponsor": "STARS",
    "location": "Blue Island, IL",
@@ -2738,6 +2833,7 @@
   },
   {
    "id": 95,
+   "service": "repeater",
    "name": "The 28.310 Rag Chew Net",
    "sponsor": "LPCARC",
    "location": "LaPorte Co, IN",
@@ -2765,6 +2861,7 @@
   },
   {
    "id": 96,
+   "service": "repeater",
    "name": "RARA Tuesday Night Net; CW Lesson",
    "sponsor": "RARA",
    "location": "Rockford, IL",
@@ -2792,6 +2889,7 @@
   },
   {
    "id": 97,
+   "service": "repeater",
    "name": "Indiana ARES District 1 Net",
    "sponsor": "",
    "location": "Lake, Porter, Indiana",
@@ -2819,6 +2917,7 @@
   },
   {
    "id": 98,
+   "service": "repeater",
    "name": "Attic Net",
    "sponsor": "N9JBW / K9CCL",
    "location": "Chicago, IL",
@@ -2846,6 +2945,7 @@
   },
   {
    "id": 99,
+   "service": "repeater",
    "name": "East Coast IRLP Tech Net",
    "sponsor": "W9MOT",
    "location": "Schaumburg, IL",
@@ -2873,6 +2973,7 @@
   },
   {
    "id": 100,
+   "service": "repeater",
    "name": "WCARS Tuesday Tech Net",
    "sponsor": "WCARS",
    "location": "Glendale Heights, IL",
@@ -2900,6 +3001,7 @@
   },
   {
    "id": 101,
+   "service": "repeater",
    "name": "SARC Tech Net",
    "sponsor": "SARC",
    "location": "Schaumburg, IL",
@@ -2934,6 +3036,7 @@
   },
   {
    "id": 102,
+   "service": "repeater",
    "name": "Rock County Public Service net",
    "sponsor": "RCRA",
    "location": "Janesville, WI",
@@ -2961,6 +3064,7 @@
   },
   {
    "id": 103,
+   "service": "repeater",
    "name": "FRRL Tuesday Night 2 Meter Net",
    "sponsor": "FRRL",
    "location": "Elburn, IL",
@@ -2988,6 +3092,7 @@
   },
   {
    "id": 104,
+   "service": "repeater",
    "name": "En52net 2 meter SSB net",
    "sponsor": "En52net",
    "location": "",
@@ -3015,6 +3120,7 @@
   },
   {
    "id": 105,
+   "service": "repeater",
    "name": "DuPage Co. Emcomm Net",
    "sponsor": "DARC",
    "location": "Downers Grove, IL",
@@ -3046,6 +3152,7 @@
   },
   {
    "id": 106,
+   "service": "repeater",
    "name": "CFMC Weekly Info Net",
    "sponsor": "CFMC",
    "location": "Chicago, IL",
@@ -3073,6 +3180,7 @@
   },
   {
    "id": 107,
+   "service": "repeater",
    "name": "Six Meter Club of Chicago 6M Roundtable",
    "sponsor": "SMCC",
    "location": "DuPage Co, IL",
@@ -3100,6 +3208,7 @@
   },
   {
    "id": 108,
+   "service": "repeater",
    "name": "Tuesday Night Tech Net",
    "sponsor": "",
    "location": "",
@@ -3127,6 +3236,7 @@
   },
   {
    "id": 109,
+   "service": "repeater",
    "name": "Rookie Net",
    "sponsor": "MRAC",
    "location": "Milwaukee, WI",
@@ -3154,6 +3264,7 @@
   },
   {
    "id": 110,
+   "service": "repeater",
    "name": "ARES Net",
    "sponsor": "WCRA",
    "location": "Wheaton, IL",
@@ -3181,6 +3292,7 @@
   },
   {
    "id": 111,
+   "service": "repeater",
    "name": "Tasty Tuesday Net",
    "sponsor": "MRC",
    "location": "Milwaukee, WI",
@@ -3208,6 +3320,7 @@
   },
   {
    "id": 112,
+   "service": "repeater",
    "name": "Ozaukee Radio Club Informal Net",
    "sponsor": "ORC",
    "location": "Cedarburg, WI",
@@ -3235,6 +3348,7 @@
   },
   {
    "id": 113,
+   "service": "repeater",
    "name": "LaPort Co. ARES Skywarn",
    "sponsor": "LPCARC",
    "location": "LaPorte, IN",
@@ -3262,6 +3376,7 @@
   },
   {
    "id": 114,
+   "service": "repeater",
    "name": "Two Meter FM Information Net",
    "sponsor": "SMCC",
    "location": "Hinsdale, IL",
@@ -3289,6 +3404,7 @@
   },
   {
    "id": 115,
+   "service": "repeater",
    "name": "Ogle County ARES Net",
    "sponsor": "N9AUW",
    "location": "Oregon, IL",
@@ -3316,6 +3432,7 @@
   },
   {
    "id": 116,
+   "service": "repeater",
    "name": "Kane County OEM & ARES Skywarn Weather Net",
    "sponsor": "KC9OEM",
    "location": "St. Charles, IL",
@@ -3343,6 +3460,7 @@
   },
   {
    "id": 117,
+   "service": "repeater",
    "name": "K9YA Code Practice Net",
    "sponsor": "K9YA",
    "location": "Mix",
@@ -3370,6 +3488,7 @@
   },
   {
    "id": 118,
+   "service": "repeater",
    "name": "Chicago Area Talking Society(Cats) Net",
    "sponsor": "CATS",
    "location": "",
@@ -3397,6 +3516,7 @@
   },
   {
    "id": 119,
+   "service": "repeater",
    "name": "MCWA Six Meter Net",
    "sponsor": "MCWA",
    "location": "DuPage Co, IL",
@@ -3424,6 +3544,7 @@
   },
   {
    "id": 120,
+   "service": "repeater",
    "name": "New Ham Net",
    "sponsor": "SARC",
    "location": "Schaumburg, IL",
@@ -3451,6 +3572,7 @@
   },
   {
    "id": 121,
+   "service": "repeater",
    "name": "Wednesday Chat Net",
    "sponsor": "RARA",
    "location": "Rockford, IL",
@@ -3478,6 +3600,7 @@
   },
   {
    "id": 122,
+   "service": "repeater",
    "name": "STARS Weekly Skywarn Net",
    "sponsor": "STARS",
    "location": "Blue Island, IL",
@@ -3505,6 +3628,7 @@
   },
   {
    "id": 123,
+   "service": "repeater",
    "name": "The 970 Net",
    "sponsor": "LPCARC",
    "location": "LaPorte Co, IN",
@@ -3532,6 +3656,7 @@
   },
   {
    "id": 124,
+   "service": "repeater",
    "name": "Stephenson County ARES net",
    "sponsor": "",
    "location": "Stephenson Co, IL",
@@ -3559,6 +3684,7 @@
   },
   {
    "id": 125,
+   "service": "repeater",
    "name": "McHenry 6m Net",
    "sponsor": "K9EYE",
    "location": "McHenry Co",
@@ -3586,6 +3712,7 @@
   },
   {
    "id": 126,
+   "service": "repeater",
    "name": "6M AM Enthusiasts",
    "sponsor": "W9DUP",
    "location": "DuPage Co, IL",
@@ -3613,6 +3740,7 @@
   },
   {
    "id": 127,
+   "service": "repeater",
    "name": "IRL General Interest Net",
    "sponsor": "IRL",
    "location": "New Lenox, IL",
@@ -3640,6 +3768,7 @@
   },
   {
    "id": 128,
+   "service": "repeater",
    "name": "Greater Beloit Area Amateur Radio Club",
    "sponsor": "GBARC",
    "location": "Beloit, WI",
@@ -3667,6 +3796,7 @@
   },
   {
    "id": 129,
+   "service": "repeater",
    "name": "Lakeshore Public Service Net",
    "sponsor": "",
    "location": "Racine, WI",
@@ -3694,6 +3824,7 @@
   },
   {
    "id": 130,
+   "service": "repeater",
    "name": "Melrose Park Auxcomm",
    "sponsor": "",
    "location": "Melrose Park, IL",
@@ -3728,6 +3859,7 @@
   },
   {
    "id": 131,
+   "service": "repeater",
    "name": "FRRL 220 Net",
    "sponsor": "FRRL",
    "location": "",
@@ -3755,6 +3887,7 @@
   },
   {
    "id": 132,
+   "service": "repeater",
    "name": "Will Co. Skywarn",
    "sponsor": "WCARES",
    "location": "Frankfort, IL",
@@ -3782,6 +3915,7 @@
   },
   {
    "id": 133,
+   "service": "repeater",
    "name": "EN52net Weekly 6 meter net",
    "sponsor": "EN52net",
    "location": "",
@@ -3809,6 +3943,7 @@
   },
   {
    "id": 134,
+   "service": "repeater",
    "name": "CFMC 220 Roundtable Net",
    "sponsor": "CFMC",
    "location": "Chicago, IL",
@@ -3836,6 +3971,7 @@
   },
   {
    "id": 135,
+   "service": "repeater",
    "name": "Astro Net",
    "sponsor": "",
    "location": "Lake Co. In",
@@ -3867,6 +4003,7 @@
   },
   {
    "id": 136,
+   "service": "repeater",
    "name": "144.240 NET",
    "sponsor": "SWOT",
    "location": "Central WI",
@@ -3894,6 +4031,7 @@
   },
   {
    "id": 137,
+   "service": "repeater",
    "name": "Jefferson County ARES/RACES Net",
    "sponsor": "TCARC / W9MQB",
    "location": "Jefferson Co. WI",
@@ -3921,6 +4059,7 @@
   },
   {
    "id": 138,
+   "service": "repeater",
    "name": "Porter Co. Ares/Skywarn net",
    "sponsor": "PCARC",
    "location": "Valparaiso, IN",
@@ -3948,6 +4087,7 @@
   },
   {
    "id": 139,
+   "service": "repeater",
    "name": "49er Net",
    "sponsor": "Tri-town",
    "location": "Homewood, IL",
@@ -3975,6 +4115,7 @@
   },
   {
    "id": 140,
+   "service": "repeater",
    "name": "Elmer Net",
    "sponsor": "MRC",
    "location": "Milwaukee, WI",
@@ -4002,6 +4143,7 @@
   },
   {
    "id": 141,
+   "service": "repeater",
    "name": "LCARC Info Net",
    "sponsor": "LCARC",
    "location": "Merrillville, IN",
@@ -4036,6 +4178,7 @@
   },
   {
    "id": 142,
+   "service": "repeater",
    "name": "AREA Net",
    "sponsor": "A.R.E.A.",
    "location": "Markham, IL",
@@ -4063,6 +4206,7 @@
   },
   {
    "id": 143,
+   "service": "repeater",
    "name": "Kendall County ARES",
    "sponsor": "ARES",
    "location": "Yorkville, Illinois",
@@ -4090,6 +4234,7 @@
   },
   {
    "id": 144,
+   "service": "repeater",
    "name": "Stephenson County ARES Swap Net",
    "sponsor": "SCRA",
    "location": "Stephenson Co.",
@@ -4117,6 +4262,7 @@
   },
   {
    "id": 145,
+   "service": "repeater",
    "name": "PIMRC Club Net",
    "sponsor": "W9BUZ",
    "location": "Port of Indiana",
@@ -4144,6 +4290,7 @@
   },
   {
    "id": 146,
+   "service": "repeater",
    "name": "York Radio Club 70cm Net",
    "sponsor": "YRC",
    "location": "Downers Grove, IL",
@@ -4178,6 +4325,7 @@
   },
   {
    "id": 147,
+   "service": "repeater",
    "name": "2M AM Enthusiasts",
    "sponsor": "W9DUP",
    "location": "DuPage Co, IL",
@@ -4205,6 +4353,7 @@
   },
   {
    "id": 148,
+   "service": "repeater",
    "name": "NORA net",
    "sponsor": "NORA",
    "location": "Hawthorne Woods, IL",
@@ -4232,6 +4381,7 @@
   },
   {
    "id": 149,
+   "service": "repeater",
    "name": "BARS Wed Night 220 Round-table Rage-chew net",
    "sponsor": "Bars",
    "location": "Bolingbrook, IL",
@@ -4259,6 +4409,7 @@
   },
   {
    "id": 150,
+   "service": "repeater",
    "name": "Cook Co. ARES Net",
    "sponsor": "SARA",
    "location": "Chicago, IL",
@@ -4289,6 +4440,7 @@
   },
   {
    "id": 151,
+   "service": "repeater",
    "name": "Hobby Corner",
    "sponsor": "MAC",
    "location": "Niles, IL",
@@ -4316,6 +4468,7 @@
   },
   {
    "id": 152,
+   "service": "repeater",
    "name": "Melrose Park EMA ARES Net (MPPS)",
    "sponsor": "MP EMA",
    "location": "Melrose Park, IL",
@@ -4350,6 +4503,7 @@
   },
   {
    "id": 153,
+   "service": "repeater",
    "name": "1600 hrs Health and Wellness Net",
    "sponsor": "GCARC",
    "location": "Grundy Co.",
@@ -4377,6 +4531,7 @@
   },
   {
    "id": 154,
+   "service": "repeater",
    "name": "Q5 2-Meter SSB Net",
    "sponsor": "SWOT",
    "location": "Chicago, IL",
@@ -4404,6 +4559,7 @@
   },
   {
    "id": 155,
+   "service": "repeater",
    "name": "Severe Weather",
    "sponsor": "DARC",
    "location": "Downers Grove, IL",
@@ -4441,6 +4597,7 @@
   },
   {
    "id": 156,
+   "service": "repeater",
    "name": "CSRA 15 meter HF Net",
    "sponsor": "CSRA",
    "location": "Mix",
@@ -4468,6 +4625,7 @@
   },
   {
    "id": 157,
+   "service": "repeater",
    "name": "2 METER SIDEBAND NET",
    "sponsor": "K9CCL",
    "location": "Chicago, IL",
@@ -4495,6 +4653,7 @@
   },
   {
    "id": 158,
+   "service": "repeater",
    "name": "NORTHERN ILLINOIS Emergency Communications NET",
    "sponsor": "K9IIK",
    "location": "Schaumburg, IL",
@@ -4522,6 +4681,7 @@
   },
   {
    "id": 159,
+   "service": "repeater",
    "name": "Simplex Net - Beloit, WI",
    "sponsor": "",
    "location": "Beloit, WI",
@@ -4549,6 +4709,7 @@
   },
   {
    "id": 160,
+   "service": "repeater",
    "name": "WCARS Thursday Night Net",
    "sponsor": "WCARS",
    "location": "Chicago, IL",
@@ -4576,6 +4737,7 @@
   },
   {
    "id": 161,
+   "service": "repeater",
    "name": "DeKalb County ARES Net",
    "sponsor": "KARC",
    "location": "DeKalb Co, IL",
@@ -4603,6 +4765,7 @@
   },
   {
    "id": 162,
+   "service": "repeater",
    "name": "Fusion (Digital) Net",
    "sponsor": "RCRA",
    "location": "Clinton, WI",
@@ -4633,6 +4796,7 @@
   },
   {
    "id": 163,
+   "service": "repeater",
    "name": "Deep Dish Digital Net (Local 2)",
    "sponsor": "CLCC",
    "location": "Elburn, IL",
@@ -4674,6 +4838,7 @@
   },
   {
    "id": 164,
+   "service": "repeater",
    "name": "YL Net",
    "sponsor": "SMCC",
    "location": "Hinsdale, IL",
@@ -4715,6 +4880,7 @@
   },
   {
    "id": 165,
+   "service": "repeater",
    "name": "BARS Weekly Information & Traffic Net",
    "sponsor": "BARS",
    "location": "Bolingbrook, IL",
@@ -4749,6 +4915,7 @@
   },
   {
    "id": 166,
+   "service": "repeater",
    "name": "SARC Net",
    "sponsor": "SARC",
    "location": "Schaumburg, IL",
@@ -4781,6 +4948,7 @@
   },
   {
    "id": 167,
+   "service": "repeater",
    "name": "10 Meter Net",
    "sponsor": "Tri-town",
    "location": "Will/Cook Co, IL",
@@ -4808,6 +4976,7 @@
   },
   {
    "id": 168,
+   "service": "repeater",
    "name": "Aranci Club Net",
    "sponsor": "KI9U",
    "location": "Morocco, IN",
@@ -4835,6 +5004,7 @@
   },
   {
    "id": 169,
+   "service": "repeater",
    "name": "Rockford Area Ragchewers Net",
    "sponsor": "",
    "location": "Rockford Area",
@@ -4862,6 +5032,7 @@
   },
   {
    "id": 170,
+   "service": "repeater",
    "name": "Info",
    "sponsor": "N9IAA",
    "location": "Valparaiso, In",
@@ -4889,6 +5060,7 @@
   },
   {
    "id": 171,
+   "service": "repeater",
    "name": "Trivia Thursday",
    "sponsor": "MRC",
    "location": "Milwaukee, WI",
@@ -4916,6 +5088,7 @@
   },
   {
    "id": 172,
+   "service": "repeater",
    "name": "Madison Area Repeater Assn Net",
    "sponsor": "",
    "location": "Madison, WI",
@@ -4943,6 +5116,7 @@
   },
   {
    "id": 173,
+   "service": "repeater",
    "name": "Stephenson County SATERN Net",
    "sponsor": "",
    "location": "Freeport, IL",
@@ -4970,6 +5144,7 @@
   },
   {
    "id": 174,
+   "service": "repeater",
    "name": "Chicago C.E.R.T Group Net",
    "sponsor": "C.E.R.T",
    "location": "Chicago, IL",
@@ -4997,6 +5172,7 @@
   },
   {
    "id": 175,
+   "service": "repeater",
    "name": "Rock County Round Table",
    "sponsor": "RCRA",
    "location": "Janesville, Wi",
@@ -5024,6 +5200,7 @@
   },
   {
    "id": 176,
+   "service": "repeater",
    "name": "Thursday Night Social Net",
    "sponsor": "K9IQP",
    "location": "Lake Co, IL",
@@ -5051,6 +5228,7 @@
   },
   {
    "id": 177,
+   "service": "repeater",
    "name": "NSRC Net",
    "sponsor": "NSRC",
    "location": "NS. Chicago, IL",
@@ -5078,6 +5256,7 @@
   },
   {
    "id": 178,
+   "service": "repeater",
    "name": "CFMC Thursday Tech Net",
    "sponsor": "CFMC",
    "location": "Chicago, IL",
@@ -5105,6 +5284,7 @@
   },
   {
    "id": 179,
+   "service": "repeater",
    "name": "Astronomy Net",
    "sponsor": "DARC",
    "location": "Downers Grove, IL",
@@ -5132,6 +5312,7 @@
   },
   {
    "id": 180,
+   "service": "repeater",
    "name": "BARS SKYWARN TRAINING NET",
    "sponsor": "BARS",
    "location": "Bolingbrook, IL",
@@ -5159,6 +5340,7 @@
   },
   {
    "id": 181,
+   "service": "repeater",
    "name": "AmRRON Net",
    "sponsor": "AMRRON",
    "location": "Lake Co, McHenery Co/ Kenosha & Racine Co",
@@ -5193,6 +5375,7 @@
   },
   {
    "id": 182,
+   "service": "repeater",
    "name": "QCWA Net",
    "sponsor": "QCWA / CFAR",
    "location": "Chicago, IL",
@@ -5223,6 +5406,7 @@
   },
   {
    "id": 183,
+   "service": "repeater",
    "name": "The Nameless Net",
    "sponsor": "220 Guys RC",
    "location": "Chicago, IL",
@@ -5250,6 +5434,7 @@
   },
   {
    "id": 184,
+   "service": "repeater",
    "name": "40 Meter CodeCATS Net",
    "sponsor": "CSRA",
    "location": "Chicago, IL",
@@ -5277,6 +5462,7 @@
   },
   {
    "id": 185,
+   "service": "repeater",
    "name": "MRAC Friday Night 10 Meter Net",
    "sponsor": "MRAC",
    "location": "Milwaukee, WI",
@@ -5304,6 +5490,7 @@
   },
   {
    "id": 186,
+   "service": "repeater",
    "name": "Friday Night Fun Net With Jimmy Dorsey",
    "sponsor": "RARA",
    "location": "Rockford Area",
@@ -5338,6 +5525,7 @@
   },
   {
    "id": 187,
+   "service": "repeater",
    "name": "Pink Hamsters Young Ladys Net",
    "sponsor": "MRC",
    "location": "Milwaukee, WI",
@@ -5365,6 +5553,7 @@
   },
   {
    "id": 188,
+   "service": "repeater",
    "name": "BARS SSTV Net",
    "sponsor": "BARS",
    "location": "Bolingbrook, IL",
@@ -5406,6 +5595,7 @@
   },
   {
    "id": 189,
+   "service": "repeater",
    "name": "McHenry 10-10 Net",
    "sponsor": "NT9E",
    "location": "McHenry Co",
@@ -5433,6 +5623,7 @@
   },
   {
    "id": 190,
+   "service": "repeater",
    "name": "MRAC Friday Night 2 meter net",
    "sponsor": "MRAC",
    "location": "Milwaukee, WI",
@@ -5460,6 +5651,7 @@
   },
   {
    "id": 191,
+   "service": "repeater",
    "name": "RTTY AUTOSTART Net",
    "sponsor": "",
    "location": "Dupage Co., IL",
@@ -5483,6 +5675,7 @@
   },
   {
    "id": 192,
+   "service": "repeater",
    "name": "Day After Christmas Net",
    "sponsor": "KC9UNS / KA9QJG",
    "location": "Lake Co. IN",
@@ -5506,6 +5699,269 @@
      "pl": "131.8",
      "link": "",
      "label": ""
+    }
+   ]
+  },
+  {
+   "id": 193,
+   "service": "gmrs",
+   "name": "Unnecessary Necessities Net",
+   "sponsor": "",
+   "location": "Valparaiso, In",
+   "type": "General",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Sat",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     6
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "462.700",
+     "offset": "+5 MHz",
+     "pl": "141.3",
+     "link": "",
+     "label": "WQZW612"
+    }
+   ]
+  },
+  {
+   "id": 194,
+   "service": "gmrs",
+   "name": "NSEA Weekly Radio Net",
+   "sponsor": "NSEA",
+   "location": "Park Ridge, IL",
+   "type": "Traffic",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Sun",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "462.675",
+     "offset": "+5 MHz",
+     "pl": "141.3",
+     "link": "",
+     "label": "KAE2050"
+    }
+   ]
+  },
+  {
+   "id": 195,
+   "service": "gmrs",
+   "name": "NSEA Weekly Radio Net",
+   "sponsor": "NSEA",
+   "location": "Laporte, In",
+   "type": "Traffic",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Sun",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "462.675",
+     "offset": "+5 MHz",
+     "pl": "141.3",
+     "link": "",
+     "label": "KAE2050"
+    }
+   ]
+  },
+  {
+   "id": 196,
+   "service": "gmrs",
+   "name": "The Monday Night Trivia Net",
+   "sponsor": "",
+   "location": "Valparaiso, IN",
+   "type": "EM",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Mon",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     1
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "462.700",
+     "offset": "+5 MHz",
+     "pl": "141.3",
+     "link": "",
+     "label": "WQZW612"
+    }
+   ]
+  },
+  {
+   "id": 197,
+   "service": "gmrs",
+   "name": "Monday Meltdown",
+   "sponsor": "Rugged 575 Repeater",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Mon",
+   "time": "9:00PM",
+   "rule": {
+    "days": [
+     1
+    ]
+   },
+   "start": 1260,
+   "freqs": [
+    {
+     "freq": "462.575",
+     "offset": "+5 MHz",
+     "pl": "Unlisted",
+     "link": "",
+     "label": "WRDU235"
+    }
+   ]
+  },
+  {
+   "id": 198,
+   "service": "gmrs",
+   "name": "Kane County GMRS Skywarn Weather Net",
+   "sponsor": "Kane County OEM",
+   "location": "Elburn, IL",
+   "type": "OEM/WX",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "1st & 3nd Tue",
+   "time": "6:30PM",
+   "rule": {
+    "days": [
+     2
+    ],
+    "nth": [
+     1,
+     3
+    ]
+   },
+   "start": 1110,
+   "freqs": [
+    {
+     "freq": "462.600",
+     "offset": "+5 MHz",
+     "pl": "156.7",
+     "link": "",
+     "label": "WRKY264"
+    }
+   ]
+  },
+  {
+   "id": 199,
+   "service": "gmrs",
+   "name": "DuPage County ARES GMRS Skywarn Weather Net",
+   "sponsor": "DuPage County ARES",
+   "location": "Naperville, IL",
+   "type": "ARES/WX",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "2nd & 4th Tue",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     2
+    ],
+    "nth": [
+     2,
+     4
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "462.575",
+     "offset": "+5 MHz",
+     "pl": "Unlisted",
+     "link": "",
+     "label": "WRDU235"
+    }
+   ]
+  },
+  {
+   "id": 200,
+   "service": "gmrs",
+   "name": "Midwest Regional Net",
+   "sponsor": "",
+   "location": "Hammond, IN",
+   "type": "General",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Wed",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "462.575",
+     "offset": "+5 MHz",
+     "pl": "107.2",
+     "link": "",
+     "label": "WRDC559"
+    }
+   ]
+  },
+  {
+   "id": 201,
+   "service": "gmrs",
+   "name": "ARES Net Indiana District 1",
+   "sponsor": "ARES",
+   "location": "Valparaiso, IN",
+   "type": "EM",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "3rd Thurs",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     4
+    ],
+    "nth": [
+     3
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "462.700",
+     "offset": "+5 MHz",
+     "pl": "141.3",
+     "link": "",
+     "label": "WQZW612"
     }
    ]
   }

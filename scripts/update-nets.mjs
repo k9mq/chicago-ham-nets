@@ -5,8 +5,8 @@ import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 
 const SHEET_ID = '1YdopCuQOizD7iSrC_PO3Tnn62rknWkQM_FJ0ASDg1V8';
-const GID = '0';
-const URL = `https://docs.google.com/spreadsheets/d/${SHEET_ID}/export?format=csv&gid=${GID}`;
+const GIDS = { repeater: '0', gmrs: '175816510' };
+const urlFor = gid => `https://docs.google.com/spreadsheets/d/${SHEET_ID}/export?format=csv&gid=${gid}`;
 const OUT = join(dirname(fileURLToPath(import.meta.url)), '..', 'public', 'nets.json');
 
 function parseCSV(text) {
@@ -33,10 +33,10 @@ const ORD = { '1st': 1, first: 1, '2nd': 2, second: 2, '3rd': 3, third: 3, '4th'
 
 // "12:00AM" -> minutes after midnight, or null
 function parseTime(s) {
-  const m = /^(\d{1,2}):(\d\d)\s*([AP])M$/i.exec((s || '').trim());
+  const m = /^(\d{1,2})(?::(\d\d))?\s*([AP])M$/i.exec((s || '').trim());
   if (!m) return null;
   let h = +m[1] % 12; if (m[3].toUpperCase() === 'P') h += 12;
-  return h * 60 + +m[2];
+  return h * 60 + +(m[2] || 0);
 }
 
 // Day column text -> { days:[0-6]|null, nth:[1-5]|null, months:[1-12]|null, date:[m,d]|null } or null if unparseable
@@ -53,7 +53,7 @@ function parseDays(raw) {
   const dayTok = Object.keys(DAYS).find(k => new RegExp(`\\b${k}`).test(s));
   if (!dayTok) return null;
   const rule = { days: [DAYS[dayTok]] };
-  const nth = [...s.matchAll(/\b(1st|2nd|3rd|4th|5th|first|second|third|fourth|fifth)\b/g)].map(x => ORD[x[1]]);
+  const nth = [...s.matchAll(/\b(\d)(?:st|nd|rd|th)\b|\b(first|second|third|fourth|fifth)\b/g)].map(x => x[1] ? +x[1] : ORD[x[2]]);
   if (nth.length) rule.nth = nth;
   if ((m = /\((\w{3})\w* to (\w{3})\w*\)/.exec(s)) && MONTHS[m[1]] && MONTHS[m[2]]) {
     const a = MONTHS[m[1]], b = MONTHS[m[2]], ms = [];
@@ -82,7 +82,7 @@ export function buildNets(rows) {
       continue;
     }
     cur = {
-      id: nets.length,
+      id: nets.length, service: 'repeater',
       name: clean(name), sponsor: clean(sponsor), location: clean(location),
       type: clean(type), audio: clean(audio), info: clean(info), checked: clean(checked),
       schedule: clean(day), time: clean(time),
@@ -95,16 +95,52 @@ export function buildNets(rows) {
   return { updated, nets };
 }
 
-async function main() {
-  const local = process.argv[2];
+// GMRS tab: "Day/Time CST" is one column like "Sat @ 7:00PM" or "2nd & 4th Tue @ 7:00PM"
+export function buildGmrsNets(rows, startId) {
+  const nets = [];
+  let prev = null;
+  for (const r of rows.slice(1)) {
+    const [dt, name, sponsor, location, type, callsign, freq, shift, pl] = r;
+    if (/^Know of a net/i.test(clean(name))) break;
+    const [dayPart, timePart] = clean(dt).split('@').map(clean);
+    if (!dayPart || !timePart) continue;
+    // a blank name means "same net, another time/location"
+    const base = !clean(name) && prev ? prev : { name: clean(name), sponsor: clean(sponsor), type: clean(type), callsign: clean(callsign) };
+    if (!base.name) continue;
+    const net = {
+      id: startId + nets.length, service: 'gmrs',
+      name: base.name, sponsor: base.sponsor, location: clean(location),
+      type: base.type, audio: '', info: '', checked: '',
+      schedule: dayPart, time: timePart,
+      rule: parseDays(dayPart), start: parseTime(timePart),
+      freqs: clean(freq) ? [{
+        freq: clean(freq), offset: clean(shift).replace(/\s*\+\s*/, '+').replace(/mhz/i, ' MHz'),
+        pl: clean(pl), link: '', label: clean(callsign) || base.callsign,
+      }] : [],
+    };
+    nets.push(net);
+    if (clean(name)) prev = base;
+  }
+  return nets;
+}
+
+async function getCSV(gid, local) {
   const text = local ? readFileSync(local, 'utf8') : await (async () => {
-    const res = await fetch(URL, { redirect: 'follow' });
-    if (!res.ok) throw new Error(`Sheet fetch failed: HTTP ${res.status}`);
+    const res = await fetch(urlFor(gid), { redirect: 'follow' });
+    if (!res.ok) throw new Error(`Sheet fetch failed (gid ${gid}): HTTP ${res.status}`);
     return res.text();
   })();
   if (text.trimStart().startsWith('<')) throw new Error('Got HTML instead of CSV (sheet no longer public?)');
-  const { updated, nets } = buildNets(parseCSV(text));
+  return parseCSV(text);
+}
+
+async function main() {
+  const [localRepeater, localGmrs] = process.argv.slice(2);
+  const { updated, nets } = buildNets(await getCSV(GIDS.repeater, localRepeater));
   if (nets.length < 50) throw new Error(`Only ${nets.length} nets parsed; refusing to overwrite data`);
+  const gmrs = buildGmrsNets(await getCSV(GIDS.gmrs, localGmrs), nets.length);
+  if (gmrs.length < 3) throw new Error(`Only ${gmrs.length} GMRS nets parsed; refusing to overwrite data`);
+  nets.push(...gmrs);
   const scheduled = nets.filter(n => n.rule && n.start != null).length;
   const out = {
     source: `https://docs.google.com/spreadsheets/d/${SHEET_ID}/edit`,
@@ -113,7 +149,7 @@ async function main() {
     nets,
   };
   writeFileSync(OUT, JSON.stringify(out, null, 1) + '\n');
-  console.log(`Wrote ${nets.length} nets (${scheduled} with a parseable schedule), sheet updated ${updated}`);
+  console.log(`Wrote ${nets.length} nets (${gmrs.length} GMRS; ${scheduled} with a parseable schedule), sheet updated ${updated}`);
   for (const n of nets.filter(n => !(n.rule && n.start != null))) console.log(`  unscheduled: ${n.name} [${n.schedule} @ ${n.time}]`);
 }
 main().catch(e => { console.error(e); process.exit(1); });

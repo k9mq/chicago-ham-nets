@@ -51,6 +51,7 @@ footer{max-width:1100px;margin:0 auto;padding:0 16px 40px;color:var(--mute);font
 <main>
   <div class="controls">
     <input id="q" type="search" placeholder="Search name, club, town, frequency…" aria-label="Search nets">
+    <select id="service" aria-label="Service"><option value="">Ham + GMRS</option><option value="repeater">Ham repeater nets</option><option value="gmrs">GMRS nets</option></select>
     <select id="band" aria-label="Band"><option value="">All bands</option><option>HF</option><option>VHF</option><option>UHF</option></select>
     <select id="type" aria-label="Type"><option value="">All types</option></select>
   </div>
@@ -58,7 +59,7 @@ footer{max-width:1100px;margin:0 auto;padding:0 16px 40px;color:var(--mute);font
 </main>
 <footer>
   <p>Data: <a id="src" href="#">Chicago Area Net Directory (CAND)</a>, created by Ben Straw, KC9UNS, and maintained by Ben and other contributors. Thanks, Ben! Last updated <span id="upd">?</span> by its maintainers; copied here <span id="fetched">?</span> and refreshed nightly at midnight Chicago time.
-  The directory doesn't list net lengths, so a net is shown as "on the air" for 60 minutes after its start time. Times are Chicago local time. Always confirm with the sponsoring club — nets come and go.</p>
+  The directory doesn't list net lengths, so a net is shown as "on the air" for 60 minutes after its start time. Times are Chicago local time. GMRS nets come from the directory's GMRS tab (the sheet warns some may be defunct due to the FCC's GMRS rule changes). Always confirm with the sponsoring club — nets come and go.</p>
 </footer>
 <script>
 const TZ='America/Chicago', DURATION=60;
@@ -88,7 +89,8 @@ const linkify=s=>esc(s).replace(/(https?:\/\/[^\s<]+|www\.[^\s<]+)/g,u=>`<a href
 
 function matches(n){
   const q=document.getElementById('q').value.trim().toLowerCase();
-  const b=document.getElementById('band').value, t=document.getElementById('type').value;
+  const sv=document.getElementById('service').value, b=document.getElementById('band').value, t=document.getElementById('type').value;
+  if(sv&&n.service!==sv)return false;
   if(t&&n.type!==t)return false;
   if(b&&!n.freqs.some(f=>band(f.freq)===b))return false;
   if(q){const hay=[n.name,n.sponsor,n.location,n.type,...n.freqs.flatMap(f=>[f.freq,f.label])].join(' ').toLowerCase();if(!q.split(/\s+/).every(w=>hay.includes(w)))return false}
@@ -100,7 +102,7 @@ function card(n,cls,when){
   const site=n.info?`<div class="meta">${linkify(n.info)}</div>`:'';
   return `<div class="card"><div class="when">${when}</div><h3>${esc(n.name)}</h3>
   <div class="meta">${[n.sponsor,n.location].filter(Boolean).map(esc).join(' · ')}</div>
-  <div>${n.type?`<span class="tag">${esc(n.type)}</span>`:''}${n.schedule&&/\d(st|nd|rd|th)|first|except|Oct|Dec/i.test(n.schedule)?`<span class="tag">${esc(n.schedule)}</span>`:''}</div>
+  <div>${n.service==='gmrs'?`<span class="tag">GMRS</span>`:''}${n.type?`<span class="tag">${esc(n.type)}</span>`:''}${n.schedule&&/\d(st|nd|rd|th)|first|except|Oct|Dec/i.test(n.schedule)?`<span class="tag">${esc(n.schedule)}</span>`:''}</div>
   <ul class="freqs">${fr}</ul>${site}</div>`;
 }
 
@@ -145,10 +147,10 @@ fetch('nets.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
   document.getElementById('fetched').textContent=d.fetchedOn;
   const types=[...new Set(d.nets.map(n=>n.type).filter(Boolean))].sort();
   document.getElementById('type').insertAdjacentHTML('beforeend',types.map(t=>`<option>${esc(t)}</option>`).join(''));
-  document.getElementById('status').textContent=`${d.nets.length} nets in directory`;
+  document.getElementById('status').textContent=`${d.nets.length} nets in directory (${d.nets.filter(n=>n.service==='gmrs').length} GMRS)`;
   render();
 }).catch(e=>{document.getElementById('app').innerHTML='<p class="empty">Could not load net data.</p>'});
-for(const id of['q','band','type'])document.getElementById(id).addEventListener('input',render);
+for(const id of['q','service','band','type'])document.getElementById(id).addEventListener('input',render);
 setInterval(render,30000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)render()});
 </script>

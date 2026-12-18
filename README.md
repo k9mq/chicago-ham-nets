@@ -1,7 +1,7 @@
 # Chicago Ham Nets dashboard
 
 Live dashboard of which Chicago-area amateur radio nets are on the air now and which are coming up later today.
-Data comes from the [Chicago Area Net Directory](http://tinyurl.com/chicago-ham-nets) Google Sheet.
+Data comes from the *Repeater Nets* and *GMRS Nets* tabs of the [Chicago Area Net Directory](http://tinyurl.com/chicago-ham-nets) Google Sheet (the *VOIP Nets* tab is not used yet).
 
 **Credit:** the Chicago Area Net Directory (CAND) was created in 2011 by Ben Straw, KC9UNS, and is kept up to date by Ben and other contributors. This dashboard is just a different view of their work. To suggest a change to a net listing, email Ben at KC9UNS@gmail.com or see the sheet itself.
 
