@@ -7569,14 +7569,14 @@
    "audio": "",
    "info": "https://www.eastcoastreflector.com/",
    "checked": "",
-   "schedule": "Friday ?",
-   "time": "",
+   "schedule": "Friday",
+   "time": "8:00PM",
    "rule": {
     "days": [
      5
     ]
    },
-   "start": null,
+   "start": 1200,
    "freqs": [],
    "connect": [
     "ALLSTAR: 27339, 45192, 45225",
