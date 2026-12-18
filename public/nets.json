@@ -5964,6 +5964,1804 @@
      "label": "WQZW612"
     }
    ]
+  },
+  {
+   "id": 202,
+   "service": "voip",
+   "name": "Insomniac Trivia Net",
+   "sponsor": "WIN",
+   "location": "",
+   "type": "Triva",
+   "audio": "",
+   "info": "http://insomniac-group.com/",
+   "checked": "",
+   "schedule": "Daily",
+   "time": "12AM",
+   "rule": {
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "start": 0,
+   "freqs": [],
+   "connect": [
+    "ALLSTAR: 2560",
+    "EL: KA6WIN-L. (126012)",
+    "IRLP: 9100"
+   ]
+  },
+  {
+   "id": 203,
+   "service": "voip",
+   "name": "Morning Brew",
+   "sponsor": "ECR",
+   "location": "",
+   "type": "General",
+   "audio": "",
+   "info": "https://www.eastcoastreflector.com/",
+   "checked": "",
+   "schedule": "Daily",
+   "time": "6AM-8AM",
+   "rule": {
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "start": 360,
+   "freqs": [],
+   "connect": [
+    "ALLSTAR: 27339, 45192, 45225",
+    "IRLP: 9050",
+    "DMR: 3129973",
+    "D-STAR: XRF(XLX)237A, XRF(XLX)256E",
+    "EL: *ECR9050*, WB2JPQ-R/L",
+    "YSF: YSF-92805, YSF-44444",
+    "HH: 94049, 1362",
+    "HOI: 15001"
+   ],
+   "duration": 120
+  },
+  {
+   "id": 204,
+   "service": "voip",
+   "name": "Handiham Radio Club Net",
+   "sponsor": "",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Daily",
+   "time": "11:00AM",
+   "rule": {
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "start": 660,
+   "freqs": [],
+   "connect": [
+    "AS: 473670"
+   ]
+  },
+  {
+   "id": 205,
+   "service": "voip",
+   "name": "The Lunch Bunch",
+   "sponsor": "",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Daily",
+   "time": "11:00AM",
+   "rule": {
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "start": 660,
+   "freqs": [],
+   "connect": [
+    "AS: 50015"
+   ]
+  },
+  {
+   "id": 206,
+   "service": "voip",
+   "name": "RCWA Boredom Breaker NET",
+   "sponsor": "RCWA",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "https://www.rcwa.org/",
+   "checked": "",
+   "schedule": "Daily",
+   "time": "12:00PM",
+   "rule": {
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "start": 720,
+   "freqs": [],
+   "connect": [
+    "DMR: TGIF 49562",
+    "D-STAR: XLXOKL A",
+    "YSF: XLXOKL A",
+    "AS: 49562",
+    "EL: N5XQK-R",
+    "HH: 94002"
+   ]
+  },
+  {
+   "id": 207,
+   "service": "voip",
+   "name": "Drive Time Net",
+   "sponsor": "Phil-Mont Mobile Radio Club",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "https://www.phil-mont.org/",
+   "checked": "",
+   "schedule": "Daily",
+   "time": "4PM",
+   "rule": {
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "start": 960,
+   "freqs": [],
+   "connect": [
+    "Allstar: 47970",
+    "EL: W3QV-R"
+   ]
+  },
+  {
+   "id": 208,
+   "service": "voip",
+   "name": "The Diner",
+   "sponsor": "America's Kansas City Wide",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "https://www.kansascityroom-wide.com/nets/",
+   "checked": "",
+   "schedule": "Weekdays",
+   "time": "4:00am",
+   "rule": {
+    "days": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "start": 240,
+   "freqs": [],
+   "connect": [
+    "YSF: US-KCWIDE, US-XLX458",
+    "DMR: 313136",
+    "EL: WØFH-L"
+   ]
+  },
+  {
+   "id": 209,
+   "service": "voip",
+   "name": "2nd Cup",
+   "sponsor": "ECR",
+   "location": "",
+   "type": "General",
+   "audio": "",
+   "info": "https://www.eastcoastreflector.com/",
+   "checked": "",
+   "schedule": "Random weekday",
+   "time": "8:00AM",
+   "rule": null,
+   "start": 480,
+   "freqs": [],
+   "connect": [
+    "ALLSTAR: 27339, 45192, 45225",
+    "IRLP: 9050",
+    "DMR: 3129973",
+    "D-STAR: XRF(XLX)237A, XRF(XLX)256E",
+    "EL: *ECR9050*, WB2JPQ-R/L",
+    "YSF: YSF-92805, YSF-44444",
+    "HH: 94049, 1362",
+    "HOI: 15001"
+   ]
+  },
+  {
+   "id": 210,
+   "service": "voip",
+   "name": "PAAROS(Polish-American Amatuer Radio Operators Society) Net",
+   "sponsor": "PAAROS",
+   "location": "",
+   "type": "Club",
+   "audio": "",
+   "info": "Polish-American Amatuer Radio Operators Society. BrandMeister TG #26018 and YSFReflector #88843. This is for polish speaking people but everyone is invited. http://paaros.com/",
+   "checked": "",
+   "schedule": "1st and 3rd Sunday",
+   "time": "10:00 AM",
+   "rule": {
+    "days": [
+     0
+    ],
+    "nth": [
+     1,
+     3
+    ]
+   },
+   "start": 600,
+   "freqs": [],
+   "connect": [
+    "DMR: 26018",
+    "YSF: 88843"
+   ]
+  },
+  {
+   "id": 211,
+   "service": "voip",
+   "name": "Illinois Digital Net",
+   "sponsor": "Illinois Link Group",
+   "location": "",
+   "type": "Digital",
+   "audio": "",
+   "info": "https://groups.io/g/Illinoislink",
+   "checked": "",
+   "schedule": "1st & 3rd Sun",
+   "time": "5:00PM",
+   "rule": {
+    "days": [
+     0
+    ],
+    "nth": [
+     1,
+     3
+    ]
+   },
+   "start": 1020,
+   "freqs": [],
+   "connect": [
+    "WiresX 21565",
+    "DMR 31171",
+    "Tgif 31171",
+    "YSF 83132",
+    "allstar 42810",
+    "P25 31171",
+    "Nxdn 31171",
+    "Dstar XLX 334G, DCS 334G, XRF 334G"
+   ]
+  },
+  {
+   "id": 212,
+   "service": "voip",
+   "name": "West Central Indiana Amateur radio Sunday Night Net",
+   "sponsor": "Seth K9XG/WC9IN",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "https://www.wc9in.net/",
+   "checked": "",
+   "schedule": "Sun",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 1140,
+   "freqs": [],
+   "connect": [
+    "Allstar: 626480",
+    "Echolink: WC9IN-R",
+    "TGIF DMR: TG 79507 TS2"
+   ]
+  },
+  {
+   "id": 213,
+   "service": "voip",
+   "name": "Brandmeister Worldwide DMR Net",
+   "sponsor": "Brandmeister",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Sat",
+   "time": "11:00AM",
+   "rule": {
+    "days": [
+     6
+    ]
+   },
+   "start": 660,
+   "freqs": [],
+   "connect": [
+    "DMR: (WW) TG 91"
+   ]
+  },
+  {
+   "id": 214,
+   "service": "voip",
+   "name": "SCARSVOIP Full net",
+   "sponsor": "",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "SCARSVOIP.COM",
+   "checked": "",
+   "schedule": "Sat",
+   "time": "7:00AM",
+   "rule": {
+    "days": [
+     6
+    ]
+   },
+   "start": 420,
+   "freqs": [],
+   "connect": [
+    "IRLP: 9614",
+    "EL: *SCARS* / 96140",
+    "AllSTAR 27404",
+    "DMR TG 3145983",
+    "D-STAR XLX004-J",
+    "FUSION YSF XLX004",
+    "M17-SCS-J"
+   ]
+  },
+  {
+   "id": 215,
+   "service": "voip",
+   "name": "SCARS Intercontinental Net",
+   "sponsor": "",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "SCARSVOIP.COM",
+   "checked": "",
+   "schedule": "Sat",
+   "time": "11:00AM",
+   "rule": {
+    "days": [
+     6
+    ]
+   },
+   "start": 660,
+   "freqs": [],
+   "connect": [
+    "IRLP: 9614",
+    "EL: *SCARS* / 96140",
+    "AllSTAR 27404",
+    "DMR TG 3145983",
+    "D-STAR XLX004-J",
+    "FUSION YSF XLX004",
+    "M17-SCS-J"
+   ]
+  },
+  {
+   "id": 216,
+   "service": "voip",
+   "name": "M17 Net",
+   "sponsor": "America's Kansas City Wide",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Sat",
+   "time": "12:00PM",
+   "rule": {
+    "days": [
+     6
+    ]
+   },
+   "start": 720,
+   "freqs": [],
+   "connect": [
+    "YSF: US-KCWIDE, US-XLX458",
+    "DMR: 313136",
+    "EL: WØFH-L"
+   ]
+  },
+  {
+   "id": 217,
+   "service": "voip",
+   "name": "The Everything Net",
+   "sponsor": "",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Sat",
+   "time": "2:00PM",
+   "rule": {
+    "days": [
+     6
+    ]
+   },
+   "start": 840,
+   "freqs": [],
+   "connect": [
+    "AS: 48290",
+    "IRLP: 9252",
+    "EL: 286905"
+   ]
+  },
+  {
+   "id": 218,
+   "service": "voip",
+   "name": "Radio Check Net With Doctor Parrot",
+   "sponsor": "America's Kansas City Wide",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Sat",
+   "time": "6:00PM",
+   "rule": {
+    "days": [
+     6
+    ]
+   },
+   "start": 1080,
+   "freqs": [],
+   "connect": [
+    "YSF: US-KCWIDE, US-XLX458",
+    "DMR: 313136",
+    "EL: WØFH-L"
+   ]
+  },
+  {
+   "id": 219,
+   "service": "voip",
+   "name": "Saturday Evening Rag Chew Net",
+   "sponsor": "",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "SCARSVOIP.COM",
+   "checked": "",
+   "schedule": "Sat",
+   "time": "6:00PM",
+   "rule": {
+    "days": [
+     6
+    ]
+   },
+   "start": 1080,
+   "freqs": [],
+   "connect": [
+    "IRLP: 9614",
+    "EL: *SCARS* / 96140",
+    "AllSTAR 27404",
+    "DMR TG 3145983",
+    "D-STAR XLX004-J",
+    "FUSION YSF XLX004",
+    "M17-SCS-J"
+   ]
+  },
+  {
+   "id": 220,
+   "service": "voip",
+   "name": "The TnT Net",
+   "sponsor": "11CATS",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "https://www.11cats.org/",
+   "checked": "",
+   "schedule": "Sat",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     6
+    ]
+   },
+   "start": 1140,
+   "freqs": [],
+   "connect": [
+    "EL: *11CATS*, *11CATS2*",
+    "IRLP: 0107, 0112",
+    "AS: 55763, 56053"
+   ]
+  },
+  {
+   "id": 221,
+   "service": "voip",
+   "name": "Triva Net",
+   "sponsor": "ECR",
+   "location": "",
+   "type": "Triva",
+   "audio": "",
+   "info": "https://www.eastcoastreflector.com/",
+   "checked": "",
+   "schedule": "Sat",
+   "time": "10:00PM",
+   "rule": {
+    "days": [
+     6
+    ]
+   },
+   "start": 1320,
+   "freqs": [],
+   "connect": [
+    "ALLSTAR: 27339, 45192, 45225",
+    "IRLP: 9050",
+    "DMR: 3129973",
+    "D-STAR: XRF(XLX)237A, XRF(XLX)256E",
+    "EL: *ECR9050*, WB2JPQ-R/L",
+    "YSF: YSF-92805, YSF-44444",
+    "HH: 94049, 1362",
+    "HOI: 15001"
+   ]
+  },
+  {
+   "id": 222,
+   "service": "voip",
+   "name": "Sunday Simplicity",
+   "sponsor": "Our Coffee Shop",
+   "location": "",
+   "type": "Other",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Sun",
+   "time": "8:00AM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 480,
+   "freqs": [],
+   "connect": [
+    "EL: *K6FN*"
+   ]
+  },
+  {
+   "id": 223,
+   "service": "voip",
+   "name": "Amateurs for Christ Net",
+   "sponsor": "11CATS",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "https://www.11cats.org/",
+   "checked": "",
+   "schedule": "Sun",
+   "time": "3:00PM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 900,
+   "freqs": [],
+   "connect": [
+    "EL: *11CATS*, *11CATS2*",
+    "IRLP: 0107, 0112",
+    "AS 55763, 56053"
+   ]
+  },
+  {
+   "id": 224,
+   "service": "voip",
+   "name": "The Raspberry Pi Net",
+   "sponsor": "ROC-HAM Radio Network",
+   "location": "",
+   "type": "Tech",
+   "audio": "",
+   "info": "https://www.roc-ham.net/raspberry-pi-net/",
+   "checked": "",
+   "schedule": "Sun",
+   "time": "4:00PM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 960,
+   "freqs": [],
+   "connect": [
+    "AS: 2585, 47620, 47918, 53130, 53131",
+    "EL: 531091"
+   ]
+  },
+  {
+   "id": 225,
+   "service": "voip",
+   "name": "Sunday Evening Rag Chew Net",
+   "sponsor": "",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "SCARSVOIP.COM",
+   "checked": "",
+   "schedule": "Sun",
+   "time": "6:00PM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 1080,
+   "freqs": [],
+   "connect": [
+    "IRLP: 9614",
+    "EL: *SCARS* / 96140",
+    "AllSTAR 27404",
+    "DMR TG 3145983",
+    "D-STAR XLX004-J",
+    "FUSION YSF XLX004",
+    "M17-SCS-J"
+   ]
+  },
+  {
+   "id": 226,
+   "service": "voip",
+   "name": "HF& Antenna Net",
+   "sponsor": "America's Kansas City Wide",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "https://www.kansascityroom-wide.com/nets/",
+   "checked": "",
+   "schedule": "Sun",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 1140,
+   "freqs": [],
+   "connect": [
+    "YSF: US-KCWIDE, US-XLX458",
+    "DMR: 313136",
+    "EL: WØFH-L"
+   ]
+  },
+  {
+   "id": 227,
+   "service": "voip",
+   "name": "WCARS Net",
+   "sponsor": "WCARS",
+   "location": "",
+   "type": "General",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Sun",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 1140,
+   "freqs": [],
+   "connect": [
+    "DMR: TGIF TG 65535 (WCARS)",
+    "YSF: 65535 (US WCARS YSF)",
+    "ASL node 630121",
+    "Echolink \"N9HXR-R\" 320720"
+   ]
+  },
+  {
+   "id": 228,
+   "service": "voip",
+   "name": "TAC-310 Net",
+   "sponsor": "",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Sun",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 1140,
+   "freqs": [],
+   "connect": [
+    "DMR: TAC-310 310"
+   ]
+  },
+  {
+   "id": 229,
+   "service": "voip",
+   "name": "The Radiocative Net",
+   "sponsor": "America's Kansas City Wide",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Sun",
+   "time": "9:30PM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 1290,
+   "freqs": [],
+   "connect": [
+    "YSF: US-KCWIDE, US-XLX458",
+    "DMR: 313136",
+    "EL: WØFH-L"
+   ]
+  },
+  {
+   "id": 230,
+   "service": "voip",
+   "name": "Midnight DMR Net",
+   "sponsor": "",
+   "location": "",
+   "type": "General",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Sun",
+   "time": "11:00PM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 1380,
+   "freqs": [],
+   "connect": [
+    "DMR: TAC-310 310"
+   ]
+  },
+  {
+   "id": 231,
+   "service": "voip",
+   "name": "Diailog with Dan",
+   "sponsor": "America's Kansas City Wide",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "https://www.kansascityroom-wide.com/nets/",
+   "checked": "",
+   "schedule": "Mon",
+   "time": "9:00PM",
+   "rule": {
+    "days": [
+     1
+    ]
+   },
+   "start": 1260,
+   "freqs": [],
+   "connect": [
+    "YSF: US-KCWIDE, US-XLX458",
+    "DMR: 313136",
+    "EL: WØFH-L"
+   ]
+  },
+  {
+   "id": 232,
+   "service": "voip",
+   "name": "Bay International Net",
+   "sponsor": "America's Kansas City Wide",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "https://www.kansascityroom-wide.com/nets/",
+   "checked": "",
+   "schedule": "Mon",
+   "time": "9:00PM",
+   "rule": {
+    "days": [
+     1
+    ]
+   },
+   "start": 1260,
+   "freqs": [],
+   "connect": [
+    "YSF: US-KCWIDE, US-XLX458",
+    "DMR: 313136",
+    "EL: WØFH-L"
+   ]
+  },
+  {
+   "id": 233,
+   "service": "voip",
+   "name": "Parks On The Air (POTA) Net",
+   "sponsor": "America's Kansas City Wide",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Mon",
+   "time": "6:00PM",
+   "rule": {
+    "days": [
+     1
+    ]
+   },
+   "start": 1080,
+   "freqs": [],
+   "connect": [
+    "DMR: Brandmeister 313136",
+    "D-STAR: XLX458/XRF458 A",
+    "Fusion: US-KCWIDE, YSF32453",
+    "EL: WØFH-L"
+   ]
+  },
+  {
+   "id": 234,
+   "service": "voip",
+   "name": "MichiganOne DMR Tech Net",
+   "sponsor": "MichiganOne",
+   "location": "",
+   "type": "Tech",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Mon",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     1
+    ]
+   },
+   "start": 1140,
+   "freqs": [],
+   "connect": [
+    "DMR: 31266"
+   ]
+  },
+  {
+   "id": 235,
+   "service": "voip",
+   "name": "Worldwide Trivia Net",
+   "sponsor": "America's Kansas City Wide",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Mon",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     1
+    ]
+   },
+   "start": 1140,
+   "freqs": [],
+   "connect": [
+    "YSF: US-KCWIDE, US-XLX458",
+    "DMR: 313136",
+    "EL: WØFH-L"
+   ]
+  },
+  {
+   "id": 236,
+   "service": "voip",
+   "name": "Fusion Technical Net",
+   "sponsor": "MNWi",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Mon",
+   "time": "7:30PM",
+   "rule": {
+    "days": [
+     1
+    ]
+   },
+   "start": 1170,
+   "freqs": [],
+   "connect": [
+    "WiRES-X: 21493",
+    "YSF: US MNWis RDNT (#21493)"
+   ]
+  },
+  {
+   "id": 237,
+   "service": "voip",
+   "name": "310 DMR Net",
+   "sponsor": "DMR-CBRO",
+   "location": "",
+   "type": "DMR",
+   "audio": "",
+   "info": "DCI TAC 310 Talkgroup",
+   "checked": "",
+   "schedule": "Mon",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     1
+    ]
+   },
+   "start": 1200,
+   "freqs": [],
+   "connect": [
+    "DMR: TAC310"
+   ]
+  },
+  {
+   "id": 238,
+   "service": "voip",
+   "name": "2nd Cup of Coffee",
+   "sponsor": "America's Kansas City Wide",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Tue",
+   "time": "9:00AM",
+   "rule": {
+    "days": [
+     2
+    ]
+   },
+   "start": 540,
+   "freqs": [],
+   "connect": [
+    "YSF: US-KCWIDE, US-XLX458",
+    "DMR: 313136",
+    "EL: WØFH-L"
+   ]
+  },
+  {
+   "id": 239,
+   "service": "voip",
+   "name": "Evening Check-in",
+   "sponsor": "America's Kansas City Wide",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Tue",
+   "time": "4:30PM",
+   "rule": {
+    "days": [
+     2
+    ]
+   },
+   "start": 990,
+   "freqs": [],
+   "connect": [
+    "YSF: US-KCWIDE, US-XLX458",
+    "DMR: 313136",
+    "EL: WØFH-L"
+   ]
+  },
+  {
+   "id": 240,
+   "service": "voip",
+   "name": "The Absolute Tech Net",
+   "sponsor": "Absolute Tech",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "https://www.absolutetech.org/",
+   "checked": "",
+   "schedule": "Tue",
+   "time": "6:00PM",
+   "rule": {
+    "days": [
+     2
+    ]
+   },
+   "start": 1080,
+   "freqs": [],
+   "connect": [
+    "EL: (*ABSOTECH*): 737044, (*FIRESIDE*): 727368",
+    "AS: 52879, 52782",
+    "YSF (Reflector 32888): 00-DoDropIn",
+    "M17: M17-SEL-X",
+    "NXDN: 326",
+    "HOIP: 15052",
+    "AW: 90023",
+    "DMR (TGIF, DMR+/QuadNet, QRM, XFN): TG 326",
+    "D-Star: XLX913X & URF923X",
+    "IRLP: 0110"
+   ]
+  },
+  {
+   "id": 241,
+   "service": "voip",
+   "name": "The Absolute Tech Net",
+   "sponsor": "11CATS",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "https://www.11cats.org/",
+   "checked": "",
+   "schedule": "Tue",
+   "time": "6:00PM",
+   "rule": {
+    "days": [
+     2
+    ]
+   },
+   "start": 1080,
+   "freqs": [],
+   "connect": [
+    "EL: *11CATS*, *Fireside*",
+    "AS: 52879, 52782."
+   ]
+  },
+  {
+   "id": 242,
+   "service": "voip",
+   "name": "Fishsticks",
+   "sponsor": "America's Kansas City Wide",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Tue",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     2
+    ]
+   },
+   "start": 1140,
+   "freqs": [],
+   "connect": [
+    "YSF: US-KCWIDE, US-XLX458",
+    "DMR: 313136",
+    "EL: WØFH-L"
+   ]
+  },
+  {
+   "id": 243,
+   "service": "voip",
+   "name": "ECR Tech Net",
+   "sponsor": "ECR",
+   "location": "",
+   "type": "Tech/Swap",
+   "audio": "",
+   "info": "https://www.eastcoastreflector.com/",
+   "checked": "",
+   "schedule": "Tue",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     2
+    ]
+   },
+   "start": 1140,
+   "freqs": [],
+   "connect": [
+    "ALLSTAR: 27339, 45192, 45225",
+    "IRLP: 9050",
+    "DMR: 3129973",
+    "D-STAR: XRF(XLX)237A, XRF(XLX)256E",
+    "EL: *ECR9050*, WB2JPQ-R/L",
+    "YSF: YSF-92805, YSF-44444",
+    "HH: 94049, 1362",
+    "HOI: 15001"
+   ]
+  },
+  {
+   "id": 244,
+   "service": "voip",
+   "name": "Indiana W9ILS Wide area Net",
+   "sponsor": "",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Tue",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     2
+    ]
+   },
+   "start": 1140,
+   "freqs": [],
+   "connect": [
+    "Wires-X 43844",
+    "YSF 26787",
+    "ECHOLINK W9ILS-R",
+    "ALLSTAR 54691",
+    "DMR TGIF 31188",
+    "Ham Shack Hotline 94092"
+   ]
+  },
+  {
+   "id": 245,
+   "service": "voip",
+   "name": "DMR Infomation Net",
+   "sponsor": "",
+   "location": "",
+   "type": "Info",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Tue",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     2
+    ]
+   },
+   "start": 1140,
+   "freqs": [],
+   "connect": [
+    "DMR:(DMR Info Network) 31648"
+   ]
+  },
+  {
+   "id": 246,
+   "service": "voip",
+   "name": "Indiana ARES DMR net",
+   "sponsor": "",
+   "location": "",
+   "type": "EMA",
+   "audio": "",
+   "info": "Can be found on Indiana State Talkgroup 3118",
+   "checked": "",
+   "schedule": "Tue",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     2
+    ]
+   },
+   "start": 1140,
+   "freqs": [],
+   "connect": [
+    "DMR: 3118"
+   ]
+  },
+  {
+   "id": 247,
+   "service": "voip",
+   "name": "Hammettes",
+   "sponsor": "",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Tue",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     2
+    ]
+   },
+   "start": 1200,
+   "freqs": [],
+   "connect": [
+    "YSF: US-KCWIDE, US-XLX458",
+    "DMR: 313136",
+    "EL: WØFH-L"
+   ]
+  },
+  {
+   "id": 248,
+   "service": "voip",
+   "name": "Indiana Statewide DMR Net",
+   "sponsor": "HoosierDMR",
+   "location": "",
+   "type": "General",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Tue",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     2
+    ]
+   },
+   "start": 1200,
+   "freqs": [],
+   "connect": [
+    "DMR: Indiana 3118"
+   ]
+  },
+  {
+   "id": 249,
+   "service": "voip",
+   "name": "Everything Goes Net",
+   "sponsor": "America's Kansas City Wide",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Wed",
+   "time": "9:00AM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 540,
+   "freqs": [],
+   "connect": [
+    "YSF: US-KCWIDE, US-XLX458",
+    "DMR: 313136",
+    "EL: WØFH-L"
+   ]
+  },
+  {
+   "id": 250,
+   "service": "voip",
+   "name": "The North Atlantic Net",
+   "sponsor": "America's Kansas City Wide",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Wed",
+   "time": "4:30PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 990,
+   "freqs": [],
+   "connect": [
+    "YSF: US-KCWIDE, US-XLX458",
+    "DMR: 313136",
+    "EL: WØFH-L"
+   ]
+  },
+  {
+   "id": 251,
+   "service": "voip",
+   "name": "Aloha DMR net",
+   "sponsor": "",
+   "location": "",
+   "type": "General",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Wed",
+   "time": "6:00PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 1080,
+   "freqs": [],
+   "connect": [
+    "DMR: 31001"
+   ]
+  },
+  {
+   "id": 252,
+   "service": "voip",
+   "name": "The Unconventional Hams Net",
+   "sponsor": "America's Kansas City Wide",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Wed",
+   "time": "6:00PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 1080,
+   "freqs": [],
+   "connect": [
+    "YSF: US-KCWIDE, US-XLX458",
+    "DMR: 313136",
+    "EL: WØFH-L"
+   ]
+  },
+  {
+   "id": 253,
+   "service": "voip",
+   "name": "North America DMR Tech Net",
+   "sponsor": "",
+   "location": "",
+   "type": "Tech",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Wed",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 1200,
+   "freqs": [],
+   "connect": [
+    "DMR: North America 93"
+   ]
+  },
+  {
+   "id": 254,
+   "service": "voip",
+   "name": "After HamNation Net",
+   "sponsor": "",
+   "location": "",
+   "type": "General",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Wed",
+   "time": "9:10PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 1270,
+   "freqs": [],
+   "connect": [
+    "DMR: TAC-311, 311"
+   ]
+  },
+  {
+   "id": 255,
+   "service": "voip",
+   "name": "TIN Net",
+   "sponsor": "",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "SCARSVOIP.COM",
+   "checked": "",
+   "schedule": "3rd Thur",
+   "time": "6:00PM",
+   "rule": {
+    "days": [
+     4
+    ],
+    "nth": [
+     3
+    ]
+   },
+   "start": 1080,
+   "freqs": [],
+   "connect": [
+    "IRLP: 9614",
+    "EL: *SCARS* / 96140",
+    "AllSTAR 27404",
+    "DMR TG 3145983",
+    "D-STAR XLX004-J",
+    "FUSION YSF XLX004",
+    "M17-SCS-J"
+   ]
+  },
+  {
+   "id": 256,
+   "service": "voip",
+   "name": "Wake up! With Terri and Ray",
+   "sponsor": "America's Kansas City Wide",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Thur",
+   "time": "9:00AM",
+   "rule": {
+    "days": [
+     4
+    ]
+   },
+   "start": 540,
+   "freqs": [],
+   "connect": [
+    "YSF: US-KCWIDE, US-XLX458",
+    "DMR: 313136",
+    "EL: WØFH-L"
+   ]
+  },
+  {
+   "id": 257,
+   "service": "voip",
+   "name": "Boise Bob's Spud Run",
+   "sponsor": "America's Kansas City Wide",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Thur",
+   "time": "4:30PM",
+   "rule": {
+    "days": [
+     4
+    ]
+   },
+   "start": 990,
+   "freqs": [],
+   "connect": [
+    "YSF: US-KCWIDE, US-XLX458",
+    "DMR: 313136",
+    "EL: WØFH-L"
+   ]
+  },
+  {
+   "id": 258,
+   "service": "voip",
+   "name": "Indiana D-Star Net",
+   "sponsor": "W9EBN",
+   "location": "",
+   "type": "D-Star",
+   "audio": "",
+   "info": "Moving on December 3, 2026",
+   "checked": "",
+   "schedule": "Thur",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     4
+    ]
+   },
+   "start": 1140,
+   "freqs": [],
+   "connect": [
+    "D-Star: XLXSIN B"
+   ]
+  },
+  {
+   "id": 259,
+   "service": "voip",
+   "name": "The Scanner/SWL Junkies Net",
+   "sponsor": "N4VKF",
+   "location": "",
+   "type": "Radio",
+   "audio": "",
+   "info": "https://sites.google.com/view/n4vkfradio/home",
+   "checked": "",
+   "schedule": "Thur",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     4
+    ]
+   },
+   "start": 1140,
+   "freqs": [],
+   "connect": [
+    "DMR: TGIF 1033",
+    "AS: 528620",
+    "EL: N4VKF-L"
+   ]
+  },
+  {
+   "id": 260,
+   "service": "voip",
+   "name": "Deep Dish Digital Net",
+   "sponsor": "CLCC",
+   "location": "",
+   "type": "General",
+   "audio": "",
+   "info": "Can Be found using DMR+ using the CLAND Server",
+   "checked": "",
+   "schedule": "Thur",
+   "time": "7:30PM",
+   "rule": {
+    "days": [
+     4
+    ]
+   },
+   "start": 1170,
+   "freqs": [],
+   "connect": [
+    "DMR+/CLAND: 3166"
+   ]
+  },
+  {
+   "id": 261,
+   "service": "voip",
+   "name": "\"Let's Talk Digital\" Net",
+   "sponsor": "America's Kansas City Wide",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Thurs",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     4
+    ]
+   },
+   "start": 1200,
+   "freqs": [],
+   "connect": [
+    "YSF: US-KCWIDE, US-XLX458",
+    "DMR: 313136",
+    "EL: WØFH-L"
+   ]
+  },
+  {
+   "id": 262,
+   "service": "voip",
+   "name": "100 Watts and a Wire DMR Net",
+   "sponsor": "Other",
+   "location": "",
+   "type": "General",
+   "audio": "",
+   "info": "Can be found on the DMR-MARC \"Worldwide English\" talkgroup.",
+   "checked": "",
+   "schedule": "Thur",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     4
+    ]
+   },
+   "start": 1200,
+   "freqs": [],
+   "connect": [
+    "DMR: WWE"
+   ]
+  },
+  {
+   "id": 263,
+   "service": "voip",
+   "name": "Youth Net",
+   "sponsor": "ECR",
+   "location": "",
+   "type": "General",
+   "audio": "",
+   "info": "https://www.eastcoastreflector.com/",
+   "checked": "",
+   "schedule": "Friday ?",
+   "time": "",
+   "rule": {
+    "days": [
+     5
+    ]
+   },
+   "start": null,
+   "freqs": [],
+   "connect": [
+    "ALLSTAR: 27339, 45192, 45225",
+    "IRLP: 9050",
+    "DMR: 3129973",
+    "D-STAR: XRF(XLX)237A, XRF(XLX)256E",
+    "EL: *ECR9050*, WB2JPQ-R/L",
+    "YSF: YSF-92805, YSF-44444",
+    "HH: 94049, 1362",
+    "HOI: 15001"
+   ]
+  },
+  {
+   "id": 264,
+   "service": "voip",
+   "name": "2nd Cup of Coffee",
+   "sponsor": "America's Kansas City Wide",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Friday",
+   "time": "9:00AM",
+   "rule": {
+    "days": [
+     5
+    ]
+   },
+   "start": 540,
+   "freqs": [],
+   "connect": [
+    "YSF: US-KCWIDE, US-XLX458",
+    "DMR: 313136",
+    "EL: WØFH-L"
+   ]
+  },
+  {
+   "id": 265,
+   "service": "voip",
+   "name": "International Net",
+   "sponsor": "America's Kansas City Wide",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Friday",
+   "time": "10:00AM",
+   "rule": {
+    "days": [
+     5
+    ]
+   },
+   "start": 600,
+   "freqs": [],
+   "connect": [
+    "YSF: US-KCWIDE, US-XLX458",
+    "DMR: 313136",
+    "EL: WØFH-L"
+   ]
+  },
+  {
+   "id": 266,
+   "service": "voip",
+   "name": "Windy City WEST Net",
+   "sponsor": "America's Kansas City Wide",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Friday",
+   "time": "4:30PM",
+   "rule": {
+    "days": [
+     5
+    ]
+   },
+   "start": 990,
+   "freqs": [],
+   "connect": [
+    "YSF: US-KCWIDE, US-XLX458",
+    "DMR: 313136",
+    "EL: WØFH-L"
+   ]
+  },
+  {
+   "id": 267,
+   "service": "voip",
+   "name": "11CATS Happy Hour Net",
+   "sponsor": "11CATS",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "https://www.11cats.org/",
+   "checked": "",
+   "schedule": "Friday",
+   "time": "6:00PM",
+   "rule": {
+    "days": [
+     5
+    ]
+   },
+   "start": 1080,
+   "freqs": [],
+   "connect": [
+    "EL: *11CATS*, *11CATS2*",
+    "IRLP: 0107, 0112",
+    "AS: 55763, 56053"
+   ]
+  },
+  {
+   "id": 268,
+   "service": "voip",
+   "name": "The Friday Roundup",
+   "sponsor": "America's Kansas City Wide",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Friday",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     5
+    ]
+   },
+   "start": 1140,
+   "freqs": [],
+   "connect": [
+    "YSF: US-KCWIDE, US-XLX458",
+    "DMR: 313136",
+    "EL: WØFH-L"
+   ]
+  },
+  {
+   "id": 269,
+   "service": "voip",
+   "name": "WIN System Tech Net",
+   "sponsor": "WIN",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "http://insomniac-group.com/",
+   "checked": "",
+   "schedule": "Friday",
+   "time": "8:30PM",
+   "rule": {
+    "days": [
+     5
+    ]
+   },
+   "start": 1230,
+   "freqs": [],
+   "connect": [
+    "ALLSTAR: 2560",
+    "EL: KA6WIN-L. (126012)",
+    "IRLP: 9100"
+   ]
+  },
+  {
+   "id": 270,
+   "service": "voip",
+   "name": "Santa Watch Net",
+   "sponsor": "",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "https://www.11cats.org/",
+   "checked": "",
+   "schedule": "Dec 24th",
+   "time": "5pm",
+   "rule": {
+    "date": [
+     12,
+     24
+    ]
+   },
+   "start": 1020,
+   "freqs": [],
+   "connect": [
+    "EL: *DoDropin* #355800, *11CATS*"
+   ]
   }
  ]
 }

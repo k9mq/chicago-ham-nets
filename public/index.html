@@ -37,6 +37,7 @@ h2 .n{font-size:.8rem;color:var(--mute);font-weight:400}
 .freqs li{padding:1px 0}
 .freqs .f{font-weight:600}
 a{color:var(--accent)}
+.connect{margin-top:6px;font-size:.88rem;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
 .empty{color:var(--mute);padding:8px 2px}
 details{margin-top:24px}
 summary{cursor:pointer;font-weight:600}
@@ -52,7 +53,7 @@ footer{max-width:1100px;margin:0 auto;padding:0 16px 40px;color:var(--mute);font
 <main>
   <div class="controls">
     <input id="q" type="search" placeholder="Search name, club, town, frequency…" aria-label="Search nets">
-    <select id="service" aria-label="Service"><option value="">Ham + GMRS</option><option value="repeater">Ham repeater nets</option><option value="gmrs">GMRS nets</option></select>
+    <select id="service" aria-label="Service"><option value="">All nets</option><option value="repeater">Ham repeater nets</option><option value="gmrs">GMRS nets</option><option value="voip">VoIP / digital nets</option></select>
     <select id="band" aria-label="Band"><option value="">All bands</option><option>HF</option><option>VHF</option><option>UHF</option></select>
     <select id="type" aria-label="Type"><option value="">All types</option></select>
   </div>
@@ -61,7 +62,7 @@ footer{max-width:1100px;margin:0 auto;padding:0 16px 40px;color:var(--mute);font
 <footer>
   <p>Dashboard by Mark Skowronski, K9MQ. <a href="https://github.com/k9mq/chicago-ham-nets" target="_blank" rel="noopener">Source on GitHub</a>.</p>
   <p>Data: <a id="src" href="#">Chicago Area Net Directory (CAND)</a>, created by Ben Straw, KC9UNS, and maintained by Ben and other contributors. Thanks, Ben! Last updated <span id="upd">?</span> by its maintainers; copied here <span id="fetched">?</span> and refreshed nightly at midnight Chicago time.
-  The directory doesn't list net lengths, so a net is shown as "on the air" for 60 minutes after its start time. Times are Chicago local time. GMRS nets come from the directory's GMRS tab (the sheet warns some may be defunct due to the FCC's GMRS rule changes). Always confirm with the sponsoring club — nets come and go.</p>
+  The directory doesn't list net lengths, so a net is shown as "on the air" for 60 minutes after its start time. Times are Chicago local time. GMRS and VoIP/digital nets come from the directory's GMRS and VOIP tabs (the sheet warns some GMRS nets may be defunct due to FCC rule changes). VoIP nets list their AllStar, EchoLink, DMR, YSF and similar connection details instead of a radio frequency. Always confirm with the sponsoring club — nets come and go.</p>
 </footer>
 <script>
 const TZ='America/Chicago', DURATION=60;
@@ -101,11 +102,12 @@ function matches(n){
 
 function card(n,cls,when){
   const fr=n.freqs.map(f=>`<li><span class="f">${esc(f.freq)}${/^\d+(\.\d+)?$/.test(f.freq)?' MHz':''}</span> ${esc(f.offset)} ${f.pl?`· PL ${esc(f.pl)}`:''} ${f.label?`<span class="meta">(${esc(f.label)})</span>`:''}${f.link?` <span class="meta">${esc(f.link)}</span>`:''}</li>`).join('');
+  const conn=(n.connect&&n.connect.length)?`<div class="connect">${n.connect.map(esc).join('<br>')}</div>`:'';
   const site=n.info?`<div class="meta">${linkify(n.info)}</div>`:'';
   return `<div class="card"><div class="when">${when}</div><h3>${esc(n.name)}</h3>
   <div class="meta">${[n.sponsor,n.location].filter(Boolean).map(esc).join(' · ')}</div>
-  <div>${n.service==='gmrs'?`<span class="tag">GMRS</span>`:''}${n.type?`<span class="tag">${esc(n.type)}</span>`:''}${n.schedule&&/\d(st|nd|rd|th)|first|except|Oct|Dec/i.test(n.schedule)?`<span class="tag">${esc(n.schedule)}</span>`:''}</div>
-  <ul class="freqs">${fr}</ul>${site}</div>`;
+  <div>${n.service==='gmrs'?`<span class="tag">GMRS</span>`:n.service==='voip'?`<span class="tag">VoIP / digital</span>`:''}${n.type?`<span class="tag">${esc(n.type)}</span>`:''}${n.schedule&&/\d(st|nd|rd|th)|first|except|Oct|Dec/i.test(n.schedule)?`<span class="tag">${esc(n.schedule)}</span>`:''}</div>
+  <ul class="freqs">${fr}</ul>${conn}${site}</div>`;
 }
 
 function render(){
@@ -117,10 +119,10 @@ function render(){
   for(const n of DATA.nets){
     if(!n.rule||n.start==null||!matches(n))continue;
     // occurrence that began yesterday and runs past midnight
-    if(runsOn(n.rule,y.y,y.m,y.d)&&n.start+DURATION>1440&&nowMin<n.start+DURATION-1440)
-      live.push({n,left:n.start+DURATION-1440-nowMin,start:n.start-1440});
+    if(runsOn(n.rule,y.y,y.m,y.d)&&n.start+(n.duration||DURATION)>1440&&nowMin<n.start+(n.duration||DURATION)-1440)
+      live.push({n,left:n.start+(n.duration||DURATION)-1440-nowMin,start:n.start-1440});
     if(runsOn(n.rule,now.y,now.m,now.d)){
-      if(nowMin>=n.start&&nowMin<n.start+DURATION)live.push({n,left:n.start+DURATION-nowMin,start:n.start});
+      if(nowMin>=n.start&&nowMin<n.start+(n.duration||DURATION))live.push({n,left:n.start+(n.duration||DURATION)-nowMin,start:n.start});
       else if(n.start>nowMin)later.push({n,until:n.start-nowMin});
       else earlier.push({n});
     }
@@ -149,7 +151,7 @@ fetch('nets.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
   document.getElementById('fetched').textContent=d.fetchedOn;
   const types=[...new Set(d.nets.map(n=>n.type).filter(Boolean))].sort();
   document.getElementById('type').insertAdjacentHTML('beforeend',types.map(t=>`<option>${esc(t)}</option>`).join(''));
-  document.getElementById('status').textContent=`${d.nets.length} nets in directory (${d.nets.filter(n=>n.service==='gmrs').length} GMRS)`;
+  document.getElementById('status').textContent=`${d.nets.length} nets in directory (${d.nets.filter(n=>n.service==='gmrs').length} GMRS, ${d.nets.filter(n=>n.service==='voip').length} VoIP)`;
   render();
 }).catch(e=>{document.getElementById('app').innerHTML='<p class="empty">Could not load net data.</p>'});
 for(const id of['q','service','band','type'])document.getElementById(id).addEventListener('input',render);

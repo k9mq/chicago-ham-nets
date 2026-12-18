@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 
 const SHEET_ID = '1YdopCuQOizD7iSrC_PO3Tnn62rknWkQM_FJ0ASDg1V8';
-const GIDS = { repeater: '0', gmrs: '175816510' };
+const GIDS = { repeater: '0', gmrs: '175816510', voip: '1833350067' };
 const urlFor = gid => `https://docs.google.com/spreadsheets/d/${SHEET_ID}/export?format=csv&gid=${gid}`;
 const OUT = join(dirname(fileURLToPath(import.meta.url)), '..', 'public', 'nets.json');
 
@@ -45,7 +45,7 @@ function parseDays(raw) {
   if (!s || s === '?') return null;
   const all = [0, 1, 2, 3, 4, 5, 6];
   let m;
-  if ((m = /^(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]* (\d{1,2})$/.exec(s)))
+  if ((m = /^(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]* (\d{1,2})(?:st|nd|rd|th)?$/.exec(s)))
     return { date: [MONTHS[m[1]], +m[2]] };
   if (s.startsWith('daily')) return { days: /except fridays/.test(s) ? all.filter(d => d !== 5) : all };
   if (s === 'weekdays') return { days: [1, 2, 3, 4, 5] };
@@ -124,6 +124,37 @@ export function buildGmrsNets(rows, startId) {
   return nets;
 }
 
+// VOIP tab: "Day/Time CST" like "Daily @ 6AM-8AM", "Thur @ 7:00PM", "Dec 24th @ 5pm"; no frequencies, only
+// an "Internet Link" column listing AllStar / EchoLink / DMR / YSF etc. connection details.
+export function buildVoipNets(rows, startId) {
+  const nets = [];
+  for (const r of rows.slice(1)) {
+    const [dt, name, sponsor, type, link, info] = r;
+    if (/^Know of a net/i.test(clean(name))) break;
+    if (!clean(dt) || !clean(name)) continue;
+    const [dayPart, timePart = ''] = clean(dt).split('@').map(clean);
+    let start = null, duration = null;
+    const range = /^(.+?)\s*-\s*(.+)$/.exec(timePart);
+    if (range) {
+      start = parseTime(range[1]);
+      const end = parseTime(range[2]);
+      if (start != null && end != null) duration = (end - start + 1440) % 1440 || null;
+    } else start = parseTime(timePart);
+    const net = {
+      id: startId + nets.length, service: 'voip',
+      name: clean(name), sponsor: clean(sponsor), location: '',
+      type: clean(type), audio: '', info: clean(info), checked: '',
+      schedule: dayPart, time: timePart,
+      rule: parseDays(dayPart), start,
+      freqs: [],
+      connect: (link || '').split(/[\r\n]+/).map(l => clean(l).replace(/^"+|"+$/g, '')).filter(Boolean),
+    };
+    if (duration) net.duration = duration;
+    nets.push(net);
+  }
+  return nets;
+}
+
 async function getCSV(gid, local) {
   const text = local ? readFileSync(local, 'utf8') : await (async () => {
     const res = await fetch(urlFor(gid), { redirect: 'follow' });
@@ -135,12 +166,14 @@ async function getCSV(gid, local) {
 }
 
 async function main() {
-  const [localRepeater, localGmrs] = process.argv.slice(2);
+  const [localRepeater, localGmrs, localVoip] = process.argv.slice(2);
   const { updated, nets } = buildNets(await getCSV(GIDS.repeater, localRepeater));
   if (nets.length < 50) throw new Error(`Only ${nets.length} nets parsed; refusing to overwrite data`);
   const gmrs = buildGmrsNets(await getCSV(GIDS.gmrs, localGmrs), nets.length);
   if (gmrs.length < 3) throw new Error(`Only ${gmrs.length} GMRS nets parsed; refusing to overwrite data`);
-  nets.push(...gmrs);
+  const voip = buildVoipNets(await getCSV(GIDS.voip, localVoip), nets.length + gmrs.length);
+  if (voip.length < 10) throw new Error(`Only ${voip.length} VOIP nets parsed; refusing to overwrite data`);
+  nets.push(...gmrs, ...voip);
   const scheduled = nets.filter(n => n.rule && n.start != null).length;
   const out = {
     source: `https://docs.google.com/spreadsheets/d/${SHEET_ID}/edit`,
@@ -149,7 +182,7 @@ async function main() {
     nets,
   };
   writeFileSync(OUT, JSON.stringify(out, null, 1) + '\n');
-  console.log(`Wrote ${nets.length} nets (${gmrs.length} GMRS; ${scheduled} with a parseable schedule), sheet updated ${updated}`);
+  console.log(`Wrote ${nets.length} nets (${gmrs.length} GMRS, ${voip.length} VOIP; ${scheduled} with a parseable schedule), sheet updated ${updated}`);
   for (const n of nets.filter(n => !(n.rule && n.start != null))) console.log(`  unscheduled: ${n.name} [${n.schedule} @ ${n.time}]`);
 }
 main().catch(e => { console.error(e); process.exit(1); });
