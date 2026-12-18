@@ -1,4 +1,4 @@
-# Chicago Ham Nets dashboard
+# Chicago Area Net Directory Dashboard
 
 Live dashboard of which Chicago-area amateur radio nets are on the air now and which are coming up later today.
 Data comes from the *Repeater Nets* and *GMRS Nets* tabs of the [Chicago Area Net Directory](http://tinyurl.com/chicago-ham-nets) Google Sheet (the *VOIP Nets* tab is not used yet).
