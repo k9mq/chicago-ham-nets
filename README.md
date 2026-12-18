@@ -3,6 +3,8 @@
 Live dashboard of which Chicago-area amateur radio nets are on the air now and which are coming up later today.
 Data comes from the [Chicago Area Net Directory](http://tinyurl.com/chicago-ham-nets) Google Sheet.
 
+**Credit:** the Chicago Area Net Directory (CAND) was created in 2011 by Ben Straw, KC9UNS, and Dennis Duffner, W9FBM (SK), and is kept up to date by Ben and other contributors. This dashboard is just a different view of their work. To suggest a change to a net listing, email Ben at KC9UNS@gmail.com or see the sheet itself.
+
 - `scripts/update-nets.mjs` downloads the sheet as CSV and writes `public/nets.json` (`node scripts/update-nets.mjs`, no dependencies).
 - `.github/workflows/update-nets.yml` runs that at midnight Chicago time every day and commits the result; Cloudflare Pages redeploys on each push.
 - `public/index.html` is the whole front end (static; computes "now" in the America/Chicago timezone in the browser).
