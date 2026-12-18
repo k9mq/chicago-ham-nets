@@ -1,0 +1,35 @@
+name: Update nets
+
+on:
+  schedule:
+    # Midnight in Chicago is 05:00 UTC (CDT) or 06:00 UTC (CST); run at both.
+    # If nothing changed besides the date stamp the commit is still tiny and keeps the repo active.
+    - cron: '5 5 * * *'
+    - cron: '5 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-nets
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch and parse the sheet
+        run: node scripts/update-nets.mjs
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/nets.json
+          if git diff --cached --quiet; then echo "No changes"; else
+            git commit -m "Update net data $(date -u +%F)"
+            git push
+          fi

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chicago Ham Nets – Live Dashboard</title>
+<meta name="description" content="Which Chicago-area amateur radio nets are on the air right now, and which are coming up later today.">
+<style>
+:root{--bg:#f5f6f8;--card:#fff;--fg:#1b1f24;--mute:#5d6672;--line:#dde1e6;--live:#16803c;--livebg:#e4f6ea;--soon:#b45309;--accent:#1d4ed8}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1116;--card:#171b22;--fg:#e6e9ee;--mute:#9099a6;--line:#2a313b;--live:#4ade80;--livebg:#12301f;--soon:#fbbf24;--accent:#7aa2ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{padding:20px 16px 8px;max-width:1100px;margin:0 auto}
+h1{margin:0;font-size:1.5rem}
+.clock{color:var(--mute);margin-top:2px}
+.clock b{color:var(--fg);font-variant-numeric:tabular-nums}
+main{max-width:1100px;margin:0 auto;padding:0 16px 40px}
+.controls{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.controls input,.controls select{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg)}
+.controls input{flex:1;min-width:180px}
+h2{font-size:1.1rem;margin:24px 0 8px;display:flex;align-items:center;gap:8px}
+h2 .n{font-size:.8rem;color:var(--mute);font-weight:400}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--live);box-shadow:0 0 0 0 var(--live);animation:p 2s infinite}
+@keyframes p{70%{box-shadow:0 0 0 8px transparent}100%{box-shadow:0 0 0 0 transparent}}
+@media(prefers-reduced-motion:reduce){.dot{animation:none}}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.live .card{border-left:4px solid var(--live);background:linear-gradient(var(--livebg),var(--livebg)) ,var(--card)}
+.card h3{margin:0 0 2px;font-size:1rem}
+.when{font-weight:600;font-variant-numeric:tabular-nums}
+.live .when{color:var(--live)}
+.soon .when{color:var(--soon)}
+.meta{color:var(--mute);font-size:.88rem}
+.tag{display:inline-block;font-size:.75rem;border:1px solid var(--line);border-radius:99px;padding:0 8px;margin-right:4px;color:var(--mute)}
+.freqs{margin:6px 0 0;padding:0;list-style:none;font-size:.92rem;font-variant-numeric:tabular-nums}
+.freqs li{padding:1px 0}
+.freqs .f{font-weight:600}
+a{color:var(--accent)}
+.empty{color:var(--mute);padding:8px 2px}
+details{margin-top:24px}
+summary{cursor:pointer;font-weight:600}
+footer{max-width:1100px;margin:0 auto;padding:0 16px 40px;color:var(--mute);font-size:.85rem}
+.tomorrow{display:flex;justify-content:space-between;gap:12px;padding:4px 0;border-bottom:1px solid var(--line)}
+</style>
+</head>
+<body>
+<header>
+  <h1>📻 Chicago Ham Nets</h1>
+  <div class="clock">Chicago time: <b id="now">…</b> · <span id="status"></span></div>
+</header>
+<main>
+  <div class="controls">
+    <input id="q" type="search" placeholder="Search name, club, town, frequency…" aria-label="Search nets">
+    <select id="band" aria-label="Band"><option value="">All bands</option><option>HF</option><option>VHF</option><option>UHF</option></select>
+    <select id="type" aria-label="Type"><option value="">All types</option></select>
+  </div>
+  <div id="app"><p class="empty">Loading…</p></div>
+</main>
+<footer>
+  <p>Data: <a id="src" href="#">Chicago Area Net Directory (CAND)</a>, last updated <span id="upd">?</span> by its maintainers; copied here <span id="fetched">?</span> and refreshed nightly at midnight Chicago time.
+  The directory doesn't list net lengths, so a net is shown as "on the air" for 60 minutes after its start time. Times are Chicago local time. Always confirm with the sponsoring club — nets come and go.</p>
+</footer>
+<script>
+const TZ='America/Chicago', DURATION=60;
+const DOW=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+let DATA=null;
+
+function chicagoNow(){
+  const p=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:TZ,year:'numeric',month:'numeric',day:'numeric',hour:'numeric',minute:'numeric',second:'numeric',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,+x.value]));
+  return {y:p.year,m:p.month,d:p.day,min:p.hour*60+p.minute,sec:p.second};
+}
+// Date arithmetic on a plain calendar date (UTC used only as a calendar)
+function shift(y,m,d,n){const t=new Date(Date.UTC(y,m-1,d+n));return {y:t.getUTCFullYear(),m:t.getUTCMonth()+1,d:t.getUTCDate()}}
+function dow(y,m,d){return new Date(Date.UTC(y,m-1,d)).getUTCDay()}
+function runsOn(rule,y,m,d){
+  if(!rule)return false;
+  if(rule.date)return rule.date[0]===m&&rule.date[1]===d;
+  if(!rule.days.includes(dow(y,m,d)))return false;
+  if(rule.months&&!rule.months.includes(m))return false;
+  if(rule.nth&&!rule.nth.includes(Math.ceil(d/7)))return false;
+  return true;
+}
+const fmt=min=>{const t=((min%1440)+1440)%1440,h=Math.floor(t/60),m=t%60;return `${h%12||12}:${String(m).padStart(2,'0')} ${h<12?'AM':'PM'}`};
+const dur=min=>{const h=Math.floor(min/60),m=min%60;return h?`${h}h ${m}m`:`${m}m`};
+function band(f){const v=parseFloat(f);if(isNaN(v))return'';return v<30?'HF':v<300?'VHF':'UHF'}
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const linkify=s=>esc(s).replace(/(https?:\/\/[^\s<]+|www\.[^\s<]+)/g,u=>`<a href="${u.startsWith('http')?u:'http://'+u}" target="_blank" rel="noopener">${u.replace(/^https?:\/\//,'')}</a>`);
+
+function matches(n){
+  const q=document.getElementById('q').value.trim().toLowerCase();
+  const b=document.getElementById('band').value, t=document.getElementById('type').value;
+  if(t&&n.type!==t)return false;
+  if(b&&!n.freqs.some(f=>band(f.freq)===b))return false;
+  if(q){const hay=[n.name,n.sponsor,n.location,n.type,...n.freqs.flatMap(f=>[f.freq,f.label])].join(' ').toLowerCase();if(!q.split(/\s+/).every(w=>hay.includes(w)))return false}
+  return true;
+}
+
+function card(n,cls,when){
+  const fr=n.freqs.map(f=>`<li><span class="f">${esc(f.freq)}${/^\d+(\.\d+)?$/.test(f.freq)?' MHz':''}</span> ${esc(f.offset)} ${f.pl?`· PL ${esc(f.pl)}`:''} ${f.label?`<span class="meta">(${esc(f.label)})</span>`:''}${f.link?` <span class="meta">${esc(f.link)}</span>`:''}</li>`).join('');
+  const site=n.info?`<div class="meta">${linkify(n.info)}</div>`:'';
+  return `<div class="card"><div class="when">${when}</div><h3>${esc(n.name)}</h3>
+  <div class="meta">${[n.sponsor,n.location].filter(Boolean).map(esc).join(' · ')}</div>
+  <div>${n.type?`<span class="tag">${esc(n.type)}</span>`:''}${n.schedule&&/\d(st|nd|rd|th)|first|except|Oct|Dec/i.test(n.schedule)?`<span class="tag">${esc(n.schedule)}</span>`:''}</div>
+  <ul class="freqs">${fr}</ul>${site}</div>`;
+}
+
+function render(){
+  if(!DATA)return;
+  const now=chicagoNow(), nowMin=now.min;
+  document.getElementById('now').textContent=`${DOW[dow(now.y,now.m,now.d)]} ${now.m}/${now.d} ${fmt(nowMin)}`;
+  const y=shift(now.y,now.m,now.d,-1), tm=shift(now.y,now.m,now.d,1);
+  const live=[],later=[],earlier=[],tomorrow=[];
+  for(const n of DATA.nets){
+    if(!n.rule||n.start==null||!matches(n))continue;
+    // occurrence that began yesterday and runs past midnight
+    if(runsOn(n.rule,y.y,y.m,y.d)&&n.start+DURATION>1440&&nowMin<n.start+DURATION-1440)
+      live.push({n,left:n.start+DURATION-1440-nowMin,start:n.start-1440});
+    if(runsOn(n.rule,now.y,now.m,now.d)){
+      if(nowMin>=n.start&&nowMin<n.start+DURATION)live.push({n,left:n.start+DURATION-nowMin,start:n.start});
+      else if(n.start>nowMin)later.push({n,until:n.start-nowMin});
+      else earlier.push({n});
+    }
+    if(runsOn(n.rule,tm.y,tm.m,tm.d))tomorrow.push({n});
+  }
+  live.sort((a,b)=>a.start-b.start||a.n.name.localeCompare(b.n.name));
+  later.sort((a,b)=>a.n.start-b.n.start||a.n.name.localeCompare(b.n.name));
+  earlier.sort((a,b)=>a.n.start-b.n.start);
+  tomorrow.sort((a,b)=>a.n.start-b.n.start);
+  const grid=(arr,cls,fn)=>arr.length?`<div class="grid ${cls}">${arr.map(fn).join('')}</div>`:'';
+  let h=`<h2><span class="dot"></span>On the air now <span class="n">${live.length}</span></h2>`;
+  h+=live.length?grid(live,'live',x=>card(x.n,'live',`Started ${fmt(x.start)} · ~${dur(x.left)} left`)):`<p class="empty">No nets match right now.</p>`;
+  h+=`<h2>Later today <span class="n">${later.length}</span></h2>`;
+  h+=later.length?grid(later,'soon',x=>card(x.n,'soon',`${fmt(x.n.start)} · in ${dur(x.until)}`)):`<p class="empty">Nothing else scheduled for the rest of today.</p>`;
+  if(earlier.length)h+=`<details><summary>Earlier today (${earlier.length})</summary>${grid(earlier,'',x=>card(x.n,'',fmt(x.n.start)))}</details>`;
+  if(tomorrow.length)h+=`<details><summary>Tomorrow (${tomorrow.length})</summary>${tomorrow.map(x=>`<div class="tomorrow"><span>${esc(x.n.name)} <span class="meta">${esc(x.n.location)}${x.n.freqs[0]?' · '+esc(x.n.freqs[0].freq):''}</span></span><span class="when">${fmt(x.n.start)}</span></div>`).join('')}</details>`;
+  const keep=[...document.querySelectorAll('details')].map(d=>d.open);
+  document.getElementById('app').innerHTML=h;
+  document.querySelectorAll('details').forEach((d,i)=>{if(keep[i])d.open=true});
+}
+
+fetch('nets.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
+  DATA=d;
+  document.getElementById('src').href=d.source;
+  document.getElementById('upd').textContent=d.sheetUpdated||'unknown';
+  document.getElementById('fetched').textContent=d.fetchedOn;
+  const types=[...new Set(d.nets.map(n=>n.type).filter(Boolean))].sort();
+  document.getElementById('type').insertAdjacentHTML('beforeend',types.map(t=>`<option>${esc(t)}</option>`).join(''));
+  document.getElementById('status').textContent=`${d.nets.length} nets in directory`;
+  render();
+}).catch(e=>{document.getElementById('app').innerHTML='<p class="empty">Could not load net data.</p>'});
+for(const id of['q','band','type'])document.getElementById(id).addEventListener('input',render);
+setInterval(render,30000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)render()});
+</script>
+</body>
+</html>

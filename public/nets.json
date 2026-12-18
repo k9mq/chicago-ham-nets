@@ -1,0 +1,5513 @@
+{
+ "source": "https://docs.google.com/spreadsheets/d/1YdopCuQOizD7iSrC_PO3Tnn62rknWkQM_FJ0ASDg1V8/edit",
+ "sheetUpdated": "Nov 4, 2026",
+ "fetchedOn": "2026-12-18",
+ "nets": [
+  {
+   "id": 0,
+   "name": "The Nightcrawler Net",
+   "sponsor": "220 Guys RC",
+   "location": "Chicago, IL",
+   "type": "Roundtable",
+   "audio": "Rain",
+   "info": "https://www.wm9w.org/",
+   "checked": "",
+   "schedule": "Daily",
+   "time": "12:00AM",
+   "rule": {
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "start": 0,
+   "freqs": [
+    {
+     "freq": "224.520",
+     "offset": "-",
+     "pl": "110.9",
+     "link": "AS: 458800 EL: 218858",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "name": "Our 7 @ 7 Net",
+   "sponsor": "IRL",
+   "location": "New Lenox, IL",
+   "type": "General",
+   "audio": "",
+   "info": "https://www.illinoisradioleague.org/",
+   "checked": "",
+   "schedule": "Daily",
+   "time": "7:00AM",
+   "rule": {
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "start": 420,
+   "freqs": [
+    {
+     "freq": "145.210",
+     "offset": "-",
+     "pl": "107.2",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "name": "Mid-Cars",
+   "sponsor": "MWARS",
+   "location": "Midwest",
+   "type": "General",
+   "audio": "",
+   "info": "https://www.midcars.net/",
+   "checked": "",
+   "schedule": "Daily",
+   "time": "7:30AM",
+   "rule": {
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "start": 450,
+   "freqs": [
+    {
+     "freq": "7.258",
+     "offset": "",
+     "pl": "",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "name": "The 'Happy Hour' net",
+   "sponsor": "LRA club",
+   "location": "Kenosha/Racine",
+   "type": "General",
+   "audio": "",
+   "info": "",
+   "checked": "7/28/25",
+   "schedule": "Daily",
+   "time": "5:00PM",
+   "rule": {
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "start": 1020,
+   "freqs": [
+    {
+     "freq": "147.270",
+     "offset": "+",
+     "pl": "127.3",
+     "link": "AS: 511681",
+     "label": ""
+    },
+    {
+     "freq": "442.000",
+     "offset": "+",
+     "pl": "79.7",
+     "link": "AS: 511681",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "name": "Anti-Viral Net",
+   "sponsor": "BARS",
+   "location": "Bolingbrook, IL",
+   "type": "General",
+   "audio": "",
+   "info": "www.k9bar.org",
+   "checked": "6/25/25",
+   "schedule": "Daily",
+   "time": "7:30PM",
+   "rule": {
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "start": 1170,
+   "freqs": [
+    {
+     "freq": "147.330",
+     "offset": "+",
+     "pl": "107.2",
+     "link": "EL: K9BAR-R",
+     "label": ""
+    },
+    {
+     "freq": "443.525",
+     "offset": "+",
+     "pl": "114.8",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "name": "2 Meter AM gatherings",
+   "sponsor": "TCARC",
+   "location": "SE WI",
+   "type": "Roundtable",
+   "audio": "",
+   "info": "https://www.w9mqb.org/",
+   "checked": "",
+   "schedule": "Daily - Except Fridays",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "144.144",
+     "offset": "",
+     "pl": "AM",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "name": "Night Watch",
+   "sponsor": "CFMC",
+   "location": "Chicago, IL",
+   "type": "Roundtable",
+   "audio": "",
+   "info": "http://chicagofmclub.org/",
+   "checked": "10/14/26",
+   "schedule": "Daily",
+   "time": "10:00PM",
+   "rule": {
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "start": 1320,
+   "freqs": [
+    {
+     "freq": "443.750",
+     "offset": "+",
+     "pl": "114.8",
+     "link": "EL: wa9orc-r AS: 555492",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "name": "Nite Patrol",
+   "sponsor": "Argonne ARC",
+   "location": "Argonne, IL",
+   "type": "Roundtable",
+   "audio": "",
+   "info": "Does require -600 offset. https://blogs.anl.gov/amateur-radio/",
+   "checked": "6/25/25",
+   "schedule": "Daily",
+   "time": "10:30PM",
+   "rule": {
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "start": 1350,
+   "freqs": [
+    {
+     "freq": "145.190",
+     "offset": "-",
+     "pl": "114.8",
+     "link": "EL: W9ANL-R",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "name": "The Suburban Radio Mobileers",
+   "sponsor": "Mobileers",
+   "location": "North East, IL",
+   "type": "Informal",
+   "audio": "",
+   "info": "www.mobileers.com",
+   "checked": "",
+   "schedule": "Monday - Saturday",
+   "time": "10:00AM",
+   "rule": {
+    "days": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "start": 600,
+   "freqs": [
+    {
+     "freq": "1.935",
+     "offset": "",
+     "pl": "",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "name": "The Wet Net",
+   "sponsor": "LPARC",
+   "location": "LaPorte, IN",
+   "type": "",
+   "audio": "",
+   "info": "http://lpcarc.org/",
+   "checked": "",
+   "schedule": "Weekdays",
+   "time": "6:00AM",
+   "rule": {
+    "days": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "start": 360,
+   "freqs": [
+    {
+     "freq": "146.970",
+     "offset": "-",
+     "pl": "131.8",
+     "link": "",
+     "label": ""
+    },
+    {
+     "freq": "146.610",
+     "offset": "-",
+     "pl": "131.8",
+     "link": "",
+     "label": "Backup Repeater for Wet Net"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "name": "General Chatting Net",
+   "sponsor": "",
+   "location": "Plymouth, In",
+   "type": "Roundtable",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Weekdays",
+   "time": "6:00AM",
+   "rule": {
+    "days": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "start": 360,
+   "freqs": [
+    {
+     "freq": "147.285",
+     "offset": "+",
+     "pl": "131.8",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "name": "The Senile Net",
+   "sponsor": "RCRA",
+   "location": "Rock Co, WI",
+   "type": "Roundtable",
+   "audio": "",
+   "info": "https://www.rockhamradio.com/",
+   "checked": "",
+   "schedule": "Weekdays",
+   "time": "8:00AM",
+   "rule": {
+    "days": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "start": 480,
+   "freqs": [
+    {
+     "freq": "14.287",
+     "offset": "",
+     "pl": "SSB",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "name": "Grumpy Net",
+   "sponsor": "SMCC",
+   "location": "DuPage Co, IL",
+   "type": "General",
+   "audio": "",
+   "info": "https://www.k9ona.com/",
+   "checked": "7/27/25",
+   "schedule": "Weekdays",
+   "time": "8:45AM",
+   "rule": {
+    "days": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "start": 525,
+   "freqs": [
+    {
+     "freq": "146.970",
+     "offset": "-",
+     "pl": "107.2",
+     "link": "EL: K9ONA-R, AS: 419310, DMR: 3220694",
+     "label": ""
+    },
+    {
+     "freq": "443.30",
+     "offset": "+",
+     "pl": "114.8",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "name": "10-10 International Net",
+   "sponsor": "Ten ten",
+   "location": "Mix",
+   "type": "Contact",
+   "audio": "",
+   "info": "http://www.ten-ten.org/",
+   "checked": "",
+   "schedule": "Weekdays",
+   "time": "12:00PM",
+   "rule": {
+    "days": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "start": 720,
+   "freqs": [
+    {
+     "freq": "28.380",
+     "offset": "",
+     "pl": "",
+     "link": "",
+     "label": ""
+    },
+    {
+     "freq": "28.800",
+     "offset": "",
+     "pl": "",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "name": "Lunch Bunch",
+   "sponsor": "DARC",
+   "location": "Downers Grove, IL",
+   "type": "General",
+   "audio": "",
+   "info": "http://www.w9dup.org",
+   "checked": "7/27/25",
+   "schedule": "Weekdays",
+   "time": "12:00PM",
+   "rule": {
+    "days": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "start": 720,
+   "freqs": [
+    {
+     "freq": "145.430",
+     "offset": "-",
+     "pl": "107.2",
+     "link": "EL: W9DUP-R",
+     "label": ""
+    },
+    {
+     "freq": "224.820",
+     "offset": "-",
+     "pl": "110.9",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "name": "91 After Dark",
+   "sponsor": "MRC",
+   "location": "Milwaukee, WI",
+   "type": "Info",
+   "audio": "",
+   "info": "https://wi9mrc.org/",
+   "checked": "7/27/25",
+   "schedule": "Saturday",
+   "time": "12:00AM",
+   "rule": {
+    "days": [
+     6
+    ]
+   },
+   "start": 0,
+   "freqs": [
+    {
+     "freq": "146.910",
+     "offset": "-",
+     "pl": "127.3",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "name": "IRL Fishnet",
+   "sponsor": "IRL Simplex",
+   "location": "New Lenox, IL",
+   "type": "Fishing",
+   "audio": "",
+   "info": "Unknown if this net is active",
+   "checked": "",
+   "schedule": "Saturday",
+   "time": "5:00AM",
+   "rule": {
+    "days": [
+     6
+    ]
+   },
+   "start": 300,
+   "freqs": [
+    {
+     "freq": "145.570",
+     "offset": "",
+     "pl": "Smplx",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "name": "40 Meter Net",
+   "sponsor": "ECR",
+   "location": "Mix",
+   "type": "General",
+   "audio": "",
+   "info": "https://www.eastcoastreflector.com/40-meter-net/",
+   "checked": "",
+   "schedule": "Saturday",
+   "time": "8:00AM",
+   "rule": {
+    "days": [
+     6
+    ]
+   },
+   "start": 480,
+   "freqs": [
+    {
+     "freq": "7.245",
+     "offset": "",
+     "pl": "",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "name": "NORA net",
+   "sponsor": "NORA",
+   "location": "Hawthorne Woods, IL",
+   "type": "",
+   "audio": "",
+   "info": "http://norarepeater.weebly.com/",
+   "checked": "",
+   "schedule": "Saturday",
+   "time": "8:00AM",
+   "rule": {
+    "days": [
+     6
+    ]
+   },
+   "start": 480,
+   "freqs": [
+    {
+     "freq": "147.090",
+     "offset": "+",
+     "pl": "171.2",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "name": "40 Meter Net",
+   "sponsor": "",
+   "location": "Mix",
+   "type": "",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Saturday",
+   "time": "8:30AM",
+   "rule": {
+    "days": [
+     6
+    ]
+   },
+   "start": 510,
+   "freqs": [
+    {
+     "freq": "7.262",
+     "offset": "",
+     "pl": "",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "name": "75 Meter SSB Net",
+   "sponsor": "Tri-town",
+   "location": "Monee, IL",
+   "type": "",
+   "audio": "",
+   "info": "Net Control: Jim KB9VR",
+   "checked": "",
+   "schedule": "Saturday",
+   "time": "9:00AM",
+   "rule": {
+    "days": [
+     6
+    ]
+   },
+   "start": 540,
+   "freqs": [
+    {
+     "freq": "3.862",
+     "offset": "",
+     "pl": "",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "name": "PSK-31 net on 144 MHz",
+   "sponsor": "W8IO",
+   "location": "Spring Lake, MI",
+   "type": "PSK",
+   "audio": "",
+   "info": "ON4KST.com ham chat (IARU Region 2 Chat for 144-432 MHz)",
+   "checked": "",
+   "schedule": "Saturday",
+   "time": "9:00AM",
+   "rule": {
+    "days": [
+     6
+    ]
+   },
+   "start": 540,
+   "freqs": [
+    {
+     "freq": "144.150",
+     "offset": "",
+     "pl": "Smplx",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "name": "10M Roundtable at 10:30am",
+   "sponsor": "NSRC",
+   "location": "",
+   "type": "Roundtable",
+   "audio": "",
+   "info": "https://ns9rc.org/",
+   "checked": "6/25/25",
+   "schedule": "Saturday",
+   "time": "10:30AM",
+   "rule": {
+    "days": [
+     6
+    ]
+   },
+   "start": 630,
+   "freqs": [
+    {
+     "freq": "28.355",
+     "offset": "",
+     "pl": "",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "name": "Porter Co. ARC General Chatting Net",
+   "sponsor": "PCARC",
+   "location": "Valparaiso, IN",
+   "type": "General",
+   "audio": "",
+   "info": "http://pc-arc.net/",
+   "checked": "",
+   "schedule": "Saturday",
+   "time": "12:00PM",
+   "rule": {
+    "days": [
+     6
+    ]
+   },
+   "start": 720,
+   "freqs": [
+    {
+     "freq": "146.775",
+     "offset": "-",
+     "pl": "131.8",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "name": "Yaesu Fusion Digital Net",
+   "sponsor": "MRAC",
+   "location": "Milwaukee, WI",
+   "type": "Fusion",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Saturday",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     6
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "145.39",
+     "offset": "-",
+     "pl": "127.3",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "name": "Saturday VHF Net",
+   "sponsor": "LPCARC",
+   "location": "LaPorte, IN",
+   "type": "",
+   "audio": "",
+   "info": "http://lpcarc.org/",
+   "checked": "7/27/25",
+   "schedule": "Saturday",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     6
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "146.610",
+     "offset": "-",
+     "pl": "131.8",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "name": "AREA Saturday Net",
+   "sponsor": "AREA",
+   "location": "Markham, IL",
+   "type": "Club",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Saturday",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     6
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "147.135",
+     "offset": "+",
+     "pl": "107.2",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "name": "Kendall County Amateur Radio Club Net",
+   "sponsor": "WX9KRC",
+   "location": "Yorkville, IL",
+   "type": "General",
+   "audio": "",
+   "info": "http://www.Wx9krc.org",
+   "checked": "",
+   "schedule": "Saturday",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     6
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "147.375",
+     "offset": "+",
+     "pl": "103.5",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "name": "The Elgin Simplex Net",
+   "sponsor": "KB9SVR",
+   "location": "Elgin, IL",
+   "type": "General",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Saturday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     6
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "146.580",
+     "offset": "",
+     "pl": "Smplx",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "name": "RARA Ragchew Net",
+   "sponsor": "RARA",
+   "location": "Rockford, IL",
+   "type": "General",
+   "audio": "",
+   "info": "https://rockfordara.org/",
+   "checked": "2/3/26",
+   "schedule": "Saturday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     6
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "146.610",
+     "offset": "-",
+     "pl": "114.8",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "name": "What's Up Wisconsin",
+   "sponsor": "MRC",
+   "location": "Milwaukee, WI",
+   "type": "Info",
+   "audio": "",
+   "info": "https://wi9mrc.org/",
+   "checked": "7/27/25",
+   "schedule": "Saturday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     6
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "146.910",
+     "offset": "-",
+     "pl": "127.3",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "name": "Blistered Pinky Net",
+   "sponsor": "",
+   "location": "Lake Co. IN",
+   "type": "Music",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "1st 3rd 5th Saturday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     6
+    ],
+    "nth": [
+     1,
+     3,
+     5
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "147.045",
+     "offset": "+",
+     "pl": "131.8",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "name": "ILYH Youth Net",
+   "sponsor": "ILYH",
+   "location": "Schaumburg, IL",
+   "type": "General",
+   "audio": "",
+   "info": "https://ilyh.club/",
+   "checked": "8/21/26",
+   "schedule": "Saturday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     6
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "442.175",
+     "offset": "+",
+     "pl": "114.8",
+     "link": "",
+     "label": ""
+    },
+    {
+     "freq": "442.625",
+     "offset": "+",
+     "pl": "123.0",
+     "link": "",
+     "label": ""
+    },
+    {
+     "freq": "443.350",
+     "offset": "+",
+     "pl": "123.0",
+     "link": "",
+     "label": ""
+    },
+    {
+     "freq": "440.815",
+     "offset": "+",
+     "pl": "114.8",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "name": "The 220 Mhz. Guys, PRESERVATION NET",
+   "sponsor": "220 Guys RC",
+   "location": "Chicago, IL",
+   "type": "Club",
+   "audio": "Rain",
+   "info": "https://www.wm9w.org/",
+   "checked": "",
+   "schedule": "Saturday",
+   "time": "9:00PM",
+   "rule": {
+    "days": [
+     6
+    ]
+   },
+   "start": 1260,
+   "freqs": [
+    {
+     "freq": "224.520",
+     "offset": "-",
+     "pl": "110.9",
+     "link": "AS: 458800 EL: 218858",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "name": "Porter Co. ARC Lunch Time Net",
+   "sponsor": "PCARC",
+   "location": "Valparaiso, IN",
+   "type": "General",
+   "audio": "",
+   "info": "http://pc-arc.net/",
+   "checked": "",
+   "schedule": "Sunday",
+   "time": "1:00PM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 780,
+   "freqs": [
+    {
+     "freq": "146.775",
+     "offset": "-",
+     "pl": "131.8",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "name": "The 220 MHz Guys \"On 220 at 220\" net",
+   "sponsor": "220 Guys RC",
+   "location": "Chicago, IL",
+   "type": "Club",
+   "audio": "Rain",
+   "info": "https://www.wm9w.org/",
+   "checked": "",
+   "schedule": "Sunday",
+   "time": "2:20PM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 860,
+   "freqs": [
+    {
+     "freq": "224.520",
+     "offset": "-",
+     "pl": "110.9",
+     "link": "EL: 218858",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "name": "ILLINOIS ARES NET (Primary)",
+   "sponsor": "",
+   "location": "",
+   "type": "EMA",
+   "audio": "",
+   "info": "Held on the 1st and 3rd Sunday of the month at 1630L time",
+   "checked": "",
+   "schedule": "Sunday",
+   "time": "4:30PM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 990,
+   "freqs": [
+    {
+     "freq": "3.905",
+     "offset": "",
+     "pl": "",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "name": "ILLINOIS ARES NET (Alternate)",
+   "sponsor": "",
+   "location": "",
+   "type": "EMA",
+   "audio": "",
+   "info": "Held on the 1st and 3rd Sunday of the month at 1630L time",
+   "checked": "",
+   "schedule": "Sunday",
+   "time": "4:30PM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 990,
+   "freqs": [
+    {
+     "freq": "7.230",
+     "offset": "",
+     "pl": "",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "name": "Will County ARES Net",
+   "sponsor": "WC ARES",
+   "location": "New Lenox, IL",
+   "type": "EMA",
+   "audio": "",
+   "info": "FREQ's may change",
+   "checked": "",
+   "schedule": "Sunday",
+   "time": "6:30PM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 1110,
+   "freqs": [
+    {
+     "freq": "145.210",
+     "offset": "-",
+     "pl": "107.2",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "name": "CFMC YL and Young Hams Net",
+   "sponsor": "CFMC",
+   "location": "Chicago, IL",
+   "type": "Club",
+   "audio": "",
+   "info": "This net is run by YL's and targeted towards YL's and young hams especially student aged hams.",
+   "checked": "",
+   "schedule": "Sunday",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "443.750",
+     "offset": "+",
+     "pl": "114.8",
+     "link": "EL: WA9ORC-R AS: 555492",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "name": "INARES District 1 Digital Training and Information Net",
+   "sponsor": "ARES",
+   "location": "Mix",
+   "type": "EMA",
+   "audio": "",
+   "info": "Starting on Olivia 8/2K",
+   "checked": "",
+   "schedule": "Sunday",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "3.582",
+     "offset": "",
+     "pl": "USB",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "name": "American Foreign Service Net",
+   "sponsor": "DoSRC",
+   "location": "Mix",
+   "type": "",
+   "audio": "",
+   "info": "http://www.qsl.net/w3dos/",
+   "checked": "",
+   "schedule": "Sunday",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "28.416",
+     "offset": "",
+     "pl": "USB",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "name": "Monroe, WI Net",
+   "sponsor": "",
+   "location": "Monroe, WI",
+   "type": "",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Sunday",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "145.110",
+     "offset": "-",
+     "pl": "No PL",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "name": "Green County ARES net",
+   "sponsor": "",
+   "location": "Green County, IL",
+   "type": "EMA",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Sunday",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "145.110",
+     "offset": "-",
+     "pl": "123.0",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "name": "STARS General Check In Net",
+   "sponsor": "STARS",
+   "location": "Blue Island, IL",
+   "type": "Info",
+   "audio": "",
+   "info": "http://w9src.org/",
+   "checked": "10/21/26",
+   "schedule": "Sunday",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "146.640",
+     "offset": "-",
+     "pl": "107.2",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "name": "All Operators Net",
+   "sponsor": "FRRL",
+   "location": "Mix",
+   "type": "General",
+   "audio": "",
+   "info": "https://www.frrl.org/",
+   "checked": "11/15/25",
+   "schedule": "Sunday",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "147.210",
+     "offset": "+",
+     "pl": "103.5",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "name": "Boone County Big Thunder net",
+   "sponsor": "",
+   "location": "Boone County, IL",
+   "type": "",
+   "audio": "",
+   "info": "",
+   "checked": "2/3/26",
+   "schedule": "Sunday",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "147.375",
+     "offset": "+",
+     "pl": "100.0",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "name": "Chicago Sunday Night Net",
+   "sponsor": "",
+   "location": "Chicago, IL",
+   "type": "General",
+   "audio": "",
+   "info": "",
+   "checked": "???",
+   "schedule": "Sunday",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "441.90",
+     "offset": "+",
+     "pl": "110.9",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "name": "K9NBC Tech and Info net",
+   "sponsor": "PARC",
+   "location": "Chicago, IL",
+   "type": "",
+   "audio": "",
+   "info": "",
+   "checked": "7/27/25",
+   "schedule": "Sunday",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "442.400",
+     "offset": "+",
+     "pl": "114.8",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "name": "Green County ARES RACES Ragchew Net",
+   "sponsor": "",
+   "location": "Monroe, WI",
+   "type": "ARES/RACES",
+   "audio": "",
+   "info": "",
+   "checked": "2/3/26",
+   "schedule": "Sunday",
+   "time": "7:30PM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 1170,
+   "freqs": [
+    {
+     "freq": "145.11",
+     "offset": "-",
+     "pl": "123",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "name": "Hamfesters 10 Meter Net",
+   "sponsor": "Hamfesters",
+   "location": "Crestwood, IL",
+   "type": "Info",
+   "audio": "",
+   "info": "http://www.hamfesters.org http://www.w9aa.org",
+   "checked": "",
+   "schedule": "Sunday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "28.410",
+     "offset": "",
+     "pl": "USB",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "name": "WCRA Radio Nets",
+   "sponsor": "WCRA",
+   "location": "Wheaton, IL",
+   "type": "Club",
+   "audio": "",
+   "info": "http://www.w9ccu.org/",
+   "checked": "11/15/25",
+   "schedule": "Sunday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "145.310",
+     "offset": "-",
+     "pl": "107.2",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "name": "Informal Net",
+   "sponsor": "KK9DX",
+   "location": "McHenry, IL",
+   "type": "Info",
+   "audio": "Newsline, Rain",
+   "info": "",
+   "checked": "",
+   "schedule": "Sunday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "145.410",
+     "offset": "-",
+     "pl": "107.2",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "name": "Tri-Town Weather Net",
+   "sponsor": "Tri-town RAC",
+   "location": "Homewood, IL",
+   "type": "WX",
+   "audio": "Rain",
+   "info": "http://www.w9vt.org/",
+   "checked": "6/21/26",
+   "schedule": "Sunday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "146.805",
+     "offset": "-",
+     "pl": "107.2",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "name": "Whiteside County ARES net",
+   "sponsor": "",
+   "location": "Whiteside Co, IL",
+   "type": "EMA",
+   "audio": "",
+   "info": "",
+   "checked": "2/3/26",
+   "schedule": "Sunday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "146.850",
+     "offset": "-",
+     "pl": "114.8",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "name": "The Public Service Net",
+   "sponsor": "MRC",
+   "location": "Milwaukee, WI",
+   "type": "Info",
+   "audio": "",
+   "info": "https://wi9mrc.org/",
+   "checked": "7/27/25",
+   "schedule": "Sunday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "146.910",
+     "offset": "-",
+     "pl": "127.3",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "name": "Northern Cook County Skywarn Info Net",
+   "sponsor": "Cook Co. Skywarn",
+   "location": "Cook Co. IL",
+   "type": "WX",
+   "audio": "",
+   "info": "http://www.chicagolandskywarn.org",
+   "checked": "",
+   "schedule": "Sunday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "147.345",
+     "offset": "+",
+     "pl": "107.2",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "name": "Dupage Slowscan net",
+   "sponsor": "DARC",
+   "location": "Downers Grove, IL",
+   "type": "SSTV",
+   "audio": "",
+   "info": "EZ Pal http://w9dup.org",
+   "checked": "",
+   "schedule": "Sunday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "442.550",
+     "offset": "+",
+     "pl": "114.8",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "name": "The Swap Net",
+   "sponsor": "MRC",
+   "location": "Milwaukee, WI",
+   "type": "Info",
+   "audio": "",
+   "info": "https://wi9mrc.org/",
+   "checked": "7/27/25",
+   "schedule": "Sunday",
+   "time": "8:15PM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 1215,
+   "freqs": [
+    {
+     "freq": "146.910",
+     "offset": "-",
+     "pl": "127.3",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "name": "DARC Sunday Night Net",
+   "sponsor": "DARC",
+   "location": "Downers Grove, IL",
+   "type": "General",
+   "audio": "Newsline",
+   "info": "http://www.w9dup.org",
+   "checked": "6/21/26",
+   "schedule": "Sunday",
+   "time": "8:30PM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 1230,
+   "freqs": [
+    {
+     "freq": "145.430",
+     "offset": "-",
+     "pl": "107.2",
+     "link": "EL: W9DUP-R",
+     "label": ""
+    },
+    {
+     "freq": "224.680",
+     "offset": "-",
+     "pl": "110.9",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "name": "Metro Amateur Radio Club Net",
+   "sponsor": "Metro ARC",
+   "location": "Lincolnwood, IL",
+   "type": "Club",
+   "audio": "",
+   "info": "http://www.metroarc.org/",
+   "checked": "",
+   "schedule": "Sunday",
+   "time": "9:00PM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 1260,
+   "freqs": [
+    {
+     "freq": "147.315",
+     "offset": "+",
+     "pl": "107.2",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "name": "SUHFARS Nothing Net",
+   "sponsor": "SUHFARS",
+   "location": "Lake Zurich, IL",
+   "type": "Nothing",
+   "audio": "",
+   "info": "http://www.suhfars.org",
+   "checked": "6/21/26",
+   "schedule": "Sunday",
+   "time": "9:07PM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 1267,
+   "freqs": [
+    {
+     "freq": "443.250",
+     "offset": "+",
+     "pl": "114.8",
+     "link": "EL: WB0VHF-L",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "name": "Sidewinders Around Michigan",
+   "sponsor": "SWOT",
+   "location": "Michigan",
+   "type": "SSB",
+   "audio": "",
+   "info": "https://www.swotrc.net/",
+   "checked": "",
+   "schedule": "Sunday",
+   "time": "9:30PM",
+   "rule": {
+    "days": [
+     0
+    ]
+   },
+   "start": 1290,
+   "freqs": [
+    {
+     "freq": "144.155",
+     "offset": "",
+     "pl": "USB",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "name": "Drive at Five",
+   "sponsor": "CFMC",
+   "location": "Chicago, IL",
+   "type": "",
+   "audio": "",
+   "info": "http://chicagofmclub.org/",
+   "checked": "10/14/26",
+   "schedule": "Monday",
+   "time": "5:00PM",
+   "rule": {
+    "days": [
+     1
+    ]
+   },
+   "start": 1020,
+   "freqs": [
+    {
+     "freq": "443.750",
+     "offset": "+",
+     "pl": "114.8",
+     "link": "AS: 555492 EL: 62478",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "name": "WAFAR Checkin Net",
+   "sponsor": "WAFAR",
+   "location": "Melrose Park, IL",
+   "type": "Club",
+   "audio": "",
+   "info": "http://www.qsl.net/wafar",
+   "checked": "",
+   "schedule": "Monday",
+   "time": "6:30PM",
+   "rule": {
+    "days": [
+     1
+    ]
+   },
+   "start": 1110,
+   "freqs": [
+    {
+     "freq": "146.670",
+     "offset": "-",
+     "pl": "107.2",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "name": "GCARC 2 Meter Net",
+   "sponsor": "GCARC",
+   "location": "Grundy Co.",
+   "type": "Club",
+   "audio": "",
+   "info": "https://www.grundyarc.org/",
+   "checked": "8/21/26",
+   "schedule": "Monday",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     1
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "147.270",
+     "offset": "+",
+     "pl": "107.2",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "name": "Chicago Area SATERN Net",
+   "sponsor": "SATERN",
+   "location": "Schaumburg, IL",
+   "type": "EMA",
+   "audio": "",
+   "info": "",
+   "checked": "7/28/25",
+   "schedule": "Monday",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     1
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "145.230",
+     "offset": "-",
+     "pl": "107.2",
+     "link": "EL: K9IIK-R AS:27833",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "name": "CSRA Weekly Info Net",
+   "sponsor": "Chi Sbrbn RA",
+   "location": "Chicago, IL",
+   "type": "Info",
+   "audio": "",
+   "info": "http://www.csraham.com",
+   "checked": "6/22/26",
+   "schedule": "Monday",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     1
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "146.880",
+     "offset": "-",
+     "pl": "107.2",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "name": "RARA Info Net & CW Lesson",
+   "sponsor": "RARA",
+   "location": "Rockford, IL",
+   "type": "",
+   "audio": "",
+   "info": "http://w9axd.org/",
+   "checked": "2/3/26",
+   "schedule": "Monday",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     1
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "146.610",
+     "offset": "-",
+     "pl": "114.8",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "name": "FRRL 10 Meter Net",
+   "sponsor": "FRRL",
+   "location": "Aurora, IL",
+   "type": "Phone",
+   "audio": "",
+   "info": "http://www.frrl.org",
+   "checked": "11/15/25",
+   "schedule": "Monday",
+   "time": "7:30PM",
+   "rule": {
+    "days": [
+     1
+    ]
+   },
+   "start": 1170,
+   "freqs": [
+    {
+     "freq": "28.420",
+     "offset": "",
+     "pl": "USB",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "name": "MNWIS Fusion Tech Net",
+   "sponsor": "MRAC",
+   "location": "Milwaukee, WI",
+   "type": "",
+   "audio": "",
+   "info": "http://www.w9rh.org",
+   "checked": "",
+   "schedule": "Monday",
+   "time": "7:30PM",
+   "rule": {
+    "days": [
+     1
+    ]
+   },
+   "start": 1170,
+   "freqs": [
+    {
+     "freq": "145.39",
+     "offset": "-",
+     "pl": "127.3",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "name": "Juneau Repeater Group",
+   "sponsor": "",
+   "location": "Juneau, WI",
+   "type": "",
+   "audio": "",
+   "info": "",
+   "checked": "2/3/26",
+   "schedule": "Monday",
+   "time": "7:30PM",
+   "rule": {
+    "days": [
+     1
+    ]
+   },
+   "start": 1170,
+   "freqs": [
+    {
+     "freq": "146.64",
+     "offset": "-",
+     "pl": "123",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "name": "ESDA NET",
+   "sponsor": "AREA",
+   "location": "Markham, IL",
+   "type": "Club",
+   "audio": "",
+   "info": "Echolink isnt working",
+   "checked": "6/22/26",
+   "schedule": "Monday",
+   "time": "7:30PM",
+   "rule": {
+    "days": [
+     1
+    ]
+   },
+   "start": 1170,
+   "freqs": [
+    {
+     "freq": "147.135",
+     "offset": "+",
+     "pl": "107.2",
+     "link": "EL: W9YPC-R",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "name": "Bellwood ECOMM Net",
+   "sponsor": "K9VOB",
+   "location": "Wheaton, IL",
+   "type": "ECOMM",
+   "audio": "",
+   "info": "",
+   "checked": "6/22/26",
+   "schedule": "Monday",
+   "time": "7:30PM",
+   "rule": {
+    "days": [
+     1
+    ]
+   },
+   "start": 1170,
+   "freqs": [
+    {
+     "freq": "147.360",
+     "offset": "+",
+     "pl": "136.5",
+     "link": "",
+     "label": ""
+    },
+    {
+     "freq": "443.875",
+     "offset": "+",
+     "pl": "114.8",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "name": "York Radio Club 2m Net",
+   "sponsor": "YRC Simplex",
+   "location": "Elmhurst, IL",
+   "type": "Club",
+   "audio": "",
+   "info": "http://yorkradioclub.com/ For directional antennas: net control operates from Elmhurst Fire Station number 1 at: 209 N York St, Elmhurst",
+   "checked": "6/22/26",
+   "schedule": "1st Monday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     1
+    ],
+    "nth": [
+     1
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "147.420",
+     "offset": "",
+     "pl": "Smplx",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "name": "Ten-Ten City of Lights CW Net",
+   "sponsor": "",
+   "location": "",
+   "type": "CW",
+   "audio": "",
+   "info": "",
+   "checked": "11/15/25",
+   "schedule": "Monday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     1
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "28.150",
+     "offset": "",
+     "pl": "",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "name": "Skywarn",
+   "sponsor": "IRL",
+   "location": "New Lenox, IL",
+   "type": "WX *",
+   "audio": "",
+   "info": "http://www.illinoisradioleague.org",
+   "checked": "",
+   "schedule": "Monday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     1
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "145.210",
+     "offset": "-",
+     "pl": "107.2",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "name": "Technical Net",
+   "sponsor": "DARC",
+   "location": "Downers Grove, IL",
+   "type": "Tech",
+   "audio": "Newsline",
+   "info": "http://www.w9dup.org",
+   "checked": "6/22/26",
+   "schedule": "Monday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     1
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "145.430",
+     "offset": "-",
+     "pl": "107.2",
+     "link": "EL W9DUP-R",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "name": "VARA 2m net",
+   "sponsor": "WR9ABQ",
+   "location": "Elgin, IL",
+   "type": "Club",
+   "audio": "",
+   "info": "https://qsl.net/vara/",
+   "checked": "11/15/25",
+   "schedule": "Monday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     1
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "146.790",
+     "offset": "-",
+     "pl": "107.2",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "name": "McHenry County RACES Net",
+   "sponsor": "MCRA",
+   "location": "Woodstock, IL",
+   "type": "WX/EMA",
+   "audio": "",
+   "info": "http://mcraces.org/",
+   "checked": "2/3/26",
+   "schedule": "Monday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     1
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "146.835",
+     "offset": "-",
+     "pl": "91.5",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "name": "Walworth County ARES Net",
+   "sponsor": "",
+   "location": "Elkhorn, WI",
+   "type": "",
+   "audio": "",
+   "info": "",
+   "checked": "2/3/26",
+   "schedule": "Monday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     1
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "146.865",
+     "offset": "-",
+     "pl": "127.3",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "name": "Planes, Trains and Automobiles",
+   "sponsor": "MRC",
+   "location": "Milwaukee, WI",
+   "type": "Info",
+   "audio": "",
+   "info": "https://wi9mrc.org/",
+   "checked": "7/27/25",
+   "schedule": "Monday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     1
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "146.910",
+     "offset": "-",
+     "pl": "127.3",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "name": "KARS Monday Night Net",
+   "sponsor": "KARS",
+   "location": "Kankakee, IL",
+   "type": "Club",
+   "audio": "",
+   "info": "http://www.w9az.com/",
+   "checked": "7/28/25",
+   "schedule": "Monday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     1
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "146.940",
+     "offset": "-",
+     "pl": "107.2",
+     "link": "EL: W9AZ-R",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "name": "Lee County ARES net",
+   "sponsor": "WX9WL",
+   "location": "Dixon, IL",
+   "type": "ARES",
+   "audio": "",
+   "info": "https://www.facebook.com/WX9LE/",
+   "checked": "2/3/26",
+   "schedule": "Monday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     1
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "146.970",
+     "offset": "-",
+     "pl": "82.5",
+     "link": "EL: WX9WL-R",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "name": "The Lake Co. IL RACES Net",
+   "sponsor": "LCRA",
+   "location": "Libertyville, IL",
+   "type": "Races",
+   "audio": "",
+   "info": "races.org",
+   "checked": "",
+   "schedule": "Monday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     1
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "147.180",
+     "offset": "+",
+     "pl": "127.3",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "name": "Will County Skywarn",
+   "sponsor": "",
+   "location": "Frankfort, IL",
+   "type": "WX *",
+   "audio": "",
+   "info": "",
+   "checked": "?",
+   "schedule": "Monday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     1
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "444.550",
+     "offset": "+",
+     "pl": "114.8",
+     "link": "",
+     "label": ""
+    },
+    {
+     "freq": "224.680",
+     "offset": "-",
+     "pl": "110.2",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "name": "Ten-Ten City of Lights USB Net",
+   "sponsor": "",
+   "location": "",
+   "type": "Phone",
+   "audio": "",
+   "info": "",
+   "checked": "11/15/25",
+   "schedule": "Monday",
+   "time": "8:30PM",
+   "rule": {
+    "days": [
+     1
+    ]
+   },
+   "start": 1230,
+   "freqs": [
+    {
+     "freq": "28.720",
+     "offset": "",
+     "pl": "USB",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "name": "KARC Net",
+   "sponsor": "WA9CJN",
+   "location": "DeKalb, IL",
+   "type": "Club",
+   "audio": "",
+   "info": "https://www.karc-club.org",
+   "checked": "7/28/25",
+   "schedule": "Monday",
+   "time": "8:30PM",
+   "rule": {
+    "days": [
+     1
+    ]
+   },
+   "start": 1230,
+   "freqs": [
+    {
+     "freq": "146.730",
+     "offset": "-",
+     "pl": "100.00",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "name": "Windy City Chaverim Net",
+   "sponsor": "Metro ARC",
+   "location": "Lincolnwood, IL",
+   "type": "Friendship",
+   "audio": "",
+   "info": "http://www.metroarc.org/info",
+   "checked": "",
+   "schedule": "Monday",
+   "time": "9:00PM",
+   "rule": {
+    "days": [
+     1
+    ]
+   },
+   "start": 1260,
+   "freqs": [
+    {
+     "freq": "147.315",
+     "offset": "+",
+     "pl": "107.2",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "name": "Hamfesters 2 Meter Net",
+   "sponsor": "Hamfesters",
+   "location": "Blue Island, IL",
+   "type": "Info",
+   "audio": "Newsline",
+   "info": "http://www.hamfesters.org http://www.w9aa.org",
+   "checked": "6/22/26",
+   "schedule": "Monday",
+   "time": "9:00PM",
+   "rule": {
+    "days": [
+     1
+    ]
+   },
+   "start": 1260,
+   "freqs": [
+    {
+     "freq": "146.640",
+     "offset": "-",
+     "pl": "107.2",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "name": "NIDXA 2 Meter Net",
+   "sponsor": "NIDXA",
+   "location": "Wheaton, IL",
+   "type": "Club",
+   "audio": "",
+   "info": "http://nidxa.org/",
+   "checked": "",
+   "schedule": "Monday",
+   "time": "9:00PM",
+   "rule": {
+    "days": [
+     1
+    ]
+   },
+   "start": 1260,
+   "freqs": [
+    {
+     "freq": "147.360",
+     "offset": "+",
+     "pl": "136.5",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "name": "WALA Net",
+   "sponsor": "WA6TMJ",
+   "location": "Hannoverpark, IL",
+   "type": "Info",
+   "audio": "Newsline",
+   "info": "",
+   "checked": "",
+   "schedule": "Monday",
+   "time": "9:30PM",
+   "rule": {
+    "days": [
+     1
+    ]
+   },
+   "start": 1290,
+   "freqs": [
+    {
+     "freq": "223.780",
+     "offset": "-",
+     "pl": "100.0",
+     "link": "DS: REF7970LAX IRLP: 7970",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "name": "Westmont EMA Net",
+   "sponsor": "WB9UGX",
+   "location": "Westmont, IL",
+   "type": "EMA",
+   "audio": "",
+   "info": "",
+   "checked": "6/23/26",
+   "schedule": "Tuesday",
+   "time": "6:30PM",
+   "rule": {
+    "days": [
+     2
+    ]
+   },
+   "start": 1110,
+   "freqs": [
+    {
+     "freq": "145.49",
+     "offset": "-",
+     "pl": "107.2",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "name": "Kid’s Corner Net",
+   "sponsor": "MRC",
+   "location": "Milwaukee, WI",
+   "type": "Info",
+   "audio": "",
+   "info": "https://wi9mrc.org/",
+   "checked": "7/27/25",
+   "schedule": "Tuesday",
+   "time": "6:30PM",
+   "rule": {
+    "days": [
+     2
+    ]
+   },
+   "start": 1110,
+   "freqs": [
+    {
+     "freq": "146.910",
+     "offset": "-",
+     "pl": "127.3",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "name": "STARS Fusion Net",
+   "sponsor": "STARS",
+   "location": "Blue Island, IL",
+   "type": "Roundtable",
+   "audio": "",
+   "info": "C4FM Mode - http://www.w9src.org",
+   "checked": "10/21/26",
+   "schedule": "Tuesday",
+   "time": "6:30PM",
+   "rule": {
+    "days": [
+     2
+    ]
+   },
+   "start": 1110,
+   "freqs": [
+    {
+     "freq": "442.675",
+     "offset": "+",
+     "pl": "029 DSQ",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "name": "The 28.310 Rag Chew Net",
+   "sponsor": "LPCARC",
+   "location": "LaPorte Co, IN",
+   "type": "Rag",
+   "audio": "",
+   "info": "https://lpcarc.org/",
+   "checked": "7/27/25",
+   "schedule": "Tuesday",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     2
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "28.310",
+     "offset": "",
+     "pl": "",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "name": "RARA Tuesday Night Net; CW Lesson",
+   "sponsor": "RARA",
+   "location": "Rockford, IL",
+   "type": "",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Tuesday",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     2
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "146.61",
+     "offset": "-",
+     "pl": "114.8",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "name": "Indiana ARES District 1 Net",
+   "sponsor": "",
+   "location": "Lake, Porter, Indiana",
+   "type": "ARES",
+   "audio": "",
+   "info": "https://www.aresd1.net",
+   "checked": "7/29/25",
+   "schedule": "Tuesday",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     2
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "146.685",
+     "offset": "-",
+     "pl": "173.8",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "name": "Attic Net",
+   "sponsor": "N9JBW / K9CCL",
+   "location": "Chicago, IL",
+   "type": "",
+   "audio": "",
+   "info": "https://sites.google.com/site/k9cclradio/",
+   "checked": "?",
+   "schedule": "Tuesday",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     2
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "432.115",
+     "offset": "",
+     "pl": "USB",
+     "link": "EL: K9CCL-L",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "name": "East Coast IRLP Tech Net",
+   "sponsor": "W9MOT",
+   "location": "Schaumburg, IL",
+   "type": "Tech",
+   "audio": "",
+   "info": "http://www.eastcoastreflector.com/",
+   "checked": "7/29/25",
+   "schedule": "Tuesday",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     2
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "443.575",
+     "offset": "+",
+     "pl": "114.8",
+     "link": "IR: 9050",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "name": "WCARS Tuesday Tech Net",
+   "sponsor": "WCARS",
+   "location": "Glendale Heights, IL",
+   "type": "Tech",
+   "audio": "",
+   "info": "https://wcars.radio/ join the discord if they want to pre-load a question for the next upcoming net",
+   "checked": "",
+   "schedule": "Tuesday",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     2
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "444.875",
+     "offset": "+",
+     "pl": "114.8",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "name": "SARC Tech Net",
+   "sponsor": "SARC",
+   "location": "Schaumburg, IL",
+   "type": "Tech",
+   "audio": "",
+   "info": "",
+   "checked": "7/29/25",
+   "schedule": "Tuesday",
+   "time": "7:30PM",
+   "rule": {
+    "days": [
+     2
+    ]
+   },
+   "start": 1170,
+   "freqs": [
+    {
+     "freq": "145.230",
+     "offset": "-",
+     "pl": "107.2",
+     "link": "EL: K9IIK-R AS:27833",
+     "label": ""
+    },
+    {
+     "freq": "442.275",
+     "offset": "+",
+     "pl": "114.8",
+     "link": "EL: K9IIK-R AS:27833",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "name": "Rock County Public Service net",
+   "sponsor": "RCRA",
+   "location": "Janesville, WI",
+   "type": "EMA",
+   "audio": "",
+   "info": "https://rockhamradio.com/",
+   "checked": "",
+   "schedule": "Tuesday",
+   "time": "7:30PM",
+   "rule": {
+    "days": [
+     2
+    ]
+   },
+   "start": 1170,
+   "freqs": [
+    {
+     "freq": "145.450",
+     "offset": "-",
+     "pl": "123.0",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "name": "FRRL Tuesday Night 2 Meter Net",
+   "sponsor": "FRRL",
+   "location": "Elburn, IL",
+   "type": "General",
+   "audio": "",
+   "info": "http://www.frrl.org",
+   "checked": "",
+   "schedule": "Tuesday",
+   "time": "7:30PM",
+   "rule": {
+    "days": [
+     2
+    ]
+   },
+   "start": 1170,
+   "freqs": [
+    {
+     "freq": "147.210",
+     "offset": "+",
+     "pl": "103.5",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "name": "En52net 2 meter SSB net",
+   "sponsor": "En52net",
+   "location": "",
+   "type": "General",
+   "audio": "",
+   "info": "https://groups.io/g/EN52net",
+   "checked": "",
+   "schedule": "Tuesday",
+   "time": "7:45PM",
+   "rule": {
+    "days": [
+     2
+    ]
+   },
+   "start": 1185,
+   "freqs": [
+    {
+     "freq": "144.180",
+     "offset": "",
+     "pl": "USB",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "name": "DuPage Co. Emcomm Net",
+   "sponsor": "DARC",
+   "location": "Downers Grove, IL",
+   "type": "EMA",
+   "audio": "",
+   "info": "http://www.dupageares.org/",
+   "checked": "",
+   "schedule": "First & Third Tuesday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     2
+    ],
+    "nth": [
+     1,
+     3
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "145.430",
+     "offset": "-",
+     "pl": "107.2",
+     "link": "EL: W9DUP-R",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 106,
+   "name": "CFMC Weekly Info Net",
+   "sponsor": "CFMC",
+   "location": "Chicago, IL",
+   "type": "Info",
+   "audio": "",
+   "info": "http://chicagofmclub.org/",
+   "checked": "10/14/26",
+   "schedule": "Tuesday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     2
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "146.760",
+     "offset": "-",
+     "pl": "107.2",
+     "link": "EL: KD9YDD-R AS: 555492",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 107,
+   "name": "Six Meter Club of Chicago 6M Roundtable",
+   "sponsor": "SMCC",
+   "location": "DuPage Co, IL",
+   "type": "General",
+   "audio": "",
+   "info": "",
+   "checked": "6/23/26",
+   "schedule": "Tuesday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     2
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "50.130",
+     "offset": "",
+     "pl": "USB",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 108,
+   "name": "Tuesday Night Tech Net",
+   "sponsor": "",
+   "location": "",
+   "type": "Tech",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Tuesday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     2
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "145.110",
+     "offset": "-",
+     "pl": "123.0",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 109,
+   "name": "Rookie Net",
+   "sponsor": "MRAC",
+   "location": "Milwaukee, WI",
+   "type": "",
+   "audio": "",
+   "info": "http://www.w9rh.org",
+   "checked": "",
+   "schedule": "Tuesday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     2
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "145.39",
+     "offset": "-",
+     "pl": "127.3",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 110,
+   "name": "ARES Net",
+   "sponsor": "WCRA",
+   "location": "Wheaton, IL",
+   "type": "EMA/WX *",
+   "audio": "",
+   "info": "http://www.w9ccu.org/",
+   "checked": "",
+   "schedule": "Tuesday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     2
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "145.390",
+     "offset": "-",
+     "pl": "107.2",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 111,
+   "name": "Tasty Tuesday Net",
+   "sponsor": "MRC",
+   "location": "Milwaukee, WI",
+   "type": "Info",
+   "audio": "",
+   "info": "https://wi9mrc.org/",
+   "checked": "7/27/25",
+   "schedule": "Tuesday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     2
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "146.910",
+     "offset": "-",
+     "pl": "127.3",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 112,
+   "name": "Ozaukee Radio Club Informal Net",
+   "sponsor": "ORC",
+   "location": "Cedarburg, WI",
+   "type": "Club",
+   "audio": "",
+   "info": "https://www.ozaukeeradioclub.org/",
+   "checked": "",
+   "schedule": "Tuesday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     2
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "146.970",
+     "offset": "-",
+     "pl": "127.3",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 113,
+   "name": "LaPort Co. ARES Skywarn",
+   "sponsor": "LPCARC",
+   "location": "LaPorte, IN",
+   "type": "EMA/WX *",
+   "audio": "",
+   "info": "http://lpcarc.org/",
+   "checked": "",
+   "schedule": "Tuesday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     2
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "146.970",
+     "offset": "-",
+     "pl": "131.8",
+     "link": "EL: 193001",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 114,
+   "name": "Two Meter FM Information Net",
+   "sponsor": "SMCC",
+   "location": "Hinsdale, IL",
+   "type": "Club",
+   "audio": "",
+   "info": "http://www.k9ona.com",
+   "checked": "6/23/26",
+   "schedule": "Tuesday",
+   "time": "9:00PM",
+   "rule": {
+    "days": [
+     2
+    ]
+   },
+   "start": 1260,
+   "freqs": [
+    {
+     "freq": "146.970",
+     "offset": "-",
+     "pl": "107.2",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 115,
+   "name": "Ogle County ARES Net",
+   "sponsor": "N9AUW",
+   "location": "Oregon, IL",
+   "type": "EMA",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Tuesday",
+   "time": "9:00PM",
+   "rule": {
+    "days": [
+     2
+    ]
+   },
+   "start": 1260,
+   "freqs": [
+    {
+     "freq": "147.165",
+     "offset": "+",
+     "pl": "146.2",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 116,
+   "name": "Kane County OEM & ARES Skywarn Weather Net",
+   "sponsor": "KC9OEM",
+   "location": "St. Charles, IL",
+   "type": "WX *",
+   "audio": "",
+   "info": "http://www.kcoem.org/Pages/Volunteer-Program/Amateur-Radio.aspx http://kanecountyares.org/",
+   "checked": "11/15/25",
+   "schedule": "Wednesday",
+   "time": "6:30PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 1110,
+   "freqs": [
+    {
+     "freq": "145.470",
+     "offset": "-",
+     "pl": "103.5",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 117,
+   "name": "K9YA Code Practice Net",
+   "sponsor": "K9YA",
+   "location": "Mix",
+   "type": "CW",
+   "audio": "",
+   "info": "http://www.k9ya.org/",
+   "checked": "",
+   "schedule": "Wednesday",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "7.121",
+     "offset": "",
+     "pl": "",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 118,
+   "name": "Chicago Area Talking Society(Cats) Net",
+   "sponsor": "CATS",
+   "location": "",
+   "type": "",
+   "audio": "",
+   "info": "http://www.csraham.com/",
+   "checked": "",
+   "schedule": "Wednesday",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "21.332",
+     "offset": "",
+     "pl": "",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 119,
+   "name": "MCWA Six Meter Net",
+   "sponsor": "MCWA",
+   "location": "DuPage Co, IL",
+   "type": "Club",
+   "audio": "",
+   "info": "http://www.mcwa.org",
+   "checked": "",
+   "schedule": "Wednesday",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "50.130",
+     "offset": "",
+     "pl": "USB",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 120,
+   "name": "New Ham Net",
+   "sponsor": "SARC",
+   "location": "Schaumburg, IL",
+   "type": "",
+   "audio": "",
+   "info": "https://www.n9rjv.org/",
+   "checked": "7/30/25",
+   "schedule": "Wednesday",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "145.230",
+     "offset": "-",
+     "pl": "107.2",
+     "link": "EL: K9IIK-R AS: 27833",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 121,
+   "name": "Wednesday Chat Net",
+   "sponsor": "RARA",
+   "location": "Rockford, IL",
+   "type": "",
+   "audio": "",
+   "info": "https://rockfordara.org/",
+   "checked": "",
+   "schedule": "Wednesday",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "146.61",
+     "offset": "-",
+     "pl": "114.8",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 122,
+   "name": "STARS Weekly Skywarn Net",
+   "sponsor": "STARS",
+   "location": "Blue Island, IL",
+   "type": "WX *",
+   "audio": "",
+   "info": "http://w9src.org/",
+   "checked": "10/21/26",
+   "schedule": "Wednesday",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "146.640",
+     "offset": "-",
+     "pl": "107.2",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 123,
+   "name": "The 970 Net",
+   "sponsor": "LPCARC",
+   "location": "LaPorte Co, IN",
+   "type": "Club",
+   "audio": "",
+   "info": "https://lpcarc.org/",
+   "checked": "7/27/25",
+   "schedule": "Wednesday",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "146.970",
+     "offset": "-",
+     "pl": "131.8",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 124,
+   "name": "Stephenson County ARES net",
+   "sponsor": "",
+   "location": "Stephenson Co, IL",
+   "type": "EMA",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Wednesday",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "147.390",
+     "offset": "+",
+     "pl": "114.8",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 125,
+   "name": "McHenry 6m Net",
+   "sponsor": "K9EYE",
+   "location": "McHenry Co",
+   "type": "General",
+   "audio": "",
+   "info": "8pm/Summer, 7:30pm/Winter",
+   "checked": "",
+   "schedule": "Wednesday",
+   "time": "7:30PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 1170,
+   "freqs": [
+    {
+     "freq": "50.180",
+     "offset": "",
+     "pl": "SSB",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 126,
+   "name": "6M AM Enthusiasts",
+   "sponsor": "W9DUP",
+   "location": "DuPage Co, IL",
+   "type": "AM",
+   "audio": "",
+   "info": "http://www.w9dup.org/",
+   "checked": "",
+   "schedule": "Wednesday",
+   "time": "7:30PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 1170,
+   "freqs": [
+    {
+     "freq": "50.400",
+     "offset": "",
+     "pl": "AM",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 127,
+   "name": "IRL General Interest Net",
+   "sponsor": "IRL",
+   "location": "New Lenox, IL",
+   "type": "General",
+   "audio": "",
+   "info": "http://www.illinoisradioleague.org/",
+   "checked": "",
+   "schedule": "Wednesday",
+   "time": "7:30PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 1170,
+   "freqs": [
+    {
+     "freq": "145.210",
+     "offset": "-",
+     "pl": "107.2",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 128,
+   "name": "Greater Beloit Area Amateur Radio Club",
+   "sponsor": "GBARC",
+   "location": "Beloit, WI",
+   "type": "Club",
+   "audio": "",
+   "info": "https://www.rockhamradio.com/",
+   "checked": "2/3/26",
+   "schedule": "Wednesday",
+   "time": "7:30PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 1170,
+   "freqs": [
+    {
+     "freq": "147.120",
+     "offset": "+",
+     "pl": "123.0",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 129,
+   "name": "Lakeshore Public Service Net",
+   "sponsor": "",
+   "location": "Racine, WI",
+   "type": "",
+   "audio": "",
+   "info": "",
+   "checked": "2/3/26",
+   "schedule": "Wednesday",
+   "time": "7:30PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 1170,
+   "freqs": [
+    {
+     "freq": "147.27",
+     "offset": "+",
+     "pl": "127.3",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 130,
+   "name": "Melrose Park Auxcomm",
+   "sponsor": "",
+   "location": "Melrose Park, IL",
+   "type": "ARES",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Wednesday",
+   "time": "7:30PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 1170,
+   "freqs": [
+    {
+     "freq": "147.360",
+     "offset": "+",
+     "pl": "136.5",
+     "link": "",
+     "label": ""
+    },
+    {
+     "freq": "443.875",
+     "offset": "+",
+     "pl": "114.8",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 131,
+   "name": "FRRL 220 Net",
+   "sponsor": "FRRL",
+   "location": "",
+   "type": "General",
+   "audio": "",
+   "info": "",
+   "checked": "11/15/25",
+   "schedule": "Wednesday",
+   "time": "7:30PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 1170,
+   "freqs": [
+    {
+     "freq": "223.860",
+     "offset": "-1.6 MHz",
+     "pl": "110.9",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 132,
+   "name": "Will Co. Skywarn",
+   "sponsor": "WCARES",
+   "location": "Frankfort, IL",
+   "type": "WX *",
+   "audio": "",
+   "info": "http://wcares.weebly.com/",
+   "checked": "",
+   "schedule": "Wednesday",
+   "time": "7:30PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 1170,
+   "freqs": [
+    {
+     "freq": "444.600",
+     "offset": "+",
+     "pl": "114.8",
+     "link": "EL: K9LOT-1",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 133,
+   "name": "EN52net Weekly 6 meter net",
+   "sponsor": "EN52net",
+   "location": "",
+   "type": "General",
+   "audio": "",
+   "info": "https://groups.io/g/EN52net",
+   "checked": "",
+   "schedule": "Wednesday",
+   "time": "7:45PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 1185,
+   "freqs": [
+    {
+     "freq": "50.180",
+     "offset": "",
+     "pl": "USB",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 134,
+   "name": "CFMC 220 Roundtable Net",
+   "sponsor": "CFMC",
+   "location": "Chicago, IL",
+   "type": "Roundtable",
+   "audio": "",
+   "info": "http://www.chicagofmclub.org/ There is no net on the 4th Wednesday of the Month (CFMC Club Meeting)",
+   "checked": "10/14/26",
+   "schedule": "Wednesday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "224.100",
+     "offset": "-",
+     "pl": "110.9",
+     "link": "AS: 555490",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 135,
+   "name": "Astro Net",
+   "sponsor": "",
+   "location": "Lake Co. In",
+   "type": "Astronomy",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "2nd & 4th Wednesday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     3
+    ],
+    "nth": [
+     2,
+     4
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "147.045",
+     "offset": "+",
+     "pl": "131.8",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 136,
+   "name": "144.240 NET",
+   "sponsor": "SWOT",
+   "location": "Central WI",
+   "type": "SSB",
+   "audio": "",
+   "info": "https://www.swotrc.net/",
+   "checked": "",
+   "schedule": "Wednesday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "144.240",
+     "offset": "",
+     "pl": "SSB",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 137,
+   "name": "Jefferson County ARES/RACES Net",
+   "sponsor": "TCARC / W9MQB",
+   "location": "Jefferson Co. WI",
+   "type": "ARES / RACES",
+   "audio": "",
+   "info": "https://www.w9mqb.org/",
+   "checked": "",
+   "schedule": "Wednesday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "145.490",
+     "offset": "-",
+     "pl": "123.0",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 138,
+   "name": "Porter Co. Ares/Skywarn net",
+   "sponsor": "PCARC",
+   "location": "Valparaiso, IN",
+   "type": "EMA",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Wednesday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "146.775",
+     "offset": "-",
+     "pl": "131.8",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 139,
+   "name": "49er Net",
+   "sponsor": "Tri-town",
+   "location": "Homewood, IL",
+   "type": "General",
+   "audio": "Newsline",
+   "info": "http://www.w9vt.org",
+   "checked": "",
+   "schedule": "Wednesday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "146.805",
+     "offset": "-",
+     "pl": "107.2",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 140,
+   "name": "Elmer Net",
+   "sponsor": "MRC",
+   "location": "Milwaukee, WI",
+   "type": "Info",
+   "audio": "",
+   "info": "https://wi9mrc.org/",
+   "checked": "7/27/25",
+   "schedule": "Wednesday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "146.910",
+     "offset": "-",
+     "pl": "127.3",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 141,
+   "name": "LCARC Info Net",
+   "sponsor": "LCARC",
+   "location": "Merrillville, IN",
+   "type": "Info",
+   "audio": "",
+   "info": "http://www.w9lj.org",
+   "checked": "",
+   "schedule": "Wednesday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "147.000",
+     "offset": "+",
+     "pl": "131.8",
+     "link": "",
+     "label": ""
+    },
+    {
+     "freq": "442.075",
+     "offset": "+",
+     "pl": "131.8",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 142,
+   "name": "AREA Net",
+   "sponsor": "A.R.E.A.",
+   "location": "Markham, IL",
+   "type": "Club",
+   "audio": "",
+   "info": "Echolink is on WB9RFQ repeater, unknown reason. http://www.w9ypc.org",
+   "checked": "",
+   "schedule": "Wednesday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "147.135",
+     "offset": "+",
+     "pl": "107.2",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 143,
+   "name": "Kendall County ARES",
+   "sponsor": "ARES",
+   "location": "Yorkville, Illinois",
+   "type": "EMA",
+   "audio": "",
+   "info": "Exception of the fourth Wednesday (meeting night). http://kendallilares.home.comcast.net/~kendallilares/",
+   "checked": "",
+   "schedule": "Wednesday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "147.375",
+     "offset": "+",
+     "pl": "103.5",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 144,
+   "name": "Stephenson County ARES Swap Net",
+   "sponsor": "SCRA",
+   "location": "Stephenson Co.",
+   "type": "Swap",
+   "audio": "",
+   "info": "",
+   "checked": "2/3/26",
+   "schedule": "Wednesday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "147.390",
+     "offset": "+",
+     "pl": "114.8",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 145,
+   "name": "PIMRC Club Net",
+   "sponsor": "W9BUZ",
+   "location": "Port of Indiana",
+   "type": "Club",
+   "audio": "",
+   "info": "http://w9buz.org/",
+   "checked": "",
+   "schedule": "Wednesday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "440.950",
+     "offset": "",
+     "pl": "Smplx",
+     "link": "EL: 434544",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 146,
+   "name": "York Radio Club 70cm Net",
+   "sponsor": "YRC",
+   "location": "Downers Grove, IL",
+   "type": "Club",
+   "audio": "",
+   "info": "http://yorkradioclub.com/",
+   "checked": "6/22/26",
+   "schedule": "Wednesday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "442.875",
+     "offset": "+",
+     "pl": "114.8",
+     "link": "EL: W9YRC-R",
+     "label": ""
+    },
+    {
+     "freq": "147.360",
+     "offset": "+",
+     "pl": "136.5",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 147,
+   "name": "2M AM Enthusiasts",
+   "sponsor": "W9DUP",
+   "location": "DuPage Co, IL",
+   "type": "AM",
+   "audio": "",
+   "info": "http://www.w9dup.org/",
+   "checked": "",
+   "schedule": "Wednesday",
+   "time": "8:30PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 1230,
+   "freqs": [
+    {
+     "freq": "144.144",
+     "offset": "Smplx",
+     "pl": "AM",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 148,
+   "name": "NORA net",
+   "sponsor": "NORA",
+   "location": "Hawthorne Woods, IL",
+   "type": "",
+   "audio": "",
+   "info": "http://norarepeater.weebly.com/",
+   "checked": "",
+   "schedule": "Wednesday",
+   "time": "8:30PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 1230,
+   "freqs": [
+    {
+     "freq": "147.090",
+     "offset": "+",
+     "pl": "107.2",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 149,
+   "name": "BARS Wed Night 220 Round-table Rage-chew net",
+   "sponsor": "Bars",
+   "location": "Bolingbrook, IL",
+   "type": "General",
+   "audio": "",
+   "info": "http://k9bar.org/",
+   "checked": "",
+   "schedule": "Wednesday",
+   "time": "8:30PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 1230,
+   "freqs": [
+    {
+     "freq": "224.540",
+     "offset": "-",
+     "pl": "110.9",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 150,
+   "name": "Cook Co. ARES Net",
+   "sponsor": "SARA",
+   "location": "Chicago, IL",
+   "type": "EMA",
+   "audio": "",
+   "info": "https://sararepeater.com/",
+   "checked": "",
+   "schedule": "4th Wednesday",
+   "time": "9:00PM",
+   "rule": {
+    "days": [
+     3
+    ],
+    "nth": [
+     4
+    ]
+   },
+   "start": 1260,
+   "freqs": [
+    {
+     "freq": "146.880",
+     "offset": "-",
+     "pl": "107.2",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 151,
+   "name": "Hobby Corner",
+   "sponsor": "MAC",
+   "location": "Niles, IL",
+   "type": "Hobbies",
+   "audio": "",
+   "info": "http://www.metroarc.org/",
+   "checked": "",
+   "schedule": "Wednesday",
+   "time": "9:00PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 1260,
+   "freqs": [
+    {
+     "freq": "147.315",
+     "offset": "+",
+     "pl": "107.2",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 152,
+   "name": "Melrose Park EMA ARES Net (MPPS)",
+   "sponsor": "MP EMA",
+   "location": "Melrose Park, IL",
+   "type": "EMA",
+   "audio": "",
+   "info": "http://www.mpdes.org",
+   "checked": "",
+   "schedule": "Wednesday",
+   "time": "9:00PM",
+   "rule": {
+    "days": [
+     3
+    ]
+   },
+   "start": 1260,
+   "freqs": [
+    {
+     "freq": "147.360",
+     "offset": "+",
+     "pl": "136.5",
+     "link": "",
+     "label": ""
+    },
+    {
+     "freq": "443.875",
+     "offset": "+",
+     "pl": "114.8",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 153,
+   "name": "1600 hrs Health and Wellness Net",
+   "sponsor": "GCARC",
+   "location": "Grundy Co.",
+   "type": "Club",
+   "audio": "",
+   "info": "https://www.grundyarc.org/",
+   "checked": "8/21/26",
+   "schedule": "Thursday",
+   "time": "4:00PM",
+   "rule": {
+    "days": [
+     4
+    ]
+   },
+   "start": 960,
+   "freqs": [
+    {
+     "freq": "147.270",
+     "offset": "+",
+     "pl": "107.2",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 154,
+   "name": "Q5 2-Meter SSB Net",
+   "sponsor": "SWOT",
+   "location": "Chicago, IL",
+   "type": "SSB",
+   "audio": "",
+   "info": "https://www.swotrc.net",
+   "checked": "",
+   "schedule": "Thursday",
+   "time": "6:30PM",
+   "rule": {
+    "days": [
+     4
+    ]
+   },
+   "start": 1110,
+   "freqs": [
+    {
+     "freq": "144.220",
+     "offset": "",
+     "pl": "USB",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 155,
+   "name": "Severe Weather",
+   "sponsor": "DARC",
+   "location": "Downers Grove, IL",
+   "type": "WX *",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "1st Thurs (Oct to Feb) @ 7:00PM",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     4
+    ],
+    "nth": [
+     1
+    ],
+    "months": [
+     10,
+     11,
+     12,
+     1,
+     2
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "145.430",
+     "offset": "-",
+     "pl": "107.2",
+     "link": "EL: W9DUP-R",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 156,
+   "name": "CSRA 15 meter HF Net",
+   "sponsor": "CSRA",
+   "location": "Mix",
+   "type": "HF",
+   "audio": "",
+   "info": "http://www.scottchilders.com/csra/csrainfo/",
+   "checked": "",
+   "schedule": "Thursday",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     4
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "21.331",
+     "offset": "",
+     "pl": "USB",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 157,
+   "name": "2 METER SIDEBAND NET",
+   "sponsor": "K9CCL",
+   "location": "Chicago, IL",
+   "type": "SSB",
+   "audio": "",
+   "info": "https://sites.google.com/site/k9cclradio/",
+   "checked": "",
+   "schedule": "Thursday",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     4
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "144.220",
+     "offset": "",
+     "pl": "USB",
+     "link": "EL: K9CCL-L",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 158,
+   "name": "NORTHERN ILLINOIS Emergency Communications NET",
+   "sponsor": "K9IIK",
+   "location": "Schaumburg, IL",
+   "type": "EmComm",
+   "audio": "",
+   "info": "",
+   "checked": "2/4/26",
+   "schedule": "Thursday",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     4
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "145.230",
+     "offset": "+",
+     "pl": "107.2",
+     "link": "AL: 27833 EL: K9IIK-R",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 159,
+   "name": "Simplex Net - Beloit, WI",
+   "sponsor": "",
+   "location": "Beloit, WI",
+   "type": "",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Thursday",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     4
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "146.4",
+     "offset": "",
+     "pl": "",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 160,
+   "name": "WCARS Thursday Night Net",
+   "sponsor": "WCARS",
+   "location": "Chicago, IL",
+   "type": "General",
+   "audio": "",
+   "info": "https://wcars.radio/",
+   "checked": "",
+   "schedule": "Thursday",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     4
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "146.880",
+     "offset": "-",
+     "pl": "107.2",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 161,
+   "name": "DeKalb County ARES Net",
+   "sponsor": "KARC",
+   "location": "DeKalb Co, IL",
+   "type": "EMA",
+   "audio": "Newsline",
+   "info": "http://www.karc-club.org",
+   "checked": "",
+   "schedule": "Thursday",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     4
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "146.730",
+     "offset": "-",
+     "pl": "100.0",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 162,
+   "name": "Fusion (Digital) Net",
+   "sponsor": "RCRA",
+   "location": "Clinton, WI",
+   "type": "Fusion",
+   "audio": "",
+   "info": "https://rockhamradio.com/",
+   "checked": "",
+   "schedule": "4th Thursday",
+   "time": "7:30PM",
+   "rule": {
+    "days": [
+     4
+    ],
+    "nth": [
+     4
+    ]
+   },
+   "start": 1170,
+   "freqs": [
+    {
+     "freq": "146.715",
+     "offset": "-",
+     "pl": "123.0",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 163,
+   "name": "Deep Dish Digital Net (Local 2)",
+   "sponsor": "CLCC",
+   "location": "Elburn, IL",
+   "type": "DMR",
+   "audio": "",
+   "info": "Over 30 repeaters that have this net find more at https://chicagoland-cc.net/",
+   "checked": "",
+   "schedule": "Thursday",
+   "time": "7:30PM",
+   "rule": {
+    "days": [
+     4
+    ]
+   },
+   "start": 1170,
+   "freqs": [
+    {
+     "freq": "443.64375",
+     "offset": "+",
+     "pl": "TS 2 CC 6",
+     "link": "DMR:3166",
+     "label": ""
+    },
+    {
+     "freq": "443.225",
+     "offset": "+",
+     "pl": "TS 2 CC 2",
+     "link": "",
+     "label": ""
+    },
+    {
+     "freq": "443.06875",
+     "offset": "+",
+     "pl": "TS 2 CC 0",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 164,
+   "name": "YL Net",
+   "sponsor": "SMCC",
+   "location": "Hinsdale, IL",
+   "type": "General",
+   "audio": "",
+   "info": "https://www.k9ona.com/",
+   "checked": "3/4/26",
+   "schedule": "Thursday",
+   "time": "7:30PM",
+   "rule": {
+    "days": [
+     4
+    ]
+   },
+   "start": 1170,
+   "freqs": [
+    {
+     "freq": "146.97",
+     "offset": "-",
+     "pl": "107.2",
+     "link": "",
+     "label": ""
+    },
+    {
+     "freq": "224.92",
+     "offset": "-",
+     "pl": "110.9",
+     "link": "",
+     "label": ""
+    },
+    {
+     "freq": "443.30",
+     "offset": "+",
+     "pl": "114.8",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 165,
+   "name": "BARS Weekly Information & Traffic Net",
+   "sponsor": "BARS",
+   "location": "Bolingbrook, IL",
+   "type": "Info",
+   "audio": "",
+   "info": "http://k9bar.org/",
+   "checked": "6/25/25",
+   "schedule": "Thursday",
+   "time": "7:30PM",
+   "rule": {
+    "days": [
+     4
+    ]
+   },
+   "start": 1170,
+   "freqs": [
+    {
+     "freq": "147.330",
+     "offset": "+",
+     "pl": "107.2",
+     "link": "EL: K9BAR-R",
+     "label": ""
+    },
+    {
+     "freq": "443.525",
+     "offset": "+",
+     "pl": "114.8",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 166,
+   "name": "SARC Net",
+   "sponsor": "SARC",
+   "location": "Schaumburg, IL",
+   "type": "Info",
+   "audio": "ARRL News",
+   "info": "http://www.n9rjv.org/",
+   "checked": "",
+   "schedule": "1st, 2nd, 4th Thursday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     4
+    ],
+    "nth": [
+     1,
+     2,
+     4
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "145.230",
+     "offset": "-",
+     "pl": "107.2",
+     "link": "EL: K9IIK-R AS:27833",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 167,
+   "name": "10 Meter Net",
+   "sponsor": "Tri-town",
+   "location": "Will/Cook Co, IL",
+   "type": "General",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Thursday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     4
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "28.490",
+     "offset": "",
+     "pl": "",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 168,
+   "name": "Aranci Club Net",
+   "sponsor": "KI9U",
+   "location": "Morocco, IN",
+   "type": "Club",
+   "audio": "",
+   "info": "",
+   "checked": "7/28/25",
+   "schedule": "Thursday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     4
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "145.330",
+     "offset": "-",
+     "pl": "131.8",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 169,
+   "name": "Rockford Area Ragchewers Net",
+   "sponsor": "",
+   "location": "Rockford Area",
+   "type": "General",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Thursday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     4
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "146.610",
+     "offset": "-",
+     "pl": "114.8",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 170,
+   "name": "Info",
+   "sponsor": "N9IAA",
+   "location": "Valparaiso, In",
+   "type": "Info",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Thursday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     4
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "146.685",
+     "offset": "-",
+     "pl": "173.8",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 171,
+   "name": "Trivia Thursday",
+   "sponsor": "MRC",
+   "location": "Milwaukee, WI",
+   "type": "Info",
+   "audio": "",
+   "info": "https://wi9mrc.org/",
+   "checked": "7/27/25",
+   "schedule": "Thursday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     4
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "146.910",
+     "offset": "-",
+     "pl": "127.3",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 172,
+   "name": "Madison Area Repeater Assn Net",
+   "sponsor": "",
+   "location": "Madison, WI",
+   "type": "",
+   "audio": "",
+   "info": "",
+   "checked": "2/3/26",
+   "schedule": "Thursday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     4
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "147.15",
+     "offset": "+",
+     "pl": "123.0",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 173,
+   "name": "Stephenson County SATERN Net",
+   "sponsor": "",
+   "location": "Freeport, IL",
+   "type": "",
+   "audio": "",
+   "info": "",
+   "checked": "2/3/26",
+   "schedule": "Thursday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     4
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "147.39",
+     "offset": "+",
+     "pl": "114.8",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 174,
+   "name": "Chicago C.E.R.T Group Net",
+   "sponsor": "C.E.R.T",
+   "location": "Chicago, IL",
+   "type": "EMA",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Thursday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     4
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "224.520",
+     "offset": "-",
+     "pl": "110.9",
+     "link": "AS: 458800 EL: 218858",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 175,
+   "name": "Rock County Round Table",
+   "sponsor": "RCRA",
+   "location": "Janesville, Wi",
+   "type": "Info",
+   "audio": "",
+   "info": "https://www.rockhamradio.com/",
+   "checked": "",
+   "schedule": "Thursday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     4
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "440.950",
+     "offset": "+",
+     "pl": "123.0",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 176,
+   "name": "Thursday Night Social Net",
+   "sponsor": "K9IQP",
+   "location": "Lake Co, IL",
+   "type": "General",
+   "audio": "",
+   "info": "races.org",
+   "checked": "",
+   "schedule": "Thursday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     4
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "442.525",
+     "offset": "+",
+     "pl": "114.8",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 177,
+   "name": "NSRC Net",
+   "sponsor": "NSRC",
+   "location": "NS. Chicago, IL",
+   "type": "General",
+   "audio": "Newsline",
+   "info": "http://www.ns9rc.org/",
+   "checked": "6/25/25",
+   "schedule": "Thursday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     4
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "442.725",
+     "offset": "+",
+     "pl": "114.8",
+     "link": "IR: 4206",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 178,
+   "name": "CFMC Thursday Tech Net",
+   "sponsor": "CFMC",
+   "location": "Chicago, IL",
+   "type": "Tech",
+   "audio": "",
+   "info": "http://chicagofmclub.org/ For Hams helping Hams with tech issues, knowledge and experience, Operators with tech issues can call in and get help.",
+   "checked": "10/14/26",
+   "schedule": "Thursday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     4
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "146.760",
+     "offset": "-",
+     "pl": "107.2",
+     "link": "EL: KD9YDD-R AS: 555492",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 179,
+   "name": "Astronomy Net",
+   "sponsor": "DARC",
+   "location": "Downers Grove, IL",
+   "type": "Astronomy",
+   "audio": "",
+   "info": "http://www.swaog.com/",
+   "checked": "6/25/25",
+   "schedule": "Thursday",
+   "time": "8:30PM",
+   "rule": {
+    "days": [
+     4
+    ]
+   },
+   "start": 1230,
+   "freqs": [
+    {
+     "freq": "145.430",
+     "offset": "-",
+     "pl": "107.2",
+     "link": "EL W9DUP-R",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 180,
+   "name": "BARS SKYWARN TRAINING NET",
+   "sponsor": "BARS",
+   "location": "Bolingbrook, IL",
+   "type": "WX *",
+   "audio": "",
+   "info": "March thru September after Info Net - http://k9bar.org/",
+   "checked": "6/25/25",
+   "schedule": "Thursday",
+   "time": "8:30PM",
+   "rule": {
+    "days": [
+     4
+    ]
+   },
+   "start": 1230,
+   "freqs": [
+    {
+     "freq": "147.330",
+     "offset": "+",
+     "pl": "107.2",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 181,
+   "name": "AmRRON Net",
+   "sponsor": "AMRRON",
+   "location": "Lake Co, McHenery Co/ Kenosha & Racine Co",
+   "type": "SHTF",
+   "audio": "",
+   "info": "https://amrron.com/",
+   "checked": "",
+   "schedule": "Thursday",
+   "time": "9:00PM",
+   "rule": {
+    "days": [
+     4
+    ]
+   },
+   "start": 1260,
+   "freqs": [
+    {
+     "freq": "145.410",
+     "offset": "-",
+     "pl": "114.8",
+     "link": "",
+     "label": ""
+    },
+    {
+     "freq": "146.460",
+     "offset": "",
+     "pl": "",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 182,
+   "name": "QCWA Net",
+   "sponsor": "QCWA / CFAR",
+   "location": "Chicago, IL",
+   "type": "Club",
+   "audio": "",
+   "info": "http://www.qcwa.org/",
+   "checked": "",
+   "schedule": "1st Thursday",
+   "time": "9:30PM",
+   "rule": {
+    "days": [
+     4
+    ],
+    "nth": [
+     1
+    ]
+   },
+   "start": 1290,
+   "freqs": [
+    {
+     "freq": "147.150",
+     "offset": "+",
+     "pl": "107.2",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 183,
+   "name": "The Nameless Net",
+   "sponsor": "220 Guys RC",
+   "location": "Chicago, IL",
+   "type": "Roundtable",
+   "audio": "",
+   "info": "https://www.wm9w.org/",
+   "checked": "",
+   "schedule": "Thursday",
+   "time": "9:30PM",
+   "rule": {
+    "days": [
+     4
+    ]
+   },
+   "start": 1290,
+   "freqs": [
+    {
+     "freq": "224.520",
+     "offset": "-",
+     "pl": "110.9",
+     "link": "AS: 458800 EL: 218858",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 184,
+   "name": "40 Meter CodeCATS Net",
+   "sponsor": "CSRA",
+   "location": "Chicago, IL",
+   "type": "CW",
+   "audio": "",
+   "info": "http://www.csraham.com",
+   "checked": "",
+   "schedule": "Friday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     5
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "7.103",
+     "offset": "",
+     "pl": "CW",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 185,
+   "name": "MRAC Friday Night 10 Meter Net",
+   "sponsor": "MRAC",
+   "location": "Milwaukee, WI",
+   "type": "SSB",
+   "audio": "",
+   "info": "http://www.w9rh.org",
+   "checked": "",
+   "schedule": "Friday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     5
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "28.490",
+     "offset": "",
+     "pl": "SSB",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 186,
+   "name": "Friday Night Fun Net With Jimmy Dorsey",
+   "sponsor": "RARA",
+   "location": "Rockford Area",
+   "type": "General",
+   "audio": "",
+   "info": "We now have a 'Fun Net Hotline' you can call to check-in on the net (or just to say hello to your favorite NCS). It is: 815-232-FNFN (or 815-232-3636). Call from anywhere in the world to add-up the numbers for the net!",
+   "checked": "2/3/26",
+   "schedule": "Friday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     5
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "146.610",
+     "offset": "-",
+     "pl": "114.8",
+     "link": "",
+     "label": ""
+    },
+    {
+     "freq": "147.195",
+     "offset": "+",
+     "pl": "114.8",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 187,
+   "name": "Pink Hamsters Young Ladys Net",
+   "sponsor": "MRC",
+   "location": "Milwaukee, WI",
+   "type": "Info",
+   "audio": "",
+   "info": "https://wi9mrc.org/",
+   "checked": "7/27/25",
+   "schedule": "Friday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     5
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "146.910",
+     "offset": "-",
+     "pl": "127.3",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 188,
+   "name": "BARS SSTV Net",
+   "sponsor": "BARS",
+   "location": "Bolingbrook, IL",
+   "type": "SSTV",
+   "audio": "",
+   "info": "http://k9bar.org/",
+   "checked": "",
+   "schedule": "Friday",
+   "time": "8:30PM",
+   "rule": {
+    "days": [
+     5
+    ]
+   },
+   "start": 1230,
+   "freqs": [
+    {
+     "freq": "147.330",
+     "offset": "+",
+     "pl": "107.2",
+     "link": "",
+     "label": ""
+    },
+    {
+     "freq": "224.540",
+     "offset": "-",
+     "pl": "110.9",
+     "link": "",
+     "label": ""
+    },
+    {
+     "freq": "443.525",
+     "offset": "+",
+     "pl": "114.8",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 189,
+   "name": "McHenry 10-10 Net",
+   "sponsor": "NT9E",
+   "location": "McHenry Co",
+   "type": "Contact",
+   "audio": "",
+   "info": "",
+   "checked": "",
+   "schedule": "Friday",
+   "time": "9:00PM",
+   "rule": {
+    "days": [
+     5
+    ]
+   },
+   "start": 1260,
+   "freqs": [
+    {
+     "freq": "28.415",
+     "offset": "",
+     "pl": "SSB",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 190,
+   "name": "MRAC Friday Night 2 meter net",
+   "sponsor": "MRAC",
+   "location": "Milwaukee, WI",
+   "type": "",
+   "audio": "",
+   "info": "http://www.w9rh.org",
+   "checked": "",
+   "schedule": "Friday",
+   "time": "9:00PM",
+   "rule": {
+    "days": [
+     5
+    ]
+   },
+   "start": 1260,
+   "freqs": [
+    {
+     "freq": "145.390",
+     "offset": "-",
+     "pl": "127.3",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 191,
+   "name": "RTTY AUTOSTART Net",
+   "sponsor": "",
+   "location": "Dupage Co., IL",
+   "type": "",
+   "audio": "",
+   "info": "145.03 MHz FM AFSK modulation Mark tone of 2125 Hz -- 170 Hz shift for space tone -- 5 level, 45 Baudot / 60 wpm code",
+   "checked": "",
+   "schedule": "?",
+   "time": "",
+   "rule": null,
+   "start": null,
+   "freqs": [
+    {
+     "freq": "145.030",
+     "offset": "",
+     "pl": "",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 192,
+   "name": "Day After Christmas Net",
+   "sponsor": "KC9UNS / KA9QJG",
+   "location": "Lake Co. IN",
+   "type": "Event",
+   "audio": "",
+   "info": "This net is held yearly in memory of Paul KC9UVT",
+   "checked": "",
+   "schedule": "Dec 26",
+   "time": "8:00PM",
+   "rule": {
+    "date": [
+     12,
+     26
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "147.045",
+     "offset": "+",
+     "pl": "131.8",
+     "link": "",
+     "label": ""
+    }
+   ]
+  }
+ ]
+}

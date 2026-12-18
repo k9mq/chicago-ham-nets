@@ -1,0 +1,17 @@
+# Chicago Ham Nets dashboard
+
+Live dashboard of which Chicago-area amateur radio nets are on the air now and which are coming up later today.
+Data comes from the [Chicago Area Net Directory](http://tinyurl.com/chicago-ham-nets) Google Sheet.
+
+- `scripts/update-nets.mjs` downloads the sheet as CSV and writes `public/nets.json` (`node scripts/update-nets.mjs`, no dependencies).
+- `.github/workflows/update-nets.yml` runs that at midnight Chicago time every day and commits the result; Cloudflare Pages redeploys on each push.
+- `public/index.html` is the whole front end (static; computes "now" in the America/Chicago timezone in the browser).
+
+## Cloudflare Pages settings
+
+Framework preset: None · Build command: *(empty)* · Build output directory: `public`
+
+## Notes
+
+The sheet has no net durations, so a net counts as "on the air" for 60 minutes (`DURATION` in `index.html`).
+Schedules like "2nd & 4th Wednesday" and "1st Thurs (Oct to Feb)" are parsed; anything unparseable is listed in the script's log output and omitted from the dashboard.
