@@ -1,7 +1,7 @@
 {
  "source": "https://docs.google.com/spreadsheets/d/1YdopCuQOizD7iSrC_PO3Tnn62rknWkQM_FJ0ASDg1V8/edit",
  "sheetUpdated": "Nov 4, 2026",
- "fetchedOn": "2026-12-18",
+ "fetchedOn": "2026-12-19",
  "nets": [
   {
    "id": 0,
@@ -992,6 +992,38 @@
   {
    "id": 31,
    "service": "repeater",
+   "name": "WCRA Radio Nets",
+   "sponsor": "WCRA",
+   "location": "Wheaton, IL",
+   "type": "Club",
+   "audio": "",
+   "info": "http://www.w9ccu.org/",
+   "checked": "11/15/25",
+   "schedule": "1st &3rd Sunday",
+   "time": "8:00PM",
+   "rule": {
+    "days": [
+     0
+    ],
+    "nth": [
+     1,
+     3
+    ]
+   },
+   "start": 1200,
+   "freqs": [
+    {
+     "freq": "145.310",
+     "offset": "-",
+     "pl": "107.2",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "service": "repeater",
    "name": "Blistered Pinky Net",
    "sponsor": "",
    "location": "Lake Co. IN",
@@ -1023,7 +1055,7 @@
    ]
   },
   {
-   "id": 32,
+   "id": 33,
    "service": "repeater",
    "name": "ILYH Youth Net",
    "sponsor": "ILYH",
@@ -1072,7 +1104,7 @@
    ]
   },
   {
-   "id": 33,
+   "id": 34,
    "service": "repeater",
    "name": "The 220 Mhz. Guys, PRESERVATION NET",
    "sponsor": "220 Guys RC",
@@ -1100,7 +1132,7 @@
    ]
   },
   {
-   "id": 34,
+   "id": 35,
    "service": "repeater",
    "name": "Porter Co. ARC Lunch Time Net",
    "sponsor": "PCARC",
@@ -1128,7 +1160,7 @@
    ]
   },
   {
-   "id": 35,
+   "id": 36,
    "service": "repeater",
    "name": "The 220 MHz Guys \"On 220 at 220\" net",
    "sponsor": "220 Guys RC",
@@ -1156,7 +1188,7 @@
    ]
   },
   {
-   "id": 36,
+   "id": 37,
    "service": "repeater",
    "name": "ILLINOIS ARES NET (Primary)",
    "sponsor": "",
@@ -1184,7 +1216,7 @@
    ]
   },
   {
-   "id": 37,
+   "id": 38,
    "service": "repeater",
    "name": "ILLINOIS ARES NET (Alternate)",
    "sponsor": "",
@@ -1212,7 +1244,7 @@
    ]
   },
   {
-   "id": 38,
+   "id": 39,
    "service": "repeater",
    "name": "Will County ARES Net",
    "sponsor": "WC ARES",
@@ -1240,7 +1272,7 @@
    ]
   },
   {
-   "id": 39,
+   "id": 40,
    "service": "repeater",
    "name": "CFMC YL and Young Hams Net",
    "sponsor": "CFMC",
@@ -1268,7 +1300,7 @@
    ]
   },
   {
-   "id": 40,
+   "id": 41,
    "service": "repeater",
    "name": "INARES District 1 Digital Training and Information Net",
    "sponsor": "ARES",
@@ -1296,7 +1328,7 @@
    ]
   },
   {
-   "id": 41,
+   "id": 42,
    "service": "repeater",
    "name": "American Foreign Service Net",
    "sponsor": "DoSRC",
@@ -1324,7 +1356,7 @@
    ]
   },
   {
-   "id": 42,
+   "id": 43,
    "service": "repeater",
    "name": "Monroe, WI Net",
    "sponsor": "",
@@ -1352,7 +1384,7 @@
    ]
   },
   {
-   "id": 43,
+   "id": 44,
    "service": "repeater",
    "name": "Green County ARES net",
    "sponsor": "",
@@ -1380,7 +1412,7 @@
    ]
   },
   {
-   "id": 44,
+   "id": 45,
    "service": "repeater",
    "name": "STARS General Check In Net",
    "sponsor": "STARS",
@@ -1408,7 +1440,7 @@
    ]
   },
   {
-   "id": 45,
+   "id": 46,
    "service": "repeater",
    "name": "All Operators Net",
    "sponsor": "FRRL",
@@ -1436,7 +1468,7 @@
    ]
   },
   {
-   "id": 46,
+   "id": 47,
    "service": "repeater",
    "name": "Boone County Big Thunder net",
    "sponsor": "",
@@ -1464,7 +1496,7 @@
    ]
   },
   {
-   "id": 47,
+   "id": 48,
    "service": "repeater",
    "name": "Chicago Sunday Night Net",
    "sponsor": "",
@@ -1492,7 +1524,7 @@
    ]
   },
   {
-   "id": 48,
+   "id": 49,
    "service": "repeater",
    "name": "K9NBC Tech and Info net",
    "sponsor": "PARC",
@@ -1520,7 +1552,7 @@
    ]
   },
   {
-   "id": 49,
+   "id": 50,
    "service": "repeater",
    "name": "Green County ARES RACES Ragchew Net",
    "sponsor": "",
@@ -1548,7 +1580,7 @@
    ]
   },
   {
-   "id": 50,
+   "id": 51,
    "service": "repeater",
    "name": "Hamfesters 10 Meter Net",
    "sponsor": "Hamfesters",
@@ -1570,34 +1602,6 @@
      "freq": "28.410",
      "offset": "",
      "pl": "USB",
-     "link": "",
-     "label": ""
-    }
-   ]
-  },
-  {
-   "id": 51,
-   "service": "repeater",
-   "name": "WCRA Radio Nets",
-   "sponsor": "WCRA",
-   "location": "Wheaton, IL",
-   "type": "Club",
-   "audio": "",
-   "info": "http://www.w9ccu.org/",
-   "checked": "11/15/25",
-   "schedule": "Sunday",
-   "time": "8:00PM",
-   "rule": {
-    "days": [
-     0
-    ]
-   },
-   "start": 1200,
-   "freqs": [
-    {
-     "freq": "145.310",
-     "offset": "-",
-     "pl": "107.2",
      "link": "",
      "label": ""
     }
@@ -2834,6 +2838,38 @@
   {
    "id": 95,
    "service": "repeater",
+   "name": "WCRA Weather Net",
+   "sponsor": "WCRA",
+   "location": "Wheaton, IL",
+   "type": "EMA/WX *",
+   "audio": "",
+   "info": "http://www.w9ccu.org/",
+   "checked": "",
+   "schedule": "2nd & 4th Tuesday",
+   "time": "7:00PM",
+   "rule": {
+    "days": [
+     2
+    ],
+    "nth": [
+     2,
+     4
+    ]
+   },
+   "start": 1140,
+   "freqs": [
+    {
+     "freq": "444.475",
+     "offset": "+",
+     "pl": "114.8",
+     "link": "",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "service": "repeater",
    "name": "The 28.310 Rag Chew Net",
    "sponsor": "LPCARC",
    "location": "LaPorte Co, IN",
@@ -2860,7 +2896,7 @@
    ]
   },
   {
-   "id": 96,
+   "id": 97,
    "service": "repeater",
    "name": "RARA Tuesday Night Net; CW Lesson",
    "sponsor": "RARA",
@@ -2888,7 +2924,7 @@
    ]
   },
   {
-   "id": 97,
+   "id": 98,
    "service": "repeater",
    "name": "Indiana ARES District 1 Net",
    "sponsor": "",
@@ -2916,7 +2952,7 @@
    ]
   },
   {
-   "id": 98,
+   "id": 99,
    "service": "repeater",
    "name": "Attic Net",
    "sponsor": "N9JBW / K9CCL",
@@ -2944,7 +2980,7 @@
    ]
   },
   {
-   "id": 99,
+   "id": 100,
    "service": "repeater",
    "name": "East Coast IRLP Tech Net",
    "sponsor": "W9MOT",
@@ -2972,7 +3008,7 @@
    ]
   },
   {
-   "id": 100,
+   "id": 101,
    "service": "repeater",
    "name": "WCARS Tuesday Tech Net",
    "sponsor": "WCARS",
@@ -3000,7 +3036,7 @@
    ]
   },
   {
-   "id": 101,
+   "id": 102,
    "service": "repeater",
    "name": "SARC Tech Net",
    "sponsor": "SARC",
@@ -3035,7 +3071,7 @@
    ]
   },
   {
-   "id": 102,
+   "id": 103,
    "service": "repeater",
    "name": "Rock County Public Service net",
    "sponsor": "RCRA",
@@ -3063,7 +3099,7 @@
    ]
   },
   {
-   "id": 103,
+   "id": 104,
    "service": "repeater",
    "name": "FRRL Tuesday Night 2 Meter Net",
    "sponsor": "FRRL",
@@ -3091,7 +3127,7 @@
    ]
   },
   {
-   "id": 104,
+   "id": 105,
    "service": "repeater",
    "name": "En52net 2 meter SSB net",
    "sponsor": "En52net",
@@ -3119,7 +3155,7 @@
    ]
   },
   {
-   "id": 105,
+   "id": 106,
    "service": "repeater",
    "name": "DuPage Co. Emcomm Net",
    "sponsor": "DARC",
@@ -3128,7 +3164,7 @@
    "audio": "",
    "info": "http://www.dupageares.org/",
    "checked": "",
-   "schedule": "First & Third Tuesday",
+   "schedule": "1st & 3rd Tuesday",
    "time": "8:00PM",
    "rule": {
     "days": [
@@ -3151,7 +3187,7 @@
    ]
   },
   {
-   "id": 106,
+   "id": 107,
    "service": "repeater",
    "name": "CFMC Weekly Info Net",
    "sponsor": "CFMC",
@@ -3179,7 +3215,7 @@
    ]
   },
   {
-   "id": 107,
+   "id": 108,
    "service": "repeater",
    "name": "Six Meter Club of Chicago 6M Roundtable",
    "sponsor": "SMCC",
@@ -3207,7 +3243,7 @@
    ]
   },
   {
-   "id": 108,
+   "id": 109,
    "service": "repeater",
    "name": "Tuesday Night Tech Net",
    "sponsor": "",
@@ -3235,7 +3271,7 @@
    ]
   },
   {
-   "id": 109,
+   "id": 110,
    "service": "repeater",
    "name": "Rookie Net",
    "sponsor": "MRAC",
@@ -3257,34 +3293,6 @@
      "freq": "145.39",
      "offset": "-",
      "pl": "127.3",
-     "link": "",
-     "label": ""
-    }
-   ]
-  },
-  {
-   "id": 110,
-   "service": "repeater",
-   "name": "ARES Net",
-   "sponsor": "WCRA",
-   "location": "Wheaton, IL",
-   "type": "EMA/WX *",
-   "audio": "",
-   "info": "http://www.w9ccu.org/",
-   "checked": "",
-   "schedule": "Tuesday",
-   "time": "8:00PM",
-   "rule": {
-    "days": [
-     2
-    ]
-   },
-   "start": 1200,
-   "freqs": [
-    {
-     "freq": "145.390",
-     "offset": "-",
-     "pl": "107.2",
      "link": "",
      "label": ""
     }
