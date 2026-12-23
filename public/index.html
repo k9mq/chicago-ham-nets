@@ -106,8 +106,11 @@ function matches(n){
   return true;
 }
 
+// The sheet's PL column also holds modes (USB, DMR...) and DCS codes, so only call a plain number a PL tone
+const tone=pl=>!pl?'':/^\d+(\.\d+)?$/.test(pl)?`PL ${esc(pl)}`:/^unlisted$/i.test(pl)?'PL unlisted':esc(pl);
+
 function card(n,cls,when){
-  const fr=n.freqs.map(f=>`<li><span class="f">${esc(f.freq)}${/^\d+(\.\d+)?$/.test(f.freq)?' MHz':''}</span> ${esc(f.offset)} ${f.pl?`· PL ${esc(f.pl)}`:''} ${f.label?`<span class="meta">(${esc(f.label)})</span>`:''}${f.link?` <span class="meta">${esc(f.link)}</span>`:''}</li>`).join('');
+  const fr=n.freqs.map(f=>`<li><span class="f">${esc(f.freq)}${/^\d+(\.\d+)?$/.test(f.freq)?' MHz':''}</span> ${esc(f.offset)} ${f.pl?`· ${tone(f.pl)}`:''} ${f.label?`<span class="meta">(${esc(f.label)})</span>`:''}${f.link?` <span class="meta">${esc(f.link)}</span>`:''}</li>`).join('');
   const conn=(n.connect&&n.connect.length)?`<div class="connect">${n.connect.map(esc).join('<br>')}</div>`:'';
   const site=n.info?`<div class="meta">${linkify(n.info)}</div>`:'';
   return `<div class="card"><div class="when">${when}</div><h3>${esc(n.name)}</h3>
@@ -143,11 +146,11 @@ function render(){
   h+=live.length?grid(live,'live',x=>card(x.n,'live',`Started ${fmt(x.start)} · ~${dur(x.left)} left`)):`<p class="empty">No nets match right now.</p>`;
   h+=`<h2>Later today <span class="n">${later.length}</span></h2>`;
   h+=later.length?grid(later,'soon',x=>card(x.n,'soon',`${fmt(x.n.start)} · in ${dur(x.until)}`)):`<p class="empty">Nothing else scheduled for the rest of today.</p>`;
-  if(earlier.length)h+=`<details><summary>Earlier today (${earlier.length})</summary>${grid(earlier,'',x=>card(x.n,'',fmt(x.n.start)))}</details>`;
-  if(tomorrow.length)h+=`<details><summary>Tomorrow (${tomorrow.length})</summary>${tomorrow.map(x=>`<div class="tomorrow"><span>${esc(x.n.name)} <span class="meta">${esc(x.n.location)}${x.n.freqs[0]?' · '+esc(x.n.freqs[0].freq):''}</span></span><span class="when">${fmt(x.n.start)}</span></div>`).join('')}</details>`;
-  const keep=[...document.querySelectorAll('details')].map(d=>d.open);
+  if(earlier.length)h+=`<details id="earlier"><summary>Earlier today (${earlier.length})</summary>${grid(earlier,'',x=>card(x.n,'',fmt(x.n.start)))}</details>`;
+  if(tomorrow.length)h+=`<details id="tomorrow"><summary>Tomorrow (${tomorrow.length})</summary>${tomorrow.map(x=>`<div class="tomorrow"><span>${esc(x.n.name)} <span class="meta">${esc(x.n.location)}${x.n.freqs[0]?' · '+esc(x.n.freqs[0].freq):''}</span></span><span class="when">${fmt(x.n.start)}</span></div>`).join('')}</details>`;
+  const open=[...document.querySelectorAll('details[open]')].map(d=>d.id);
   document.getElementById('app').innerHTML=h;
-  document.querySelectorAll('details').forEach((d,i)=>{if(keep[i])d.open=true});
+  for(const id of open){const d=document.getElementById(id);if(d)d.open=true}
 }
 
 fetch('nets.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
