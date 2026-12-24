@@ -1,8 +1,10 @@
 // Fetches the CAND (Chicago Area Net Directory) Google Sheet as CSV and writes public/nets.json.
-// Usage: node scripts/update-nets.mjs [path/to/local.csv]
+// The XLSX export is read too, because CSV drops the red row fill the sheet uses for "may be a dead net".
+// Usage: node scripts/update-nets.mjs [repeater.csv gmrs.csv voip.csv sheet.xlsx]
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
+import { inflateRawSync } from 'node:zlib';
 
 const SHEET_ID = '1YdopCuQOizD7iSrC_PO3Tnn62rknWkQM_FJ0ASDg1V8';
 const GIDS = { repeater: '0', gmrs: '175816510', voip: '1833350067' };
@@ -24,6 +26,41 @@ function parseCSV(text) {
     } else f += c;
   }
   if (f || row.length) { row.push(f); rows.push(row); }
+  return rows;
+}
+
+// Minimal ZIP reader (XLSX is a ZIP of XML files): name -> text
+function unzip(buf) {
+  const files = {};
+  let end = buf.length - 22;
+  while (end >= 0 && buf.readUInt32LE(end) !== 0x06054b50) end--;
+  if (end < 0) throw new Error('XLSX export is not a ZIP file');
+  let p = buf.readUInt32LE(end + 16);
+  for (let i = buf.readUInt16LE(end + 10); i > 0; i--) {
+    const method = buf.readUInt16LE(p + 10), size = buf.readUInt32LE(p + 20), local = buf.readUInt32LE(p + 42);
+    const nameLen = buf.readUInt16LE(p + 28);
+    const name = buf.toString('utf8', p + 46, p + 46 + nameLen);
+    const start = local + 30 + buf.readUInt16LE(local + 26) + buf.readUInt16LE(local + 28);
+    const data = buf.subarray(start, start + size);
+    files[name] = (method === 8 ? inflateRawSync(data) : data).toString('utf8');
+    p += 46 + nameLen + buf.readUInt16LE(p + 30) + buf.readUInt16LE(p + 32);
+  }
+  return files;
+}
+
+// Row numbers (0-based, same as the CSV rows) of the first worksheet whose day/time/name cells are filled red.
+// The first worksheet is the Repeater Nets tab.
+export function redRows(xlsx) {
+  const files = unzip(xlsx);
+  const styles = files['xl/styles.xml'], sheet = files['xl/worksheets/sheet1.xml'];
+  if (!styles || !sheet) throw new Error('XLSX export is missing the styles or the first worksheet');
+  const redFills = /<fills[^>]*>([\s\S]*?)<\/fills>/.exec(styles)[1]
+    .match(/<fill\b[^>]*?(?:\/>|>[\s\S]*?<\/fill>)/g).map(f => /<fgColor[^>]*rgb="FFFF0000"/.test(f));
+  const xfs = /<cellXfs[^>]*>([\s\S]*?)<\/cellXfs>/.exec(styles)[1].match(/<xf\b[^>]*>/g)
+    .map(x => !!redFills[+(/fillId="(\d+)"/.exec(x)?.[1] ?? 0)]);
+  const rows = new Set();
+  for (const [, col, row, attrs] of sheet.matchAll(/<c r="([A-Z]+)(\d+)"([^>]*?)\/?>/g))
+    if ('ABC'.includes(col) && xfs[+(/\ss="(\d+)"/.exec(attrs)?.[1] ?? 0)]) rows.add(row - 1);
   return rows;
 }
 
@@ -65,12 +102,13 @@ function parseDays(raw) {
 
 const clean = s => (s || '').replace(/\s+/g, ' ').trim();
 
-export function buildNets(rows) {
+export function buildNets(rows, red = new Set()) {
   let updated = null;
   for (const r of rows) { const m = /Updated as of ([^,]+, \d{4})/i.exec(r.join(' ')); if (m) { updated = clean(m[1]); break; } }
   const nets = [];
   let cur = null;
-  for (const r of rows.slice(1)) {
+  for (const [i, r] of rows.entries()) {
+    if (i === 0) continue;
     const [day, time, name, sponsor, location, type, audio, freq, offset, pl, link, info, checked] = r;
     if (/CAND History/i.test(name || '')) break;
     if (/^Day$/i.test(clean(day))) continue;
@@ -90,6 +128,7 @@ export function buildNets(rows) {
       freqs: freqEntry ? [freqEntry] : [],
     };
     if (!cur.name) { cur = null; continue; }
+    if (red.has(i)) cur.inactive = true;
     nets.push(cur);
   }
   return { updated, nets };
@@ -165,9 +204,17 @@ async function getCSV(gid, local) {
   return parseCSV(text);
 }
 
+async function getXLSX(local) {
+  if (local) return readFileSync(local);
+  const res = await fetch(`https://docs.google.com/spreadsheets/d/${SHEET_ID}/export?format=xlsx`, { redirect: 'follow' });
+  if (!res.ok) throw new Error(`Sheet XLSX fetch failed: HTTP ${res.status}`);
+  return Buffer.from(await res.arrayBuffer());
+}
+
 async function main() {
-  const [localRepeater, localGmrs, localVoip] = process.argv.slice(2);
-  const { updated, nets } = buildNets(await getCSV(GIDS.repeater, localRepeater));
+  const [localRepeater, localGmrs, localVoip, localXlsx] = process.argv.slice(2);
+  const red = redRows(await getXLSX(localXlsx));
+  const { updated, nets } = buildNets(await getCSV(GIDS.repeater, localRepeater), red);
   if (nets.length < 50) throw new Error(`Only ${nets.length} nets parsed; refusing to overwrite data`);
   const gmrs = buildGmrsNets(await getCSV(GIDS.gmrs, localGmrs), nets.length);
   if (gmrs.length < 3) throw new Error(`Only ${gmrs.length} GMRS nets parsed; refusing to overwrite data`);
@@ -183,6 +230,7 @@ async function main() {
   };
   writeFileSync(OUT, JSON.stringify(out, null, 1) + '\n');
   console.log(`Wrote ${nets.length} nets (${gmrs.length} GMRS, ${voip.length} VOIP; ${scheduled} with a parseable schedule), sheet updated ${updated}`);
+  for (const n of nets.filter(n => n.inactive)) console.log(`  possibly inactive (red): ${n.name} [${n.schedule} @ ${n.time}]`);
   for (const n of nets.filter(n => !(n.rule && n.start != null))) console.log(`  unscheduled: ${n.name} [${n.schedule} @ ${n.time}]`);
 }
 main().catch(e => { console.error(e); process.exit(1); });

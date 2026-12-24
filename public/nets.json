@@ -1,7 +1,7 @@
 {
  "source": "https://docs.google.com/spreadsheets/d/1YdopCuQOizD7iSrC_PO3Tnn62rknWkQM_FJ0ASDg1V8/edit",
  "sheetUpdated": "Nov 4, 2026",
- "fetchedOn": "2026-12-23",
+ "fetchedOn": "2026-12-24",
  "nets": [
   {
    "id": 0,
@@ -3380,7 +3380,8 @@
      "link": "EL: 193001",
      "label": ""
     }
-   ]
+   ],
+   "inactive": true
   },
   {
    "id": 114,
@@ -4091,7 +4092,8 @@
      "link": "",
      "label": ""
     }
-   ]
+   ],
+   "inactive": true
   },
   {
    "id": 139,
@@ -4182,7 +4184,8 @@
      "link": "",
      "label": ""
     }
-   ]
+   ],
+   "inactive": true
   },
   {
    "id": 142,
